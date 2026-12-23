@@ -36,13 +36,13 @@ def collect():
     for i,en in enumerate('Total Attack,Total Defense,Psycho Attack,Psycho Defense,Total Speed'.split(',')): out[[0x800bacc8,0x800bacd3,0x800bacde,0x800baced,0x800bacfc][i]]=raw(en)
     for k,en in rd('shops'): jp[k]=raw(en)
     for k,en in rd('book'):
-        i=int(k[1:]); a=words({'E':0x800b86c0,'N':0x800b885c,'C':0x800b86a8}[k[0]]+4*i,1)[0]; put(a,BK(en),en)
+        i=int(k[1:]); a=words({'E':0x800b86c0,'N':0x800b885c,'C':0x800b86a8}[k[0]]+4*i,1)[0]; put(a,BK(en,188 if k[0]=='N' else BPX),en)
     return out,jp
 def DI(s): return b'\r'.join(P12(p,px=DPX) if p else b'' for p in s.split('/')) 
-def BK(s):
+def BK(s,px):
     s=s.replace('\\/','\uE000')
     s=s.replace('<80>','“').replace('<81>','”')
-    return b'\r'.join(P12(p.replace('\uE000','\\/'),px=BPX) if p else b'' for p in s.split('/'))
+    return b'\r'.join(P12(p.replace('\uE000','\\/'),px=px) if p else b'' for p in s.split('/'))
 DPX=190; BPX=204
 def scan():
     """all word pointers to plausible strings"""
@@ -111,6 +111,9 @@ def patch(e,base,PP,report=False):
             if len(b)>cap: print('TOO LONG',hex(a),k,b,cap); continue
             e[a-B:a-B+cap]=b+bytes(cap-len(b))
     for a in (0x800b799c,0x800b8834): assert e[a-B:a-B+4]==b'@\xc0\xd2\xd9'; e[a-B:a-B+8]=b'Charge\0\0'   # chakra menu (junk before it hid it from seg)
+    # chakra lesson: wider menu box, level box moved left
+    for a,o,n in ((0x8006d114,0xa8,0x98),(0x8006d11c,7,9),(0x8006d1c8,0xb4,0xa4),(0x8006d1f0,0xa2,0x92),(0x8006d2c8,0x36,0x26),(0x8006d304,0x42,0x32),(0x8006d34c,0x42,0x32)):
+        w=struct.unpack_from('<I',e,a-B)[0]; assert w>>26==9 and w&0xffff==o,hex(a); struct.pack_into('<H',e,a-B,n)
     for a in (0x800b77ac,0x800b79f0,0x800e27c0): assert e[a-B]==0x2e; e[a-B]=0   # dot leaders ran into the longer English labels
     # boss streams
     PB=words(0x800a7848,56); en=[l[1] for l in rd('boss')]; order={}; streams=[]

@@ -11,8 +11,8 @@
 20|What!? {n19}, you're riding to Hokkaido alone on your bike!?{w20} That's totally unbelievable!{p}...{w30}Oh yeah, somebody at school was looking for you!
 21|Hey, {n19}! You left this at school yesterday!
 22|(You got the Plastic Bat!)
-23|I'm sure you already know this, but don't forget to equip it! Press the △ button and choose Equip.
-24|Have you equipped it? Press the △ button and choose Equip.
+23|I'm sure you already know this, but don't forget to equip it! Press the Triangle button and choose Equip.
+24|Have you equipped it? Press the Triangle button and choose Equip.
 25|A trip all by yourself!?{w10} Take me along!
 26|...{w40}Actually, never mind.{w15} But for a souvenir, I'd like some Shiroi Koibito cookies.
 27|...{w40}I bet you'll come home crying in no time!{w10} ...{w15}You'd better bring me Shiroi Koibito cookies!
@@ -30,7 +30,7 @@
 39|The road's closed for construction.{p}Huh, Hokkaido? This road goes to the city.
 40|This road leads to the city.
 41|Hokkaido is to the north. That's up.
-42|Oh, if it isn't little {n19}. I'm sure you know this already, but to get off your bike, press the × button.
+42|Oh, if it isn't little {n19}. I'm sure you know this already, but to get off your bike, press the X button.
 43|A trip by yourself? How admirable.{p}My kid does nothing but study, even though it's summer vacation.
 44|Listen up, woof! When you get tired on your journey, rest at an inn or hotel, woof.{p}And if you write in your diary while you're there, it's woof-derful!
 45|This way is south, woof!

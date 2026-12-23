@@ -188,9 +188,9 @@ MAP|MAP
 ブレス|Bless
 エイリアン|Aliens
 RPGについて|About RPGs
-宿/日記について|Inns/Diary
-どうぐ/お店について|Items/Shops
-そうび・バトルについて|Equipment/Battle
+宿/日記について|Inns & Diary
+どうぐ/お店について|Items & Shops
+そうび・バトルについて|Equipment & Battle
 ステータス|Status
 病院|Hospitals
 くわしく読む|Read more
@@ -265,7 +265,7 @@ NYへはエンジェルタウンから行くんだぜ!|Go to NY by way of Angel 
 おばあちゃんの手紙|Letter to Granny
 北海道のおばあちゃんへあてた手紙|A letter for Granny in Hokkaido.
 クロワゼットノート|Croiset's Notes
-小型電子ノート。□ボタンで開く|A small electronic notebook. Open with □.
+小型電子ノート。□ボタンで開く|A small electronic notebook. Open with Square.
 ミャア姫の指輪|Princess Myaa's Ring
 ミャア姫との約束の指輪。はずれない。|Ring of your promise. It won't come off.
 紹介状|Introduction

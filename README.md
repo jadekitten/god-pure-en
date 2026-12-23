@@ -1,4 +1,4 @@
-# G.O.D pure (PS1): English translation (v1.0)
+# G.O.D pure (PS1): English translation (v1.1)
 
 English fan translation patch for **G.O.D pure** (Imagineer, PlayStation, `SLPS-00944`).
 Names and terms follow the English fan translation of the Super Famicom game, *G.O.D: Mezame yo to Yobu Koe ga Kikoe*. The PlayStation version has far more text than that one, so most of the script is newly translated. The translation was made with AI (Claude).
@@ -10,7 +10,7 @@ Names and terms follow the English fan translation of the Super Famicom game, *G
 - The Japanese lettering in the opening movie. The other movies have no speech or Japanese writing.
 
 ## Applying the patch
-Download `GOD_pure_EN_v1.0.xdelta` from this repository's Releases page. You need your own copy of the Japanese disc.
+Download `GOD_pure_EN_v1.1.xdelta` from this repository's Releases page. You need your own copy of the Japanese disc.
 
 **Easy way (Windows, from a `.chd` or `.bin`):** put the patch, `chdman.exe` and `xdelta3.exe` next to `apply.ps1`, then run this in PowerShell:
 
@@ -24,14 +24,14 @@ It checks the disc before and after patching and does not change your original f
 
 ```sh
 chdman extractcd -i "G.O.D pure (Japan).chd" -o jp.cue -ob jp.bin
-xdelta3 -d -s jp.bin GOD_pure_EN_v1.0.xdelta "GOD pure (English).bin"
+xdelta3 -d -s jp.bin GOD_pure_EN_v1.1.xdelta "GOD pure (English).bin"
 chdman createcd -i "GOD pure (English).cue" -o "GOD pure (English).chd"
 ```
 
 | Image (one MODE2/2352 track) | Size | SHA-1 | MD5 |
 |---|---|---|---|
 | Japanese | 489,919,248 | `a771b5f362751845086e02f53b2c0dd7f302361a` | `19ec728d2b46c4b7e325fdbcd3dbe4fd` |
-| English | 489,919,248 | `d657a5d0be296dfc92f7ef47439f3580260a070b` | `1e99399eefd91e9c3eb57cf2a4fa7b1f` |
+| English | 489,919,248 | `c51f1f08cfe53120219b2a7cd6b41ec059633c1b` | `1e43e65000154aec4386a2384de2279f` |
 
 ## Debug room
 Hold **L1 + R1** and press **Select** while walking around. Close the welcome message, then press the same buttons again to go back to where you were. The flags and warps in there can break story progress, so use a separate save.
@@ -58,3 +58,7 @@ DuckStation takes the name in its title bar from its own game list, so it shows 
 - `src/engine.c`: text engine and debug room code. `tools/`: extraction, graphics, movie and build scripts (`tools/mk.py` builds the disc).
 
 The tools are the working scripts from this project, shared for reference. Building also needs files extracted from your own disc, which are not included here.
+
+## Changes
+- **v1.1:** fixed overlapping titles in the notebook's "About This World" list, text running past its frame in the Chakra lesson, and a missing button symbol.
+- **v1.0:** first version.

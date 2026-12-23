@@ -190,15 +190,15 @@
 353|No one's left who'll talk to me, woof.
 354|Even a place like this used to be a fine town once.{p}But now everyone's gone.{p}I don't know anything anymore.{p}Whether the people of this town are alive, or dead...{p}The only thing I know is that I hate green peppers.
 355|"Hometown Elementary School"
-356|"Before you set out, please open Croiset's Notes.{p}You can open them anytime with the □ button. They hold all kinds of information you'll need on your adventure. If you're unsure of something, look there."
+356|"Before you set out, please open Croiset's Notes.{p}You can open them anytime with the Square button. They hold all kinds of information you'll need on your adventure. If you're unsure of something, look there."
 357|Professor Croiset: ...{n19}.{w30} {n19}...!
 359|Hey, {n19}. I heard about you from Professor Croiset.{p}You want a weapon, right?{p}{w20}.{w20}.{w20}.Hmm.{w20} You don't look very strong.{p}You won't be able to equip anything too heavy.{p}All right, take these with you.
 360|({n19} got the Training Sword!)
 361|({n19} got the Training Helmet!)
 362|({n19} got the Training Suit!)
 363|({n19} got the Training Boots!)
-364|Don't forget to equip them.{p}Press the △ button and choose "Equip"!
-365|Don't forget to equip them.{p}Press the △ button and choose "Equip"!{p}...And if you're setting out, you'll need to stock up on items too.{p}Will you buy something?
+364|Don't forget to equip them.{p}Press the Triangle button and choose "Equip"!
+365|Don't forget to equip them.{p}Press the Triangle button and choose "Equip"!{p}...And if you're setting out, you'll need to stock up on items too.{p}Will you buy something?
 366|Professor Croiset is dead!
 367|Ah, {n19}! Professor Croiset was looking for you.
 368|Hey!

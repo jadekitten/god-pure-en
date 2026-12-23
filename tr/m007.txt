@@ -126,7 +126,7 @@
 2512|{n02}: See you later, then.
 2513|A bottle of milk after a bath! It's the best!
 2514|When you bathe in this hot spring, your skin gets silky smooth!{w30} I'm glad I came!
-2515|Heh heh, did you know? If you dive under the water, you can get to the women's bath next door!{p}{w10}Huh?{w5} How?{w20} Hold your breath and keep tapping the ○ button.{p}If you fail, you'll drown.
+2515|Heh heh, did you know? If you dive under the water, you can get to the women's bath next door!{p}{w10}Huh?{w5} How?{w20} Hold your breath and keep tapping the Circle button.{p}If you fail, you'll drown.
 2516|(Life's a challenge! Will you try it?)
 2517|Chicken!
 2518|Are you all right? Well, don't overdo it!
