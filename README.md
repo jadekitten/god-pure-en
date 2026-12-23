@@ -36,9 +36,20 @@ chdman createcd -i "GOD pure (English).cue" -o "GOD pure (English).chd"
 ## Debug room
 Hold **L1 + R1** and press **Select** while walking around. Close the welcome message, then press the same buttons again to go back to where you were. The flags and warps in there can break story progress, so use a separate save.
 
+## Optional: English title in DuckStation
+DuckStation takes the name in its title bar from its own game list, so it shows the Japanese title. There are two ways to change that:
+
+- **In DuckStation:** turn off **View > Show Localized Titles**. This gives every game its non-localized title.
+- **This game only:** close DuckStation, then run the script below with the folder that holds the DuckStation program. It changes one line in `resources\gamedb.yaml`, and the title becomes "G.O.D pure". Add `-Undo` to put the Japanese title back. A DuckStation update may replace that file; if so, run it again.
+
+```powershell
+.\duckstation-title.ps1 "C:\path\to\DuckStation"
+```
+
 ## Testing and known limits
-- Tested in MAME: every map loads, plus battles, shops, items, equipment, saving and every movie. It has not been played from start to finish, and has not been tested in DuckStation or on a real console.
-- The audition and bath result pictures have only been checked as images, not seen in the game.
+- Tested in MAME: every map loads, plus battles, shops, items, equipment, saving and every movie.
+- Tested briefly in DuckStation 0.1-13173: new game, menus, a battle, saving and loading, the opening movie and the debug room code.
+- It has not been played from start to finish, and has not been tested on a real console.
 - The Chinese shop signs in Honmaka Kowloon and its tower are kept as scenery, and a few marks too small to read are unchanged.
 - The "BLESS HQ" and "GIFTS" signs are best guesses, because the originals were hard to read.
 
