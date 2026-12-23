@@ -1,0 +1,350 @@
+1|Golden Banana
+2|Monkey Drug
+3|Serious Medicine
+4|Power Drink
+5|Turbo Drink
+6|Psycho Drink
+7|Brain Drink
+8|Life Drink
+9|Antidote
+10|Eye Drops
+11|Softener
+12|Cleaner
+13|Miss You
+14|Miss You SP
+15|Tranzer
+16|Eel Pie
+17|Rainbow Drops
+18|Soul Drink
+19|Poison Ball
+20|Psycho Seed
+21|Defense Seed
+22|Speed Seed
+23|Strength Seed
+24|Spirit Seed
+25|Life Seed
+26|Restorative
+27|Myaa Wine
+28|Banana Peel
+29|Banana
+30|Red Mask
+31|Blue Mask
+32|Psycho Def. Seed
+33|Century Egg
+34|Chinese Medicine
+35|Toad Oil
+36|Rice Cake
+37|Red Apple
+38|Okonomiyaki
+39|Caviar
+40|Durian
+41|Hot Dog
+42|Shochu
+43|Hibiscus Wine
+44|Vodka
+45|Red Wine
+46|White Wine
+47|Scotch
+48|Fruit Cocktail
+49|Bourbon
+50|Tequila
+51|Salmon Fillet
+52|Gold Leaf Sorbet
+53|Shaoxing Wine
+54|Zubrovka
+55|Aborigine Wine
+56|Masai Wine
+57|Store Bun
+58|Toad Bun
+59|Miso Cutlet Bun
+60|Myaa Bun
+61|Takoyaki Bun
+62|Animal Bun
+63|Shisa Bun
+64|Harbor Bun
+65|Nebuta Bun
+66|Mirage Bun
+67|Meteorite Bun
+68|Snowscape Bun
+69|Rebun Bun
+70|Siberian Bun
+71|Chinese Bun
+72|Ramen Bun
+73|Effort Bun
+74|Tapioca Bun
+75|Railroad Bun
+76|Piroshki Bun
+77|Red Bun
+78|Khorosho Bun
+79|Dover Bun
+80|Louvre Bun
+81|Dolphin Bun
+82|Kasbah Bun
+83|Golden Bun
+84|Despair Bun
+85|Monkey Bun
+86|Koala Bun
+87|Mushroom Bun
+88|Pirate Bun
+89|Harlem Bun
+90|Rich Bun
+91|Mickey Bun
+92|Aztec Bun
+93|Sun Bun
+94|Nazca Bun
+95|Ararat Bun
+96|Silver Bun
+97|Salvation Bun
+98|Sexy Bun
+99|Lemuria Bun
+100|Luna Bun
+101|Whale Bun
+102|Boxed Lunch
+103|Blouse
+104|Monkey Badge
+105|Takoyaki
+106|Castella Cake
+107|Baobab Nut
+108|Hayate Sword
+109|Venom Jar
+110|Natural Salt
+111|Firecracker
+112|Gym Towel
+113|Bless Sword
+114|Training Sword
+115|Dark Sword
+116|Pharaoh's Tears
+117|Samurai Armor
+118|Invisible Suit
+119|Plastic Bat
+120|Seal Case
+121|Metal Sword
+122|Titanium Sword
+123|Dragon Sword
+124|Bio-Sword
+125|Mega-Sword
+126|Champion Sword
+127|Batty Sword
+128|Aurora Blade
+129|Shachihoko Sword
+130|Rare Gun
+131|Core Sword
+132|Crystal Sword
+133|Nambu Pistol
+134|Pulse Sword
+135|Numbing Sword
+136|Rifle
+137|Zombie Killer
+138|L-Saber
+139|Planet Cannon
+140|Leather Sandals
+141|Rare Sword
+142|Happy Sword
+143|Red Pistol
+144|Musket
+145|Machine Gun
+146|Recoil Gun
+147|EM Sword
+148|Laser Rifle
+149|Ice Gun
+150|Mango Gun
+151|Ray Bazooka
+152|Absolute-0 Gun
+153|Launcher Gun
+154|Buster Cannon
+155|Pulse Gun
+156|Recoilless Rifle
+157|Indra's Bolt Gun
+158|Plasma Gun
+159|Shotgun
+160|Beretta
+161|Dragon Gun
+162|Double Derringer
+163|Happy Gun
+164|Bio-Gun
+165|Tiger Badge
+166|Bless Knife
+167|Metal Knife
+168|Titanium Knife
+169|Chinese Dagger
+170|Combat Knife
+171|Bio-Knife
+172|Queen's Knife
+173|Guru's Knife
+174|Rare Shoes
+175|Poison Knife
+176|Air Knife
+177|Cotton Gloves
+178|Core Hand
+179|Killer Hand
+180|Mecha Hand
+181|God Hand
+182|Devil Claw
+183|Iron Claw
+184|Scorpion Claw
+185|Dagger
+186|Mayan Whip
+187|Full Moon
+188|Ring of Light
+189|Rare Wig
+190|Mutsunokami
+191|Baseball Cap
+192|Training Helmet
+193|Metal Helmet
+194|Titanium Helmet
+195|Dragon Helmet
+196|Mecha Helmet
+197|Battle Helmet
+198|Hard Hat
+199|Antique Helmet
+200|Guru Hairpin
+201|Bandana
+202|Victory Headband
+203|Naga Crown
+204|Feather Cap
+205|Fur Hat
+206|Gold Tiara
+207|Belly Band
+208|Turban
+209|Fur Hood
+210|Wolf Turban
+211|Tiger Hood
+212|Buddhist Turban
+213|Antique Hood
+214|Tabi Boots
+215|Bless Suit
+216|Bless Helmet
+217|Mu Helmet
+218|T-Shirt
+219|Training Suit
+220|Leotard
+221|Metal Suit
+222|Titanium Suit
+223|Mecha Suit Alpha
+224|Silver Armor
+225|Mecha Suit
+226|Battle Suit
+227|King's Armor
+228|Antique Armor
+229|Guru Clothes
+230|Tank Top
+231|Silk Suit
+232|Fur Coat
+233|Silk Cloak
+234|Mink Coat
+235|Pickled Plum
+236|Mu Robe
+237|Cotton Clothes
+238|Leather Clothes
+239|Silk Clothes
+240|Tiger Clothes
+241|Buddhist Clothes
+242|Antique Clothes
+243|Cleaner Suit
+244|Core Suit
+245|Mandarin Gown
+246|Core Cap
+247|Core Boots
+248|Stylish Dress
+249|Men's Suit
+250|Fujin Armor
+251|Lemurian Robe
+252|Mu Armor
+253|Raijin Armor
+254|Mecha Helm Alpha
+255|Rainbow Suit
+256|Rare Glasses
+257|Sneakers
+258|Training Boots
+259|Ribbon
+260|Titanium Boots
+261|Copper Shoes
+262|Dragon Boots
+263|Mecha Boots
+264|Battle Boots
+265|Psycho Boots
+266|Antique Shoes
+267|Guru Sandals
+268|Pumps
+269|Mecha Boots Alpha
+270|Glass Slippers
+271|Stylish Shoes
+272|Turbo Boots
+273|Bless Boots
+274|Wolf Sandals
+275|Cotton Sandals
+276|Mu Shoes
+277|Attack Sword
+278|Chinese Heels
+279|Gandhi's Robe
+280|Snowshoes
+281|Holy Ring
+282|Earring
+283|Sanity Bracelet
+284|Cossack Hat
+285|Cossack Outfit
+286|Cleaner Ring
+287|Eye Patch
+288|Flame Necklace
+289|Serious Glasses
+290|Ice Necklace
+291|Thunder Necklace
+292|Wind Necklace
+293|Black Pearl Ring
+294|Triple Ring
+295|God Stone Ring
+296|Name Brand Watch
+297|Star Necklace
+298|Moon Necklace
+299|Crescent Ring
+300|Shisa Sword
+301|5000 Dragon Sword
+302|Bronze Mirror Helm
+303|Bun Sword
+304|Bun Orb
+305|Bun Shoes
+306|Bun Bracelet
+307|Bun Helmet
+308|Bun Stone
+309|Bun Knife
+310|Bun Discus
+311|Bun Medicine
+312|Bun Gun
+313|Bun Underwear
+314|Suction Cup
+315|Naughty Nightie
+316|Bun Clothes
+317|Monkey Earrings
+318|Red Sword
+319|Da Vinci's Brush
+320|Ice Guard
+321|Sealskin Shoes
+322|Crystal Ball
+323|Red Sash
+324|Lupin's Suit
+325|Sunglasses
+326|Lucky Charm
+327|Lemur Sword
+328|Prayer Beads
+329|Nine Dragon Armor
+330|One-Piece Dress
+331|Pachinko Ring
+332|Tiger Sandals
+333|Mu Necklace
+334|Super Power Drink
+335|Super Psycho Drink
+336|Super Life Drink
+337|Core Knife
+338|Lemur's Necklace
+339|Queen's Dress
+340|Buddhist Sandals
+341|Cossack Sword
+342|Miss You G
+343|Rare Weapon
+344|Bless Badge
+345|Mad Hand
+346|High-Cut Swimsuit
+347|Panda Badge
+348|Metal Boots
+349|Aloha Shirt
+350|Red Shoes

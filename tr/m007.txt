@@ -1,0 +1,405 @@
+2380|Ken: Quit dawdling! {n19}, everyone!{p}Just for a little while!{p}Hold them off for me!
+2381|W-W-W-What are you going to do...?
+2382|...We're all going to die anyway...
+2383|This is awful! This is awful!
+2384|Clark: I don't quite understand... but I'll give it a try...
+2385|Clark: Don't worry. Nothing is impossible for humans.{p}First of all, be ambitious.
+2386|Clark: Where there's a will, there's a way. First of all, be ambitious.
+2387|Ken: Heh heh heh! Just leave it to me! Buy me some time, okay!?
+2388|Ken: Crossing the sea on drift ice... That's the most rock 'n' roll idea ever!!
+2389|I know it's a bad time, but... will you rest?{w30} It's 500G, though.
+2390|You don't have enough money.
+2391|Hey there! How are you guys doing!?
+2392|Will you at least write in your diary?
+2393|Now we can make it through the winter. Thank you.
+2394|YEAAAH!{p}Granny's got the rock 'n' roll spirit now, too!
+2395|Was my singing good?
+2396|They say the monsters on the continent are even more vicious.{p}You'd best not try to cross the sea.
+2397|Well? Isn't Snow Village chilly-willy?
+2398|I can't wait for the snow festival...
+2399|I have awakened to the joy of song.{p}La, la-la-la... Now, sing with me!
+2400|Isn't music wonderful!
+2401|Creepy voices have been coming from Cape Rebun in the north lately, so no one goes near it.
+2402|Eeek!!{p}My fingers are cramping uuup!!
+2403|Phew! It's cold in this town, so don't catch a cold! So, where does it hurt?
+2404|Oh dear, you don't have enough money!
+2405|When winter comes, I burn with passion.
+2406|(A hot spring seems to be bubbling up from the bottom of the pot. Will you rest?)
+2407|(Then will you look at your diary?)
+2408|Welcome, growl. Rebun's a really nice place, growl.
+2409|I'll give you this, growl.
+2410|Batty: Heh heh heh.{p}Who's there!? Who disturbs my sleep?{p}Ah{w10}... ah{w10}... ah{w10}... ...ACHOO!
+2411|Batty: You're late!{w20} I'm freezing!{w20} Hurry up and get here!{p}{w30}I almost got frostbite!{p}{n19}, behold my new form!!
+2412|Batty: ...{w15}You'd better forget this ever happened!!
+2413|{n01}: ...Let's forget it for him.
+2414|(The drift ice is floating quietly...)
+2415|{n01}: Should we get on?
+2416|{n03}: Can we really get to the continent on this?
+2417|{n02}: There's no way to know.
+2418|{n01}: What'll we do, {n19}?
+2419|Get on/Don't get on
+2420|Which is it? Make up your mind!
+2421|{n01}: All right! Life's a challenge! Let's get on!
+2422|{n01}: Yeah, you're right.{p}We don't know what'll happen, after all.
+2423|{n02}: {n19}, let's get on.{p}I don't know what will happen, but I feel that something is waiting for us.
+2424|{n03}: Something's waiting for us...
+2425|{n01}: {n19}, what'll we do? Get on?
+2426|{n01}: I see...
+2427|How rude, to interrupt our prayers!
+2428|Fatimaism?{p}How rude! This is a church of Castellaism.{p}Now, eat castella cake and be happy, too!
+2429|({n19}'s party's HP dropped to 1!)
+2430|It's no use talking to me during prayers.{p}What do you say? Won't you join Fatimaism, too?{p}We will free you from all your suffering...
+2431|Now! Sing along with us!{p}Castella is number one! Our phone is number two!
+2432|Have you come to offer your prayers to Lady Fatimaria, too?
+2433|Then let us pray together...
+2434|O almighty Fatimaria... Take away the suffering of these people and grant them eternal peace...
+2435|(The strength drained from {n19}'s party...)
+2436|You blasphemers!
+2437|Then please come around to the front. Let us pray together!
+2438|There is no future for those who do not believe in Lady Fatimaria...{p}A great disaster will befall you...
+2439|Have you come to offer your prayers to Lord Castella, too?
+2440|Then all together! Castella is number one! Our phone is number two!
+2441|When your belly's full, most of your worries just blow away.{p}Now, all together!
+2442|......
+2443|Castella is number one! Our phone is number two!
+2444|This is Papa Island...{w30}{p}But...{w60} um...{w60} well...{w60}{p}...please talk to Mama about it...
+2445|Ah!{w50} That flower is Mama's favorite...{w50} If you don't mind...{w60} please give it to me...
+2446|(Will you give him the Red Flower?)
+2447|({n19} gave him the Red Flower!)
+2448|...{w30}Thank you...{w40}{p}To thank you, I'll tell you something good...{w30}{p}There's a place called Osore Village up a big river in the north...{p}They say an old woman with mysterious powers lives there...{p}...Well, thank you!
+2449|...{w60}Oh dear...
+2450|I see...{p}{w40}But like this, I can't face Mama...{w40}{p}If only...{w40} I could take her a present or something...
+2451|The sea's great, meow. If you go a little southeast from here, there's Mama Island, meow.
+2452|Please come around to the front.
+2453|Oh, is that so...? My daughter said that?{p}If you don't mind, would you tell Papa something?{p}Tell him Mama's not angry. Please.
+2454|Ah... Thank you so much!{p}Please take this as thanks.
+2455|I'll give you more when I make another batch.
+2456|Papa broke Mama's favorite vase,{p}and Mama got mad and threw Papa off the island...{p}Hey, will you help them make up?
+2457|You can talk to Mama from behind the counter.
+2458|Oh...{w60} So it's no use...
+2459|Oh,{w20} I'm so glad.{p}Mama gets mad easily, but{w8} she's really nice.{p}She likes red flowers.
+2460|Mama and Papa are all lovey-dovey and not doing any work. Honestly...{p}Ah,{w10} it's 500G a night. Will you be staying?
+2461|You don't have enough money!
+2462|Then will you sneak a look at your diary?
+2463|Come and visit anytime!
+2464|...{w15}Hello.{p}{w20}Huh? I swam here.{p}{w10}You can do anything if you have love!
+2465|I'm the only lady doctor on the island. Where does it hurt? Now, say "aah"...
+2466|Um... You don't have enough money.
+2467|Welcooome!{p}How about some Mama Island souvenirs?
+2468|My ship was sunk by the aliens, and I'm the only one who survived. Oh, I was sooo scared!
+2469|If you go north from here, there's a biiig river,{p}and if you go way, way up that river, there's a weeeird village.{p}Tee hee hee.
+2470|Welcome.{p}{w10}This is the rest stop "Mama Island Resort".{p}It's 500G a night. Will you be staying?
+2471|It's already the end of the year. How time flies. Isn't it cold?
+2472|Life is training.{p}All is vanity, all is vanity...{p}...Wine and women, wine and women...{p}Ah! What am I saying!?
+2473|What's so fun about doing that? I don't get it at aaall.
+2474|Is Musashi not here yet? He's late, late, late, late... Late, LATE, LAAATE!!
+2475|They say there are three people in the world who look just like you...{p}...Ah!!
+2476|Someday I'll escape from this island! Whoaaaaaa!
+2477|Come again!
+2479|{n02}: ...You're the worst!
+2480|{n03}: Do that again and you'll be sorry!
+2481|{n02}: Geez! You pervert!
+2482|Don't you go in without paying!
+2484|{n02}: Ah, {n19}. You took a while...
+2485|{n03}: Nobody likes a man who takes long baths!
+2486|{n02}: Well? Was it a nice bath?
+2487|{n02}: Why did you come out of the women's bath...?
+2488|{n03}: You're the worst!!
+2489|{n02}: Honestly! What are you doing!?
+2490|Oh my, I'm so sorry.{p}It's so cold, I didn't want to leave my room.{p}Now, business, business. It's 500G a night. Will you be staying?
+2491|You don't have enough money.
+2492|Then will you look at your diary?
+2493|Come again.
+2494|Buy some hot spring specialties before you go.
+2495|Welcome. It's 10G for a bath.{w20}{p}...{w30}Just between you and me, for 100G you can go in the women's bath.{p}Which will it be?
+2496|10G for the men's bath/100G for the women's bath/Quit
+2497|Come again when you feel like it!
+2498|What? You don't have enough money.
+2499|{n02}: Are you serious, {n19}?
+2500|{n03}: {n01}! You are unbelievable!
+2501|{n01}: C-C'mon, we're just kidding! Right, {n19}!?
+2502|{n02}: I'll get angry, {n19}!
+2503|{n01}: C-C'mon, we're just kidding! Right, {n04}!?
+2504|{n04}: But of course!
+2508|{n02}: Then we'll go in over there...
+2509|{n03}: If you peek, you're dead meat!
+2512|{n02}: See you later, then.
+2513|A bottle of milk after a bath! It's the best!
+2514|When you bathe in this hot spring, your skin gets silky smooth!{w30} I'm glad I came!
+2515|Heh heh, did you know? If you dive under the water, you can get to the women's bath next door!{p}{w10}Huh?{w5} How?{w20} Hold your breath and keep tapping the ○ button.{p}If you fail, you'll drown.
+2516|(Life's a challenge! Will you try it?)
+2517|Chicken!
+2518|Are you all right? Well, don't overdo it!
+2519|Did you go to the women's bath?
+2520|I'm so jealous.
+2521|I haven't gone yet, either. It's exciting, isn't it?
+2522|This is a mighty fine bath.{p}I ain't beat yet.{p}I'll put up a buildin' in Osaka again, you'll see.
+2523|(There was a granny in the women's bath!)
+2524|{n02}: Ah!
+2525|{n03}: You guys!
+2526|{n02}: EEEEK!!! ...You pervert!
+2527|{n03}: Take that, and that, and that!
+2528|{n02}: Ah! What are you doing!?
+2529|{n02}: No, no, no, no! Nooooo!
+2530|Welcome! Granny's so happy to see you!{p}Here's a reward for trying so hard!
+2531|Come again. Granny will be waiting!
+2532|(The power of the charm calmed the sandstorm!)
+2533|{n02}: Now we can go on...
+2534|{n01}: What the!?
+2535|(The charm began to glow!)
+2536|Chief Akashi: This is Neo Kobe. The survey team is...
+2537|Chief Akashi: The survey team is south of Lake Biwa. Right here.{p}The small island in the middle of Lake Biwa was pushed up by the earthquakes.{p}The survey boat is still investigating around that island...
+2540|{n01}: Yo, {n19}! Looks like it'll still be a while till we reach the continent...
+2541|{n03}: I guess even the aliens didn't get around to the drift ice!{p}But...{w30} my behind's freezing...
+2542|{n02}: {n19}...
+2543|{n02}: Japan is getting farther and farther away...{p}I wonder how long our journey will go on...
+2544|{n02}: I'm sorry for saying such weak things.{p}Don't worry. I'm fine!
+2545|{n03}: Okay! Let's get some sleep.
+2546|{n01}: Whoa!
+2547|{n03}: What!?
+2548|{n02}: Everyone! Wake up!!
+2549|{n02}: Look!!
+2550|{n03}: Oh no! The ice is melting!!
+2551|{n01}: W... We're falliiing!
+2552|{n19}... {n19}...!
+2553|{n02}: {n19}!
+2554|{n02}: Everyone! {n19} is...!
+2555|{n01}: You're awake!
+2556|{n03}: You had us worried, {n19}!
+2557|{n02}: You just wouldn't wake up, so...
+2558|{n01}: Looks like you're all right! That's a relief!{p}...Huh? This place?
+2559|{n01}: Well now, where did we end up...?{p}It's not Japan, that's for sure.{p}We'll find out once it gets light.
+2560|{n01}: Man, what a nightmare...{w20} Well, I'm glad everyone's okay.
+2561|{n01}: Yo, looks like you're up!!{p}Now, who knows what's waiting for us from here on...{p}Anyway, let's go!!
+2562|{n02}: Please don't push yourself. Take a good rest.{p}It's warm by the fire.
+2563|{n02}: Good morning.{p}...Where in the world are we?
+2564|{n03}: ...I wonder where we are. I wish morning would hurry up and come...
+2565|{n03}: ...Huh? No, I'm fiiine.{p}Just a little tired...
+2566|(The fire looks warm...)
+2567|(Will you rest here?)
+2569|{n01}: {n19}!
+2570|{n01}: I know how you feel... but you'd better take it easy and rest today.
+2571|{n01}: Wait, {n19}!
+2572|{n01}: Ready to go? All riiight, let's go!
+2573|(It's the middle of the night... Better not go outside...)
+2574|Whoops! Sorry!
+2576|Look! Here's the ticket!
+2577|Wow!!{p}Now we can go to Moscow!{p}Now we can see Daddy!!
+2578|That's right!!{p}We'll finally get to see Daddy!!
+2579|It took so long...
+2580|Daddy...
+2581|Mister... have you seen my big brother?
+2582|Ah!? Mister...
+2583|...Wait a second!
+2584|Okay, get a good night's sleep and get ready for tomorrow's trip.
+2585|Okay, big brother!{p}We'll finally get to see Daddy, won't we?
+2586|Mister... did you come to get the ticket back?
+2587|I see... Hey, mister.{p}I know I've got no right to ask after stealing it...{p}But would you let us have this ticket?
+2588|Huh... Then you don't mind? This ticket...
+2589|Hey, big brother. We can see Daddy when we get to Moscow, right!?
+2590|Of course we can! You don't have to worry about a thing!{p}Just leave everything to your big brother...
+2591|Really!? YAHOO!!!
+2592|Thank you, mister!{p}I'll pay you back someday, I promise!
+2593|...I see. Yeah, I figured. Heh heh, I was asking too much.{p}I'm sorry.
+2594|(You got the ticket back!)
+2595|I'm sorry, mister. But...{w10} no, never mind.
+2596|I'm waiting for a cancellation.
+2597|I wonder if there are still tickets left.
+2598|I've been in line for three days...
+2599|There's a limited number of tickets. I hope I can buy one.
+2600|This is the starting station of the Trans-Siberian Railway.{p}The trains run nonstop to Moscow, but...{w30} if no train comes, there's nothing we can do.
+2601|This is the starting station of the Trans-Siberian Railway.{p}The trains run nonstop to Moscow, but there's a limited number of tickets.
+2602|The train has finally arrived! If you're taking it, please buy a ticket and wait!
+2603|...That reminds me.
+2604|A big guy who looked American took off on a one-man handcar.{p}Americans are so reckless, da.
+2605|{n02}: It's {n01}...{p}{n19}, we have to go after him!
+2606|This is the starting station of the Trans-Siberian Railway.{p}The trains run nonstop to Moscow, but the train went off the rails in an accident.{p}I hope the passengers are all right...
+2607|Well... we don't know when the train will get here.{p}We'll let you know when it arrives.
+2608|The Trans-Siberian Railway train has finally arrived!{p}It's being serviced right now, so please wait a little longer!
+2609|The train is scheduled to leave tomorrow morning. Please wait until then.{p}By the way... do you have your Trans-Siberian Railway tickets yet?
+2610|That's good! Then please wait until tomorrow morning.
+2611|They're sold at the counter on the left... But there might not be any left.
+2612|We leave... tomorrow morning... mumble mumble...
+2613|Thank you for waiting! The Trans-Siberian Railway will be departing shortly.{p}Will you get on board?
+2614|We're departing soon, da. Please hurry!
+2615|No, no! You have to buy a ticket.{p}They're on sale at the counter on the left!
+2616|Please let me know when you've finished your business.
+2617|The Trans-Siberian Railway is departing soon, da. Please hurry!
+2618|Due to a train accident near Moscow, the Trans-Siberian Railway is currently not running.
+2619|Too bad.{p}The tickets are sold out, da.
+2620|A station where no trains come isn't really a station anymore, is it?
+2621|I'll sell you a ticket when the train comes.{w20} Ahem.
+2622|The train's here, but the tickets aren't ready yet.{p}Please wait a little longer.
+2623|To Moscow! To Moscow! If we go to Moscow, I'm sure everything will work out!
+2624|Whew! I've been in line for a week, and I finally got a ticket.{p}Now everything will work out!
+2625|Moscow! I'm sure everything will work out!
+2626|I want to go to Moscow, but the train won't come...
+2627|...I keep saying anywhere would be fine...
+2628|...I wonder if everything really will work out...
+2629|...It was our first trip together...
+2630|Khorosho! Khorosho! How about some weapons from the land of the cold? Ahem!
+2631|Khorosho! Khorosho! How about some armor from the land of the cold? Ahem!
+2632|How about some Vladivostok specialties to remember your trip by, da?
+2633|Do you want to hear my story?
+2634|This town grew up as the starting station of the Trans-Siberian Railway.{p}But the trains stopped because of the aliens, and it's become completely deserted, da...
+2635|Partings are a part of any journey, but... it's gotten so lonely here, da.
+2636|Aww, come on! Talk to meee!
+2637|I've been waiting for the train for ages. My life is waiting.
+2638|Did you hear?
+2639|I hear someone beat the aliens at Angkor Wat!
+2640|I hear the Pokin Cabin in the south was attacked by aliens!
+2641|If you're going to Honmaka in the south, you'll need lots of money, da.{p}...Honmaka is a horrid town, da.
+2642|They say the train is about to leave, da! Hurry!
+2643|Ah! It's you! You saved me in Honmaka!{p}Thanks to you, I got to see my brother and mother again.{p}Thank you so much!
+2644|My son went to Honmaka, saying he'd become a millionaire...{p}All I wanted was for him to be by my side...{p}If you meet him, would you tell him his mother is worried about him?
+2645|My son still hasn't come back... But I'll keep waiting.{p}I'm sure he'll come back.
+2646|It's okaaay, Mama! Big brother's really strong!
+2647|They say we can go to Moscow soon!!
+2648|This is Vladivostok Station, da.{w30} Huh!? You came from Japan on drift ice!?{p}That's amazing, da.{w10} Life's a challenge, da!
+2649|This is Vladivostok Station, da. The Trans-Siberian Railway hasn't been coming lately, da.
+2650|This is Vladivostok Station, da. The Trans-Siberian Railway has finally come, da.{p}They say it'll leave soon, da.
+2651|Huh? Are you guys from Bless, da?
+2652|I heard that the Bless in Honmaka was shut down long ago...{p}Where did you come from, da?
+2653|You're not, da? Hmm...
+2654|A blond guy ran into the station like crazy, da.
+2655|Is traveling fun, da?
+2656|...Hic. I'd like to go and have fun in Honmaka, down south.{p}But I'm scared of the aliens, so I can't leave the station, da...{w30} Hic.
+2657|...Hic. I'd like to go somewhere far away on the Trans-Siberian Railway.{p}But I'm scared of the aliens, da...{w30} ...{w20}Hic.
+2658|Hey, big brother. Where did Papa and Mama go?
+2659|I'm waiting for my big brother to bring the ticket!!
+2660|Big brother! What'll we play next?
+2661|If we go west, we can eat till we're full, so hang on a little longer...
+2662|Somehow... I've got to get a ticket...
+2663|Will there really be peace?
+2664|Business is just getting started!
+2665|Mr. Chang: Tickets! I've got tickets!{p}5000G for three people.{p}Will you buy them?
+2666|Mr. Chang: Good. Then I'll take a 1000G handling fee.{p}That's 6000G in all.{p}Is that okay?
+2667|Thank you!! Zaijian!!
+2668|(You got the Trans-Siberian Railway Ticket!)
+2669|Aiyaa!!{p}The price will only go up, you know.
+2670|Aiyaa!{p}You've got no money!!{p}I don't like people with no money!{p}The price will only go up!!
+2671|Mr. Chang: Tickets! I've got tickets!{p}6000G for three people.{p}Will you buy them?
+2672|Mr. Chang: Good. Then I'll take a 1000G handling fee.{p}That's 7000G in all.{p}Is that okay?
+2673|Mr. Chang: Tickets! I've got tickets!{p}7000G for three people.{p}Will you buy them?
+2674|Mr. Chang: Good. Then I'll take a 1000G handling fee.{p}That's 8000G in all.{p}Is that okay?
+2675|Aiyaa!!{p}This is a problem.
+2676|Aiyaa!{p}You've got no money!!{p}I don't like people with no money!!
+2677|Aiyaa!!{p}This is a problem.
+2678|I'm closed for today!!
+2679|(You can hear people talking outside...)
+2680|{n04}: {n19}. In any case, that boy should come to the station tomorrow morning.{p}Let us catch him then!
+2681|{n02}: You're right... Let's get some rest for today.
+2682|{n04}: {n19}. Something about the way that boy moved bothers me...
+2683|{n02}: What do you mean?
+2684|{n04}: ...Is anything of yours missing?
+2685|(Your ticket was stolen!)
+2686|Zzz... Zzz...
+2687|This is the Vladivostok Hotel, at the northern end of the world, da!{p}It's 700G a night. Will you be staying?
+2688|You don't have enough money!
+2689|Khorosho, anytime!
+2690|What a pain. I've been waiting for the train for a month.
+2691|I wonder what's waiting in the west.
+2692|If I ride the Trans-Siberian Railway far into the west, I think all sorts of things will be waiting for me.
+2693|Hey, hey, did you hear?
+2694|Some people do such reckless things...
+2695|They say a thief broke into the station's vault last night!{p}It seems he was trying to steal tickets... but he was caught by the station staff.
+2696|I never did get a ticket. Sniff.
+2697|DOES IT HURT ANYWHERE, DA?
+2698|OH! YOU HAVE NO MONEY!
+2699|FOREIGN NURSES ARE AMAZING.
+2700|I fled all the way here from the aliens.{p}I don't know where to run anymore...
+2701|Mumble mumble...{p}...If you flee to the west, you'll be saved... mumble mumble.
+2702|(A tattered timetable is posted here.)
+2703|{n02}: Zzz...
+2704|{n04}: Hmmm...
+2707|Conductor: Now! Please hurry! We're about to depart!
+2708|{n02}: Let's hurry, {n19}.
+2709|{n02}: What in the world was that...?
+2710|{n02}: Hm! Look at that!
+2711|You think this train will ever run?{p}What fools you humans are!
+2712|Conductor: Hurry, or the aliens might attack us again!{p}Let's get this train moving!
+2715|{n01}: Yo, {n19}!
+2716|{n01}: The doctor says she shouldn't overdo it. I'm making {n03} rest.
+2717|{n03}: I keep telling him I'm fine!
+2718|{n01}: Don't be stupid! If anything were to happen...
+2719|{n03}: Yeah, yeah!
+2720|{n03}: Sorry! That's how it is, so...{p}{n19}, you guys keep on having fun!
+2721|I feel like I haven't been this happy in a very long time.
+2722|(But {n19} already has 99 of {n12}!)
+2723|({n19} left {n12} behind...)
+2724|How is your friend?{p}There's nothing much in this cabin, but everyone here lives together like a family.{p}Please make yourselves at home.
+2725|Welcome back!{p}You finally came home!{p}Huh... You didn't...?
+2726|This cabin was attacked by aliens long ago.{p}Back then, someone named {n03} fought alone to protect everyone.{p}It's a famous story.
+2727|Cluck!{w20} Cluck{w20} cluck{w20} cluck{w20}
+2728|Cough!{w20} Cluck{w20} cluck{w20} cluck{w20}
+2729|Cluckety! Cluckety!
+2730|Cock-a-doodle-doo!
+2731|Don't chicken out of the wedding, cluck!
+2732|Don't be a chicken, come back, cluck!
+2733|Cluck!
+2734|If you cheat on her, the feathers will fly, cluck!
+2735|Come back soon, cluck!
+2736|I'm so jealous, cluck!
+2737|Don't make her worry too much, cluck!!
+2738|Baaa...
+2739|Baaa{w20}...{w30} What a happy day!!
+2740|Cheating is baaad!!
+2741|Munch munch...
+2742|Congratulaaa{w20}a{w20}a{w20}a{w20}tions!!
+2743|Hurry home and put her mind at ease,{p}baaaaaaaaa!
+2744|"Pokin Cabin"
+2745|Lately, lots of people have fled here from Honmaka in the south.{p}They say some strange drug is spreading there.{p}How awful...
+2746|Oh, you're back, lover boy!! You shouldn't keep a girl waiting too long!!
+2747|There's nothing I can do, but I believe that working every day like this is helping the world somewhere!
+2748|Scrub!{w20} Scrub!{w20} Scrub!{w20} Doing laundry is fun!
+2749|Scrub! Scrub! Scruuub! Isn't happiness wonderful!?{p}If I were ten years younger...{p}Oh, what a handsome man. Do you like older ladies?
+2750|You know what's good!
+2751|We're rich and full-bodied, so it's great!
+2752|My, my, don't loaf around here. Hurry and go see her.
+2753|It's like a dream, being able to do laundry like this again!
+2754|When you're sick, good food is best!{p}Wait there, I'll get some fresh vegetables right away!
+2755|I'm going to have {n03} eat some fresh vegetables.
+2756|I had {n03} eat some fresh vegetables.
+2757|Do you know about the woman who saved this cabin?
+2758|For her sake too, we'll be happy, no matter what!
+2759|The story is too sad to tell.{p}But we'll never forget her!
+2760|The doctor's looking at your friend right now.{p}Please wait a little longer.
+2761|{n02}: {n01}! Calm down!{p}Let's wait for the doctor's diagnosis...
+2762|{n01}: I know!! I know, but...
+2763|{n02}: I hope she's all right... {n03}...
+2764|{n01}: ...{n03}... ...{n03}......
+2765|{n02}: {n03} is being examined upstairs. I'm worried, but let's wait here...
+2766|You can come up now.
+2767|{n01}: {n03}!
+2768|{n02}: Let's go, too, {n19}!
+2769|A real man keeps his cool at a time like this.{p}If you want to rest, I'll rent you the back room. Sorry, but it'll cost you 50G! What'll it be?
+2770|You don't have enough money!
+2771|A wedding should be more lavish!
+2772|Ni hao! You can use the back room if you like!{p}It's 50G. Will you be staying?
+2773|Then will you sneak a look at your diary?
+2774|Zaijian!
+2775|I hear your friend collapsed... We must help each other in times of trouble.{p}Please make yourselves at home.
+2776|Be happy!
+2777|Honmaka is a big town south of here.{p}This cabin can't even compare.
+2778|Phew, what a relief. I'm so glad the Pokin Cabin was rebuilt!
+2779|Now, please go on upstairs.
+2780|Congratulations!
+2781|Love is beautiful... I am now deeply, deeply moved!
+2782|Welcome back! {n03} is waiting for you!
+2783|This cabin was attacked by aliens long ago.{p}Back then, someone named {n03} fought alone to protect everyone.{p}It's a famous story.
+2784|I sell souvenirs! Will you buy something?
+2785|How about a Pokin souvenir?
+2786|Xiexie!
+2787|What should I wear to the party...?{p}Eeek! It's rude to come in while I'm changing!
+2788|What should I wear to Honmaka...?{p}Eeek! It's rude to come in while I'm changing!
+2789|Eeek! A monster stripped me of everything I had!
+2790|{n03} is so beautiful. I am now deeply, deeply jealous.{p}...Going to bed already?
+2791|What are you saying? The night is still young.
+2792|Now that's a friend!
+2793|Love is beautiful... I am now deeply, deeply moved!
+2794|This cabin was attacked by aliens long ago.{p}Back then, someone named {n03} fought alone to protect everyone.{p}It's a famous story.
+2795|This is the Pokin Cabin. Please make yourselves at home.
+2796|This is the rebuilt Pokin Cabin. Please make yourselves at home.
+2797|There's been so much sadness lately, so I'm really happy!
+2798|May you be happy forever.{p}When you have your wedding, I'll come running, wherever in the world I am!
+2799|A new life will be born... It brings tears to my eyes...

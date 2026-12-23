@@ -1,0 +1,390 @@
+モンスターがあらわれた!!/|Monsters appeared!!/
+たたかう|Fight
+さくせん|Tactics
+にげる|Run
+こうげき|Attack
+チャクラ|Chakra
+おしえ|Skill
+サイコ|Psycho
+どうぐ|Item
+まもる|Defend
+誰に?|Who?
+{n19}の攻撃!|{n19} attacks!
+{n19}は{n22}をとなえた!|{n19} casts {n22}!
+{n19}は{n12}をつかった!|{n19} uses {n12}!
+{n19}は{n1c}をつかった!|{n19} uses {n1c}!
+{n16}の攻撃!|{n16} attacks!
+{n19}は{n0c}をとなえた!|{n19} uses {n0c}!
+ミス!|Miss!
+クリティカル!|Critical!
+モンスター・グループ|Monster Group
+{n19}たちは/モンスターをたおした!|{n19}'s party/defeated the monsters!
+{n19}は/モンスターをたおした!|{n19} defeated/the monsters!
+/{n0d}の経験値を手に入れた!|/Gained {n0d} EXP!
+/{n0d}のコスモストーンを手に入れた!|/Got {n0d} Cosmo Stones!
+/{n12}を手に入れた!|/Got {n12}!
+/{n0d}G手に入れた!|/Got {n0d}G!
+{f3}/{n19}はレベルアップ!|{f3}/{n19} leveled up!
+/レベル{n0d}になった!|/Reached level {n0d}!
+/すばやさが{n0d}アップ!|/Speed up by {n0d}!
+/つよさが{n0d}アップ!|/Strength up by {n0d}!
+/まもりが{n0d}アップ!|/Defense up by {n0d}!
+/せいしんが{n0d}アップ!|/Spirit up by {n0d}!
+/せいしん防御力{n0d}アップ!|/Psycho Def. up by {n0d}!
+/あいが{n0d}アップ!|/Love up by {n0d}!
+/最大HPが{n0d}アップ!|/Max HP up by {n0d}!
+/最大MPが{n0d}アップ!|/Max MP up by {n0d}!
+/サイコ「{n22}」を手に入れた!|/Learned Psycho power {n22}!
+{f3}/{n19}のチャクラコマンドが/レベルアップ!|{f3}/{n19}'s Chakra command/leveled up!
+/《{n0c}》のチャクラコマンドを手にいれた!|/Got Chakra command {n0c}!
+/《{n0c}》のチャクラコマンドがレベル{n0d}になった!|/{n0c} command reached level {n0d}!
+はい|Yes
+いいえ|No
+    はい    いいえ|    Yes     No
+なにも起こらなかった/|Nothing happened./
+{n0a}は何もできない!|{n0a} can't do anything!
+{n0a}はマヒしている!|{n0a} is paralyzed!
+{n0a}は力をためている!|{n0a} is gathering power!
+{n0a}は眠っている!|{n0a} is asleep!
+{n0a}は目を覚ました!|{n0a} woke up!
+{n0a}のマヒがなおった!|{n0a} can move again!
+{n0a}は心を取り戻した!|{n0a} came to!
+{n0a}はまもっている!|{n0a} is defending!
+    情報    プレゼント|    Info    Present
+立っている|is standing there.
+近づいてきた|comes closer.
+{n16}は帰っていった|{n16} went home.
+おどった!|danced!
+{n19}たちは2倍の経験値をもらった!|{n19}'s party got double EXP!
+{n19}たちは2倍のコスモストーンをもらった!|{n19}'s party got 2X Cosmo Stones!
+{n19}たちは2倍のゴールドをもらった!|{n19}'s party got double Gold!
+{n19}たちは「{n12}」をもらった!/|{n19}'s party got {n12}!/
+{n19}たちはHPを回復してもらった!/|{n19}'s party had their HP restored!/
+君たちは{n0d}回セーブしているようだね。/|You've saved {n0d} times, it seems./
+君たちは{n0d}体のモンスターをやっつけたようだね。/|You've beaten {n0d} monsters, it seems./
+君たちは111個中/{n0d}個の宝箱を開けているようだね/|Of the 111 chests, you've/opened {n0d}, it seems./
+{n16}は/|{n16}/
+攻撃属性/|Attack type/
+防御属性/|Defense type/
+なし|None
+霊|Spirit
+楽|Joy
+水|Water
+火|Fire
+雷|Thunder
+氷|Ice
+風|Wind
+毒|Poison
+サイコを封じられている!|Psycho is sealed!
+MPが足りない!|Not enough MP!
+はりきって行こうぜ!|Go all out!
+サイコを節約!|Save Psycho!
+仲間を大事に!|Protect the party!
+使う/装備/はずす|Use/Equip/Remove
+どうぐ:装備|Item: Equip
+どうぐ:はずす|Item: Remove
+{n19}は{n12}を装備した。|{n19} equipped {n12}.
+{n19}は{n12}をはずした。|{n19} removed {n12}.
+しかし これ以上{n12}を持つことができない!|But you can't carry any more!
+しかし {n12}がない!|But you have no {n12}!
+モンスターはおどろいている!|The monsters are surprised!
+モンスターにおどろかされた!|The monsters surprised you!
+{n16}は何も持っていなかった!/|{n16} had nothing!/
+{n19}はHPを回復してもらった!/|{n19} had HP restored!/
+{n19}はまけてしまった・・・{f1}|{n19} was defeated...{f1}
+{n19}たちはまけてしまった・・{f1}|{n19}'s party was defeated...{f1}
+よだれ!|Drool!
+すばやさがダウンした!|Speed went down!
+素早さがダウンした!|Speed went down!
+きりがたちこめてきた!|A mist rolls in!
+ゲコゲコ!|Ribbit, ribbit!
+かいひりつがダウンした!|Evasion went down!
+ウォータージェル!|Water Gel!
+おひるねの時間!|Nap time!
+スペシャル怪音波!|Special Sonic Wave!
+命中率がダウンした!|Accuracy went down!
+ダークフォッグ!|Dark Fog!
+リクアドーラ!!|Rikua-Dora!!
+ブラックホール!|Black Hole!
+武器をはずされた!|Your weapon came off!
+モアイの呪い!|Curse of the Moai!
+防御力がダウンした!|Defense went down!
+天国への階段!|Stairway to Heaven!
+ソルトジェル!|Salt Gel!
+モアイの災い!|Moai's Disaster!
+攻撃力がダウンした!|Attack went down!
+第三の目!|Third Eye!
+しっぽ!|Tail!
+うにょうにょがまとわりついてきた!|Something slimy clings to you!
+マントをひるがえした!|It swished its cape!
+すばやさをアップした!|Speed went up!
+赤の呪文!|Red Spell!
+ハルパー!|Hal-Par!
+サイコ防御力がダウンした!|Psycho Defense went down!
+フォルドア!|Fall-Doa!
+サイコの力がダウンした!|Psycho power went down!
+バーナドーラ!|Burna-Dora!
+ふつうに|Normally,
+不気味に|Eerily,
+つめたい目をして|With cold eyes,
+顔を真っ赤にして|Bright red in the face,
+あせをふきながら|Wiping off sweat,
+素直に|Meekly,
+ニコニコしながら|All smiles,
+目に涙をためて|Teary-eyed,
+助けてほしそうに|As if asking for help,
+少女のように|Like a young girl,
+エラそうに|Haughtily,
+暴れながら|Thrashing about,
+ビクビクしながら|Trembling with fear,
+降参して|Surrendering,
+ムスッとしながら|Sulkily,
+目を光らせて|With glinting eyes,
+すがるような目をして|With pleading eyes,
+手を振りながら|Waving a hand,
+なごりおしそうに|Reluctantly,
+泣きながら|In tears,
+頭を下げて|Bowing its head,
+ウインクしながら|With a wink,
+ふんぞりかえって|Puffed up with pride,
+スキップしながら|Skipping along,
+はないきあらく|Snorting,
+サンバを|a samba
+ジャズダンスを|a jazz dance
+フラメンコを|flamenco
+コサックダンスを|the Cossack dance
+白鳥のみずうみを|Swan Lake
+ブレイクダンスを|breakdance
+ぼんおどりを|the Bon dance
+とうきょうおんどを|the Tokyo Ondo
+あわおどりを|the Awa dance
+こしを動かしながら|with swaying hips
+ヘッドハンギングをしながら|while headbanging
+タコおどりを|the octopus dance
+はちおうじおどりを|the Hachioji dance
+マイコーダンスを|the Mikey dance
+ピンクレジィーを|the Pink Crazy
+おたちだいで|up on the stage
+はだかおどりを|the naked dance
+シンクロナイズドスイミングを|a water ballet
+モンキーダンスを|the monkey dance
+ばかみたいに|like an idiot
+くるしそうに|painfully
+なきながら|in tears
+わらいながら|while laughing
+ぶつぶついいながら|while mumbling
+武器屋|Weapon Shop
+防具屋|Armor Shop
+道具屋|Item Shop
+お土産屋|Souvenirs
+なんでも屋|General Store
+ブレス店|Bless Shop
+クロワゼットのことば|Croiset's Words
+サイコについて|About Psycho
+チャクラについて|About Chakras
+チャクラの使い方|Using Chakras
+この世界について|About This World
+MAP|MAP
+ブレス|Bless
+エイリアン|Aliens
+RPGについて|About RPGs
+宿/日記について|Inns/Diary
+どうぐ/お店について|Items/Shops
+そうび・バトルについて|Equipment/Battle
+ステータス|Status
+病院|Hospitals
+くわしく読む|Read more
+ページをめくる|Next page
+一ページ前に戻る|Previous page
+一番最初のページに戻る|First page
+一番最後のページにジャンプする|Last page
+日記を閉じる|Close the diary
+なにもいうことなし|Nothing to say.
+ベビースマイルがチバエリアにいるぜ!|There's a Baby Smiley in the Chiba area!
+ミャアタウンに剣の達人がいるぜ!|There's a sword master in Myaa Town!
+ネオコウベのかんごふっていい女だぜ!|The nurse in Neo Kobe's a real looker!
+Dr.Zは仮の姿だ。気をつけろ!|Dr. Z is only a disguise. Watch out!
+ナガサキのグラバーは船を持ってるぜ!|Glover in Nagasaki has a ship!
+シーサーの剣は見つけたかい?|Did you find the Shisa Sword?
+ボクは経験値が高いよ!|I'm worth a lot of EXP!
+アオモリにオソレ村があるぜ!|Osore Village is in Aomori!
+深い海のそばにゴールデンクジラがいるぜ!|A Golden Whale lives by the deep sea!
+シマネあたりにバケモノの神社があるぜ!|There's a monster shrine near Shimane!
+ヤマタノオロチは氷に弱いぜ!|Yamata no Orochi is weak to ice!
+かべの白いボタンは調べたかい?|Did you check the white wall button?
+ダークソルジャーはサイコに弱いぜ!|Dak Solja is weak to Psycho!
+北のレブンみさきに流氷がきてるぜ!|There's drift ice at Cape Rebun up north!
+トウショウにかかったらサイファをつかえ!|If you get Frostbite, use Psi-Fa!
+ポキン小屋はねらわれているぜ!|Pokin Cabin is being targeted!
+進みたければこわれた石像だぜ!|The broken statue is the way forward!
+東のつぼから10歩西をしらべてみろ!|Check 10 steps west of the east pot!
+クレムリンのうらにおくびょう者がいるぜ!!|There's a coward behind the Kremlin!!
+ピエール長官は、実は、たいしたやつだぜ!|Chief Pierre's actually quite a guy!
+名たんていが、ロンドンにいるぜ!|There's a great detective in London!
+クリューエル将軍の火系攻撃に気をつけろ!|Watch out for General Crewel's fire!
+クリューエルの最後のこうげきに気をつけろ!|Watch out for Crewel's final attack!
+ジュウタンのついてないドアにきをつけろ!|Watch out for doors without a carpet!
+・・・右・右1・左・・・|...Right, right 1, left...
+クフ王のピラミッドは高さ146一辺230M|Khufu's pyramid: 146m tall, 230m wide.
+ゆかのもようをおぼえれば落ちないぜ!|Learn the floor pattern and don't fall!
+赤道から16歩北にある木を調べてみろ!|Check the tree 16 steps north of the equator!
+レムール村の北にバリ島があるぜ!|Bali is north of Lemur Village!
+この島のどこかに船があるらしい・・・|There's a ship somewhere on this island...
+おまえの仲間の女はもらったぜ!|We've got that woman of yours!
+キァタ様のサイコをふうじろ!|Seal Kiata's Psycho!
+バリ島のマジックジュースは手にいれたかい?|Did you get Bali's Magic Juice?
+ゴールデンクジラはお金をたくさんもってるぜ!|Golden Whales have lots of Gold!
+ホーンの小屋の宝石は買ったかい?|Did you buy the gem at Horn Cabin?
+アイスクジラはコスモストーンをもってるぜ!|Ice Whales have Cosmo Stones!
+オセアニアのインセキにはいったかい?|Did you go to the Oceania meteorite?
+エンジェルタウンにはマジックジュースだぜ!|You need Magic Juice for Angel Town!
+NYへはエンジェルタウンから行くんだぜ!|Go to NY by way of Angel Town!
+3人の怪人は性格がちがうぞ!|The three phantoms are all different!
+飛空石があるのを知ってるかい?|Do you know about the Heavenly Stone?
+サンドクジラは経験値をもってるぜ!|Sand Whales are worth lots of EXP!
+カスバ村の北にアララト神殿があるぜ!|Ararat Temple is north of Kasbah Village!
+そうびをはずせば黄金の里が見えるぜ!|Take off your gear to see the golden city!
+レムリアの衣は見つけたかい?|Did you find the Lemurian Robe?
+南米のナスカへは行ったかい?|Did you go to Nazca in South America?
+ニホンのシコクにすくいの家があるぜ・・・|The House of Salvation is in Shikoku...
+トウショウや雪にうめられたらサイファだ!|Frostbitten or buried in snow? Psi-Fa!
+ボクはママが大好きです|I love my mommy.
+世界のほかのイカセキには行ったかい?|Did you go to the other meteorites?
+地中海にあるインセキには行ったかい?|Did you go to the Mediterranean meteorite?
+私はお金をたくさんもっているんだ|I'm carrying a lot of Gold.
+ぼくはお金をたくさんもってるよ|I've got lots of Gold!
+ぼくはコスモストーンをたくさんもってるよ|I've got lots of Cosmo Stones!
+ぼくは経験値をたくさんもってるよ|I'm worth lots of EXP!
+ラ・ムー様には、癒しをそうびしていどめ!|Equip Heal to challenge Ra-Mu!
+ノルウェーの森にスノウベビーがいるぜ!|There's a Snow Baby in Norway's forest!
+ニイガタ沖のサドにいる黄金虫は金持ちだ!|The beetles on Sado off Niigata are rich!
+ツタンカの子分にはコブラの毒ツボだぜ!|Use a Venom Jar on King Tut's minions!
+ポセイドンの3人の家来に気をつけろ!|Watch out for Poseidon's three servants!
+日記帳|Diary
+{n19}の旅の日記。宿屋で記入する|{n19}'s travel diary. Write in it at inns.
+おばあちゃんの手紙|Letter to Granny
+北海道のおばあちゃんへあてた手紙|A letter for Granny in Hokkaido.
+クロワゼットノート|Croiset's Notes
+小型電子ノート。□ボタンで開く|A small electronic notebook. Open with □.
+ミャア姫の指輪|Princess Myaa's Ring
+ミャア姫との約束の指輪。はずれない。|Ring of your promise. It won't come off.
+紹介状|Introduction
+グラバー氏にあてた長官直筆の紹介状|The Chief's handwritten letter to Glover.
+きれいなお花|Pretty Flower
+お花やさんで売っていたきれいな花|A pretty flower from the flower shop.
+珍しい本|Rare Book
+とっても珍しい本|A very rare book.
+イズモのお札|Izumo Talisman
+イズモ神社の霊力が込められたお札|Holds the spirit power of Izumo Shrine.
+勾玉|Magatama
+イズモ神社に伝わる伝説の勾玉|The legendary jewel of Izumo Shrine.
+ホテルの招待状|Hotel Invitation
+シンキロウハウスへの招待状|An invitation to the Mirage House.
+おしえの手紙1|Teachings 1
+みだれ斬りの奥義が記されている|Holds the secret of Wild Slash.
+おしえの手紙2|Teachings 2
+Xカウンター斬りの奥義が記されている|Holds the secret of X Counter Slash.
+おしえの手紙3|Teachings 3
+両手ぶらり斬りの奥義が記されている|Holds the secret of Two-Handed Slash.
+おしえの手紙4|Teachings 4
+真白な灰斬りの奥義が記されている|Holds the secret of White Ash Slash.
+おしえの手紙5|Teachings 5
+WXカウンター斬りの奥義が記されている|Holds the secret of 2X Counter Slash.
+{n03}の手紙|{n03}'s Letter
+{n03}から{n01}への手紙|A letter from {n03} to {n01}.
+ハートのペンダント|Heart Pendant
+{n03}のおもいがこもったお守り|A charm filled with {n03}'s feelings.
+竜の指輪|Dragon Ring
+竜の彫り物がしてある指輪|A ring with a dragon carved on it.
+黄色い粉|Yellow Powder
+人工的に作られた黄色い粉|An artificially made yellow powder.
+鉄道のきっぷ|Train Tickets
+シベリア鉄道のキップ。3人分|Trans-Siberian tickets for three.
+似顔絵|Portrait
+画家少年に描いてもらった似顔絵|A portrait drawn by the boy artist.
+祈りの笛|Prayer Flute
+祈りの力が込められている笛|A flute filled with the power of prayer.
+イルカの笛|Dolphin Flute
+イルカの形の笛。不思議な音色が・・・|A dolphin-shaped flute. Its strange tone...
+王家の紋章|Royal Crest
+この紋章を持つ者だけが王家の墓に入れる|Only its bearer may enter the royal tomb.
+キキのペンダント|Kiki's Pendant
+キキのトレードマークのペンダント。|The pendant that is Kiki's trademark.
+レムールの紋章|Lemur Crest
+レムール村のほこらと同じ印の入った紋章|Bears the same mark as Lemur's shrine.
+すごい宝石|Amazing Gem
+クックック船長の持っていた、すごい宝石|The amazing gem Captain Kukukuku had.
+偽造パス|Forged Pass
+NY ブリッジを通る事ができるパス|A pass to get you through the NY Bridge.
+劇団IDカード|Theater ID Card
+オーディションにうかった者が持つID|ID for those who passed the audition.
+牢屋のカギ|Cell Key
+国連ビルの牢屋のカギ。|The key to the cell in the U.N. Building.
+飛空石|Heavenly Stone
+マザーシップで手にいれた不思議な石|A strange stone from the mothership.
+モアイ石の右目|Moai Right Eye
+巨大なモアイの石でできた右の目|The stone right eye of a giant moai.
+モアイ石の左目|Moai Left Eye
+巨大なモアイの石でできた左の目|The stone left eye of a giant moai.
+聖なる紋章|Holy Crest
+レムリア大陸へ導くと言われている紋章|A crest said to guide one to Lemuria.
+ノアの紋章|Noah's Crest
+表面に古代語でノアと刻まれた紋章|Has "Noah" carved in an ancient tongue.
+巨大なダイヤ|Huge Diamond
+氷の洞窟で手にいれた巨大なダイヤ|A huge diamond from the ice cave.
+理想宣言|Ideal Manifesto
+まだ人々が、理想に燃えていた時代の本|A book from a time that burned with ideals.
+真実の石|Stone of Truth
+表面に聖なる鳥が刻まれている石|A stone with the holy bird carved on it.
+動物園のカギ|Zoo Key
+イヌヤマズゥに落ちていた動物園のカギ|A key found lying at Inuyama Zoo.
+1999年にコンビニで売られていた|Was sold in convenience stores in 1999.
+ツクバネ村名産のガマエキス配合の珍味|A Tsukubane treat with toad extract.
+ミャア名産のみそ味のきいた名品|A Myaa specialty rich in miso.
+ミャアタウンに伝わる伝統的な庶民の味|The traditional common taste of Myaa Town.
+オオサカのなごりを残す行列の味|People line up for this taste of old Osaka.
+子ども達に大人気の動物の形をした土産品|An animal-shaped treat that kids adore.
+シーサーをかたどったお供え物の古風な味|An old-style offering shaped like a shisa.
+ふんわりと焼き上げた西洋風味の名品|A fluffy, baked, Western-style specialty.
+祭りの時に作られる歯ごたえのある珍味|A chewy delicacy made at festival time.
+夕日を見ながら食べると甘ずっぱい風味|Bittersweet when eaten watching a sunset.
+成分不明だが懐かしい味のする珍品|Mystery ingredients, but tastes nostalgic.
+温泉の地熱でふかした口あたりの良い名品|A smooth treat steamed by hot spring heat.
+雪のけっしょうを集めてつくった珍味|A delicacy made from snow crystals.
+氷のカケラをちりばめた身も凍る名品|A chilling treat studded with bits of ice.
+具がたっぷりで歴史を感じる深い味|Packed with filling and a sense of history.
+山海の珍味を全て盛り込んだ幻の味|A phantom taste with every delicacy in it.
+{n04}の弟子たちの修行の成果|The fruit of {n04}'s disciples' training.
+タピオカを集めた舌ざわりのいい珍味|A smooth delicacy made with tapioca.
+列車の型をした甘~い望郷の味|A sweeeet, train-shaped taste of home.
+油であげたボリュームたっぷりの家庭の味|A hearty, deep-fried taste of home.
+やさしい気持ちになれる開放的な味|A liberating taste that makes you kinder.
+かために焼いたハラもちのいいソボクな味|Baked hard, plain and filling.
+2つの味が一度で楽しめる苦肉の珍品|A desperate oddity with two flavors in one.
+見た目に美しい色あざやかな名品|A vividly colored feast for the eyes.
+イルカも好物とするやさしい味わい|A gentle flavor even dolphins love.
+砂のまざった歯ごたえ充分の珍味|A crunchy delicacy with sand mixed in.
+金パクでつつんだ伝説の名品|A legendary treat wrapped in gold leaf.
+キボウ岬名産のからくちの珍品|A spicy oddity from Cape Hope.
+おサルをかたどったソボクな味|A simple taste, shaped like a monkey.
+ユーカリの葉でくるんだ風味豊かな名品|A rich treat wrapped in eucalyptus leaves.
+あまからく、にがしょっぱい独特の珍味|Sweet, spicy, bitter and salty all at once.
+ちょっぴり塩けを含んだオトコの味|A manly taste with a dash of salt.
+質より量のおおざっぱな味|A rough taste. Quantity over quality.
+世界中の味を集めたゼイタクな味|Luxurious flavors from all over the world.
+ちっちゃな子の好きそうなあまくちの珍品|A sweet oddity that little kids would like.
+何千年もじゅくせいさせたノウコウな名品|A rich treat aged for thousands of years.
+天日でじっくり焼きあげた豊かな味わい|Slowly baked in the sun for a rich taste.
+鳥の焼印の入ったボソボソの珍味|A dry delicacy branded with a bird.
+東西の味が絶妙にブレンドされた名品|A superb blend of East and West.
+氷のけっしょうを集めてつくった珍味|A delicacy made from ice crystals.
+見た目は悪いが心のこもった名品|Looks bad, but it's made with heart.
+ガラナエキス配合の大人の味わい|A grown-up taste with guarana extract.
+みずみずしく香り豊かな珍品|A fresh and fragrant oddity.
+ソボクなニオイのする懐かしい家庭の味|A nostalgic home taste with a simple smell.
+全てにムダのないアブラののった珍味|A fatty delicacy with nothing wasted.
+はじめから|New Game
+つづきから|Continue
+日記を書く|Write in diary
+日記を読む|Read diary
+寝る|Sleep

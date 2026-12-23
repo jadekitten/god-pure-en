@@ -1,0 +1,189 @@
+5540|Professor Orangiset: Mm. It's just as I expected.{p}If they're connected with the ancient ruins, I can guess where they'll appear next...{p}So I had my eye on Chichen Itza!
+5541|Vice-Chief McCartney: Then what's there is...
+5542|Professor Orangiset: Probably... Catastrophe!
+5543|{n01}: {n19}! Let's go! We'll avenge Chief Lennon!
+5544|Professor Orangiset: Be careful.{p}If he's shown himself, he may have some plan for winning.{p}Don't let your guard down!
+5545|Vice-Chief McCartney: But Chichen Itza is deep in the jungle, cut off from everything...{p}How in the world will you get there?
+5546|Linda: There's a good way!
+5547|Linda: From Amazon Bless in South America, we should be able to get to Chichen Itza.
+5548|Vice-Chief McCartney: Amazon Bless in South America?
+5549|Linda: Yes. On a top secret order from Chief Lennon,{p}I was once on a mission to build a base for investigating South America.
+5550|Vice-Chief McCartney: There was an order like that...?{p}And you were on such a dangerous mission...?{p}Ahem! I mean, Miss Linda was?
+5551|Linda: Of course!{p}If the Vice-Chief, no, if you'd found out, Father, you'd never have let me go on a mission like that.{p}I begged the Chief to keep it a secret!
+5552|Linda: {n19}, everyone.{p}Let's go to South America in your ship!{p}I'll guide you from there.
+5553|Vice-Chief McCartney: Oh, {n19}, everyone. Welcome back!
+5554|Vice-Chief McCartney: What!? The Stone of Truth, in the Ararat Temple!?
+5555|The legendary continent of Lemuria!?
+5556|Hmmm, I don't know! I can't believe it!{p}To think there was such an ancient civilization on this Earth!?
+5557|{n01}: Chief, did America ever excavate the Ararat Temple?{p}Could you have dug up the "Stone of Truth" and put it somewhere...?
+5558|Vice-Chief McCartney: No, I've never heard of such a thing.{p}{w30}.{w30}.{w30}.{w30}Wait. I believe the ones who excavated the Ararat Temple were...{p}{w30}Moscow!{p}I've heard that the Moscow army excavated the Ararat Temple long ago!
+5559|{n01}: Moscow!
+5560|Vice-Chief McCartney: The Russian President must know something.
+5561|Professor Orangiset: I'll be waiting for your next report.
+5563|Vice-Chief McCartney: Oh! It's you!
+5564|Vice-Chief McCartney: I'm glad you're back safely.{p}We heard that the mothership at Chichen Itza exploded, and we've been waiting for you to come back!
+5565|Professor Orangiset: From the look of you, you've touched a new God Stone, too.{p}...Hm? What's that stone?
+5566|{n04}: We found it inside the mothership.{p}Advisor Taran of Amazon Bless said it may be the legendary "Levistone".
+5567|Professor Orangiset: What!? The "Levistone"!?
+5568|{n02}: You know about it!?
+5569|Professor Orangiset: Hmmm... I can't believe it.{p}If that's true, you may be able to use it in your ancient ship.
+5570|{n01}: What!?
+5571|Professor Orangiset: The ancient ship... It's clear that it, too, was once a vehicle of the aliens... no, of the ancients.{p}They say the ancients could once travel freely around the world with their super-science.{p}The same kind of system must be built into the ancient ship!
+5572|Professor Orangiset: I can't just stand here! Let's go and install it in the ancient ship!
+5573|Professor Orangiset: I'll go on ahead to the ancient ship!
+5574|Vice-Chief McCartney: The Levistone...{p}Can we really beat an enemy with such super-science...?{p}Ah, no, I'm sorry.{p}That's what we and all of you are working so hard for.
+5575|{n01}: Then please excuse us, Vice-Chief.
+5576|Vice-Chief McCartney: Mm. Do your best.{p}...Come to think of it, what happened to my daugh... no, to Miss Linda?
+5577|{n02}: Linda says she's staying there a little longer, to rebuild Amazon Bless.
+5578|Vice-Chief McCartney: In such a dangerous place!?{p}No! Call her back right away...
+5579|{n01}: Vice-Chief!{p}Captain Linda can take care of herself now.
+5580|{n04}: That is right.{p}I do not know what would have become of this mission without her.{p}Is it not about time you let her stand on her own?
+5581|Vice-Chief McCartney: But...{w30} I see.{p}So she's all grown up now...{p}I must be getting old.
+5582|{n02}: She asked us to give you and the professor her best.
+5583|Vice-Chief McCartney: I see... Thank you.{p}I'm sorry for keeping you.{p}Do your best!
+5584|Vice-Chief McCartney: Chichen Itza...{p}It's dangerous, but someone has to do it. I'm counting on you, everyone!{p}And... please take good care of my daughter.
+5585|Vice-Chief McCartney: The ancient ruins scattered all over the world... I wonder what secrets sleep in them...{p}Good luck!
+5586|Vice-Chief McCartney: The continent of Lemuria...?{p}I don't know much about it, but the professor may know something...
+5587|Vice-Chief McCartney: To think the continent of Lemuria was the aliens' graveyard...{p}But where in the world did the aliens come from...?
+5588|Vice-Chief McCartney: The Stone of Truth...{w15} The Russian President must know something.
+5589|Vice-Chief McCartney: The aliens' headquarters... Where in the world is it...?
+5590|Professor Orangiset: We must see Chief Lennon, no matter what...
+5591|Professor Orangiset: Well done! Now! Report to the Vice-Chief!
+5592|Professor Orangiset: Chichen Itza is southwest of New York, in the deep forest.{p}...Be careful.
+5593|Professor Orangiset: {n19}! Everyone! Welcome back!{p}Now, report to the Vice-Chief!
+5594|Professor Orangiset: I'm looking into the ancient civilizations, but I don't know much yet.{p}But it seems the Nazca plains, the Ararat Temple and Easter Island haven't been investigated yet.{p}Be careful. Come back again.
+5595|Professor Orangiset: What!? The continent of Lemuria!?{p}Hmmm... I can't believe it.{p}So the legend was true...{p}Lemuria is said to have been a continent in the sea between India and Australia.{p}Why not investigate that area?
+5596|Professor Orangiset: What!? So the continent of Lemuria was real!{p}I can't believe it. I simply can't believe it.{p}What? The Ararat Key...?{p}Oh, could that mean the Ararat Temple, north of Kasbah Village?{p}I'll be waiting for your next report.{p}Be careful.
+5597|Professor Orangiset: Oh! Welcome back! What? The Stone of Truth of Ararat?{p}Hmmm... The Vice-Chief may know something.
+5598|Professor Orangiset: A holy bird... Could that be the one in South America...?{p}Mm. I'll look into it.
+5599|Professor Orangiset: Oh! {n19}!{p}So you got the Stone of Truth!{p}I looked into it, too.{p}The holy bird in the legend of Ararat is probably the Nazca Lines in South America.{p}A clue to the aliens' headquarters must be hidden there!{p}...Be careful.
+5600|Linda: They say the Vice-Chief is being held in the UN Building...{p}I hope he's all right.
+5601|Linda: ...{n01}! Everyone!{p}First, please report to the Vice-Chief!
+5602|Everyone, Captain Linda! Please be careful!
+5603|Everyone, Captain Linda! Welcome back!
+5604|Linda: Professor. {n19} and friends, the ones you told us about, have arrived.
+5605|{n19}, I'm Professor Orangiset.
+5606|Professor Orangiset: Don't be surprised. This name is no joke.{p}It's a nice name my mama gave me.{p}I knew about you from the secret messages that come in from Blesses all over the world.
+5607|{n01}: Professor Orangiset! What's this about a peace treaty with the aliens!?
+5608|Professor Orangiset: Mm... About that...{p}Chief Lennon talked the President into it... What is the Chief thinking...?
+5609|Linda: My name is Linda.{p}Vice-Chief McCartney, who opposed this peace treaty,{p}was arrested for treason the other day...{p}I hope he's all right...
+5610|Professor Orangiset: We're not opposing the treaty for no reason, either.{p}If it really brings peace, we'll gladly sign a treaty.{p}But there are too many suspicious things about this one!{p}Considering what the aliens have done until now, we can't simply believe them...
+5611|Linda: We want to ask Chief Lennon if it's all true, but no one can get near the UN Building, where the signing ceremony will be held,{p}except the Elite Guard, who answer directly to Chief Lennon...
+5612|Professor Orangiset: We must see Chief Lennon before the signing ceremony, no matter what!{p}...But right now, there's no way to do it...{p}And if we do anything too bold, they may arrest us, too...{p}If only there were some good way...
+5613|{n02}: ...If they find out we're here, won't there be big trouble?
+5614|Professor Orangiset: You mean those wanted posters? Oh, don't you worry!{p}Everyone left here can be trusted.{p}As long as you don't go walking around outside, you're safe.
+5615|Linda: You've been helping people all over the world! The way they treat you is just too awful!
+5616|Professor Orangiset: Mm...{p}They say that, too, was something Chief Lennon advised the President to do...{p}I'm sorry for the trouble.
+5617|{n04}: No. This is our own problem as well.
+5618|Professor Orangiset: I'm sorry.{p}...Oh, you must be tired from your long journey. Forgive me.{p}Get some rest for today. We'll think about the rest tomorrow.{p}I've had beds prepared. Linda here will show you the way.
+5619|Linda: This way, please!!
+5620|Linda: Here, this way, please!
+5622|Linda: Please use this room!{p}Now, sleep well.
+5623|Linda: Leave this to me...!{p}...I'm counting on you for the rest!
+5624|Linda: {n19}. I've been waiting for you.{p}This way, please.
+5625|(Would you like to write in your diary?)
+5626|Wake up...!
+5627|{n19}! Get up, quickly!!
+5628|{n02}: {n19}! Wake up! Something's wrong!
+5629|{n04}: {n19}. It has been strangely noisy downstairs for a while now.
+5630|{n01}: I heard something like gunshots, too.{p}{n19}! This is no time to take it easy!
+5632|{n19}!
+5633|Linda: This is terrible! The Elite Guard has come to arrest you...!
+5634|Elite Guard: There they are! This way!
+5635|Linda: Leave this to me! Hurry and run!!
+5636|Linda: Take thaaat!
+5637|Elite Guard: Waaah!!
+5638|Linda: What are you doing!? Now, hurry and run!
+5639|Elite Guard: There they aaare!
+5640|Elite Guard: Block the front!!
+5641|Elite Guard: There they are!
+5642|Elite Guard: Out of the way, woman!!
+5643|(It's locked.)
+5662|Raaah! Aliiiens!
+5663|Yaaay, it's a parade! A parade!
+5664|{w40}But I can't see anything.
+5665|Get really, really strong,{p}stronger than the aliens, and beat those aliens for sure, okay?
+5666|I came here in the middle of work, but I'd better be getting back.
+5667|Things have calmed down a lot, haven't they? So today's my day off.
+5668|I want to see the signing ceremony, but they won't let me in.
+5669|Everyone's working hard to rebuild Manhattan!
+5670|I'll show the aliens the real me.
+5671|...It hurts...
+5672|I worked so hard, I didn't even buy clothes. Look!{p}{w20}No, no, not at me, at the energy going into rebuilding New York!
+5673|WE LIGHT FIRECRACKERS TO CELEBRATE PEACE TREATY!
+5674|WHEN MANHATTAN IS BACK ON ITS FEET, WE LIGHT FIRECRACKERS!
+5675|Michael, I wuv you, I wuv you.
+5676|Oh my, now that I look at you, you're pretty handsome, too!
+5677|They're about to sign the treaty in the UN Building.{p}I'd really like to see it...
+5678|Whatever kind of age it becomes, I'll survive!
+5679|Down with the alien peace treaty!!
+5680|We'll build Harlem agaaain!!
+5681|Weee won't lose!!
+5682|Weee will work!!
+5683|Fighting is a student's job!!
+5684|Come and build Harlem with us!!
+5685|Ah, you're the four on the wanted posters! Aren't you?
+5686|Eeek!! Save meee!! I'm not an alien!{p}Baby!!
+5687|Tch, it's not them. There goes my 1000000G!!
+5688|Ah, you're the four who saved New York! Aren't you?
+5689|...Thank you.
+5690|My, how modest.{w15} *blush*
+5691|This is Harlem, in New York.{p}You can only get to Manhattan by elevator.
+5692|Somebody! Somebodyyy!
+5693|When I grow up, I'm going to go up that elevator and stay at the Rich Hotel!
+5694|Harlem's poor, but it's a nice place to live, baby!
+5695|When there's peace, will Harlem get richer, too...?
+5696|Oh, Harlem is tough.{p}It takes a lot to beat us!
+5697|Even when there's peace, my child who was killed by the aliens won't come back.
+5698|The aliens couldn't understand how it feels to lose your child.
+5699|Welcome.{p}We're very busy at the moment, so we can't give you proper service, but would you like to stay?{p}It's 1500G.
+5700|Welcome.{p}As you can see, we can't give you proper service, but would you like to stay?{p}It's 1500G.
+5701|Welcome. We can offer you a special room, the pride of our hotel.{p}It's 1500G. Would you like to stay?
+5702|If you don't buy a souvenir of New York, what did you come here for?
+5703|Step right up! How about a souvenir to remember the fall of New York?
+5704|Why is there only one bed? ...Mind your own business.{p}So, does it hurt anywhere?
+5705|OH! YOU DON'T HAVE ENOUGH MONEY!
+5706|We're on our honeymoon! So we need just one bed!
+5707|I heard the Angel Theater out west is looking for an actress, so I came all this way...{p}But there's no way I can go that far...{p}Too bad! It was my big chance!
+5708|I heard the aliens' representative is cool, so I came all this way...{p}But you can't join the parade unless the Chief invites you...{p}Too bad! It was my big chance!
+5709|Grrrr! What!?{p}Those lying aliens!{p}I'm always the one who gets fooled!
+5710|Don't blame it on luck! You've got to think positive!{w30} Right?
+5711|I'd better find a new line of work...{w20} Huh? A customer!?
+5712|You're shopping at a time like this! Good for you!
+5713|These days, you choose armor by fashion, too. Won't you dress up in our armor?
+5714|Good grief, is it time to close up shop...? Huh? A customer!?
+5715|Whaaat? A customer!? You're shopping at a time like this!
+5716|Welcome to the Rich Department Store! We have the best selection in the world.
+5717|Hm hm hm hm-hmmm!
+5718|No, no, nooo!{w30} No matter what happens, I'm not coming ouuut!
+5719|Eeeek!{p}Don't look! Don't come near me! Don't touch me! You...{w40} pervert!
+5720|Batty: Urgh... Urgh...{w20} It's not easy staying still...{p}I'll do my best and save up money...
+5721|Oh, what a strange mannequin.
+5722|Now that it's come to this, I'll die shopping.
+5723|This is how you should shop in Manhattan. Let's be gorgeous, gorgeous!
+5724|So these weapons won't be needed anymore...
+5725|It would really be better if there were no weapons at all.{p}But we can't afford to say that right now...
+5726|Please don't peek!
+5727|I said don't peek!
+5728|"Please listen to these cheers!{p}Now, coming out of the gigantic UFO: President M.K. Washington,{p}NY Bless Chief J. Lennon,{p}and, from the alien side, the goodwill ambassador, Michael!"
+5729|{n01}: That man is...!
+5730|{n02}: So he really was... an alien!?
+5731|Eeek! Michaaael!{w30}
+5732|Long live the Presideeent!{w30}
+5733|Chief Lennon! So cooool!{w30}
+5734|Long live the aliens!!{w30}
+5735|Long live the peace treaty!{w30}
+5736|"The signing ceremony for the peace treaty will now be held in the UN Building.{p}With this, the unhappy history between mankind and the aliens comes to an end, and a new age begins!{p}Ahh! How wonderful this is!{p}Long live mankind! Long live the aliens!"
+5737|Elite Guard: Hey! You people there!
+5738|Elite Guard: No one is allowed in or out of the UN Building until the ceremony is ready!{p}Now! Go away!
+5739|Elite Guard: Hm? You people are...
+5740|{n01}: ...Uh-oh! Run for it!...
+5741|(You showed your theater ID!)
+5742|Elite Guard: I see! So you're members of the troupe!{p}Hurry up. The signing ceremony's about to start!
+5743|No one can enter the UN Building without permission!
+5744|...
+5745|{n19}, everyone, New York will be rebuilt for sure!
+5746|Huh? You're actors? No, no! You're not on until much later!
+5747|Elite Guard: Hm? Who are you people!?{p}I can't let anyone into the UN Building without permission!
+5748|Elite Guard: What? You're with the troupe?{p}Oh, I've heard about you, but you're on at the party after the signing ceremony!!
+5749|{n01}: Hey! And you call yourselves members of Bless!?{p}There's no way the aliens will keep the peace!

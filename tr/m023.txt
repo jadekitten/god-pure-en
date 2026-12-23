@@ -1,0 +1,202 @@
+6620|Hi! Take your time!
+6621|Hi! Are you doing your best?
+6622|Somehow, I can't enjoy myself from the bottom of my heart... Do I worry too much...?
+6623|Good grief... It's just as I thought.
+6624|Well, life turns out how it turns out... *hic!*
+6625|Have you heard about the Bless in this town?
+6626|Well, organizations are the same everywhere...{p}But I think the Chief used to be more understanding...
+6627|The signing ceremony was decided so suddenly, right?{p}The Vice-Chief of Bless got worried and advised the Chief that they should take more time.{p}Well, the Chief was furious.{p}In the end, he had the Vice-Chief arrested.
+6628|So that Chief really was a fake...
+6629|Do you know who the new Chief of Bless is?
+6630|I hope he does his best!
+6631|They say McCartney, the former Vice-Chief, took over!
+6632|Chief Lennon's Elite Guard, was it? Those guards at the UN Building!{p}They're so stuck-up and nasty!
+6633|Isn't Linda wonderful? I want to be just like her!
+6634|You people! I hear you're amazing!
+6635|Shhh! We'll be in trouble if they hear us!
+6636|Damn! Those aliens!
+6637|Good music and good drink!{p}Those are the moments when life is the greatest!
+6638|I wonder why I can't just be happy about it.
+6639|New York is immortal. Yes, I truly believe that.
+6640|America really should set an example for the world.
+6641|What a shame... If only I'd been there, that 1000000G would've been mine...
+6642|...{w20}America's become an example of what happens when you trust the aliens...
+6643|Please beat the aliens for sure.{p}"If they hit you, hit back. If they don't hit you, hit back anyway." That's the American spirit.
+6644|Joy: The big shots of the town told me to sing a song in praise of the peace treaty!{p}...Honestly, what are they talking about!?
+6645|Joy: At a time like this, I've got to sing the greatest song ever!!
+6646|Joy: I heard about you guys! You're really doing your best!{p}I won't lose to you!{p}...Oh, that's right.{p}Do you know anyone out there who's giving their all to music, just like us...?{p}We're short a band member...
+6647|Apple: ......
+6648|{n04}: {n19}, you are awake...
+6649|{n01}: We couldn't sleep, either...
+6650|{n02}: What that child said...{p}When she looked at us and said{w30} we were scary... I can't stop thinking about it...
+6651|{n04}: ...{w30}Scary, you say...
+6652|{n01}: ...I've got a bad feeling...
+6653|{n02}: I don't want to be a god...
+6654|{n04}: But we have defeated a god...
+6655|{n01}: It's true, we're the strongest in this world.{p}If we felt like it, this world would be...
+6656|{n01}: I'm joking. Of course I am.
+6657|{n04}: {n19}, will you not travel around this world once more?{p}I have a bad feeling about something.
+6658|{n02}: But {n04}, tomorrow you're going to see Fahren...
+6659|{n04}: She will wait one more day for me.{p}That is the power of love.
+6660|{n01}: {n04}, that lovey-dovey talk...{w40} doesn't suit you.
+6661|{n04}: I never had a youth, you see... But my youth is now.
+6662|{n02}: {n19}, shall we go?
+6663|Batty: Next... I'm gonna be the hero...
+6664|Linda: Mumble mumble... I'm so full...
+6665|{n01}: ...{n19}! Where are we!?
+6666|{n04}: ...It is the hollow of the Earth.
+6667|{n19}: ...{w30}It's over, isn't it?
+6668|...{w40}And then time went by.{p}Many people, and our precious friends, were lost, but the world finally returned to peace.{p}And {n01}{w25}.{w25}.{w25}.
+6669|{n01} started working at Bless headquarters in New York.{p}He's all fired up, saying he'll rebuild America again.
+6670|Linda smiles at his side.{p}{n01} will probably learn to accept love once more, too.{p}I'll keep it a secret from Linda for life that I dove into the women's bath with {n01}.{p}Of course, we'll never forget {n03}...
+6671|And {n04}{w25}.{w25}.{w25}.
+6672|{n04} is living happily with Fahren at the Ararat Temple.
+6673|Disciples and all sorts of people have heard about {n04} and come to the Ararat Temple from all over.
+6674|It seems {n04} tells them,{w25} "The one and only truth is love."{p}{n02}{w25}.{w25}.{w25}.
+6675|{n02} started working at the House of Salvation in Japan.{p}For children with wounded hearts, children who are bullied, and adults who wanted to die.{p}She says she wants to find out what she can do.
+6676|She says, "I'm no god. I'm just one weak human being."{p}{n02} understands the hearts of people who've been hurt.{p}And as for me{w25}.{w25}.{w25}.
+6679|I came back to the town I'd missed so much.{p}There's still nothing here, but I mean to make it just like that dear old town again.{p}And when the town is finished, I'll invite everyone.{p}{n02} and {n01} and {n04}, and the Chief of Bless, and Fahren, and Linda,{p}and Dan Kichi, and that boy, and that girl{w25}.{w25}.{p}I'll invite each and every one of them.{p}It's all right. I'm all right. I'm not alone anymore.{p}When I close my eyes, I can see everyone right away.{p}I'm not alone anymore.
+6680|.{w25}.{w25}.{w25}I forgot! Today is one year since the four of us met.{w30} Now I'm going to be busy!
+6681|Soon, all those dear people will be here.{p}I don't have anything, but I'll get ready for the party.{p}I'll put down my pen now. Soon,{w40}.{w40}.{w40}.{w40} all those dear people will be here.
+6682|And so the story ends. But the world, and life, do not end.
+6685|Heh{w18} heh{w18} heh.{w25} Guess whooo!
+6686|Batty: I'll never forgive youuu!
+6687|Michael: {n19}...
+6688|{n01}: You!!
+6689|Batty: I haaate you all!
+6690|(It's a moai with two gaping holes for eyes...)
+6691|(You set the "Left Stone Eye" in the moai's eye!)
+6692|(It's a moai with a gaping hole for a right eye...)
+6693|(You set the "Right Stone Eye" in the moai's eye!)
+6694|(It's a moai with a gaping hole for a left eye...)
+6695|(It has both of its eyes...)
+6696|...Having reached this island...
+6697|{n04}: It is echoing right inside my head!
+6698|{n02}: ...Is this telepathy!?
+6699|...Having reached this island...{p}hoping that whoever receives our blessing{w30} is one of our kin, I leave this device of memory behind...
+6700|{n01}: What in the world is this...?
+6701|{n02}: Shh! Quiet!
+6702|The three continents that sank into the sea by the wrath of God shall one day appear above the waves once more.{w30}{p}The "Holy Crest" shall lead you to one of the sunken continents, "Lemuria"...
+6703|{n04}: What!!?
+6704|{n01}: Lemuria! That's crazy!{p}Lemuria is, um...
+6705|{n04}: The legendary continent said to have been in the Indian Ocean long, long ago.{p}So it really existed...
+6706|{n02}: The three sunken continents...
+6707|{n04}: {n19}, let us investigate this continent of Lemuria!{p}It must have some connection with the aliens!
+6708|{n02}: Ah! Look at that!
+6709|{n04}: Hm? What is that!?
+6710|{n02}: So this is... the Holy Crest...
+6711|(You got the Holy Crest!)
+6712|(Some kind of writing is carved into the moai.{p}Will you read it?)
+6713|{n02}: I can feel it... the "feelings" in these words...{p}"The three continents that sank into the sea by the wrath of God shall one day appear above the waves once more.{p}The Holy Crest shall lead you to one of the sunken continents, 'Lemuria'."
+6715|{n01}: What's this...?
+6716|{n04}: It is a moai.
+6717|{n01}: A moai?
+6718|{n04}: They are mysterious stone statues, made by the ancients long, long ago...
+6719|{n02}: The ancients...
+6720|{n04}: But it is strange...
+6721|{n04}: This moai has hardly weathered at all,{p}so it must have been treated in some special way. But then it is odd that it has no "eyes".
+6722|{n02}: Eyes?
+6723|{n04}: Mm. Moai are supposed to have "eyes".
+6724|{n01}: Eyes, huh...?
+6725|{n01}: What is it...?
+6726|{n02}: Wait!
+6727|...Please go home.
+6728|We don't let outsiders in here.{p}...Please go home.
+6729|...These people are all right.
+6730|Yeah! They're all right!
+6731|You won't pick on us, will you?
+6732|Let's be friends!
+6733|You're not bad people, are you?{p}...{w20}Welcome home.{p}This is the House of Salvation.
+6734|This is the House of Salvation! ...It used to be our school, though!
+6735|Aren't they pretty?{p}It's my dream to fill this house with pretty flowers!
+6736|Welcome home! Doesn't it make you feel better when someone says that?
+6737|The more love you give them, the prettier the flowers bloom.
+6738|You can take your time here, too!
+6739|Hey, hey, what should we play next?
+6740|Yaaay! Yaaay! Visitors! Visitors!
+6741|Let's play tag!
+6742|Hide-and-seeeek!
+6743|Let's play doctor!{w20} ...Or not?
+6744|Welcome home.{p}This is the House of Salvation.
+6745|You're not bad people, are you?{w20}.{w20}.{w20}.{w20} Welcome home.{p}This is the House of Salvation.
+6746|Ivan: I don't know how I got here... Before I knew it, here I was.{p}Is it okay for someone like me to be here...?{p}Are you going to bully me, too?
+6747|Thank you. I made this.{p}You can have it.
+6748|(You were given a Moon Necklace!)
+6749|Ivan: But somehow, I feel like I don't belong here, either...
+6750|They say this old man knows about ideals you can't put a price on.{p}What could that mean...?
+6751|Girl: ...Thank you.
+6752|Girl: I can't do much, but...{w30} I'll teach you this!
+6753|({n02} learned "Prayer"!)
+6754|Ahh, I'm so hungry!! Whose turn is it to cook today?
+6755|When I'm sad, the colorful flowers comfort me.{p}This is the House of Salvation. Do you want to know why there's a house like this?
+6756|Long ago, a bullied kid used a computer network to bring together bullied kids from all over the country.{p}And then all sorts of people kept coming here.
+6757|Children who were bullied, adults who wanted to die, and people who've been hurt gather here.
+6758|I went on a journey to die.{p}While I was wandering, I found this House of Salvation.
+6759|I was always bullied. Even though I don't smell bad at all...{p}I heard rumors about this house. And at last, I made it here.
+6760|...No one here bullies me anymore. I'm happy.
+6761|Thank you so much, everybody!
+6762|I was against the school rules, so I grew my hair long.{p}Then they told me I didn't have to come to school anymore.{p}So I came here.
+6763|They told me to bully someone else if I didn't want to be bullied.{p}So I ran away.
+6764|I was bullied, so I climbed up a tree.{p}If I came down, they'd bully me again, so I kept going from tree to tree.{p}And I ended up here.{p}...I was finally able to come down from the trees.
+6765|Here, the strong chop wood and the good cooks cook. We each do what we can and live by helping each other.
+6766|...I'm a girl, but I like girls.{p}They bullied me just for that.
+6767|This is a "Salvation Bun" I made.{p}Don't laugh at the funny name. You can have one.
+6768|(You got a Salvation Bun!)
+6769|When I make some more, I'll give you some.
+6770|Will you be staying? It's free, of course.
+6771|Will you look at your diary?
+6772|...For a long time, I fought to make this country better.{p}I wanted to build a society where all people are equal, without bullying or discrimination.{p}But all of my comrades are gone...{p}It seems I'll die here.
+6773|...A gift you can't put a price on?{p}...Take this with you. It's a book from an age when people still burned with ideals.
+6774|(You got the "Declaration of Ideals"!)
+6775|Ideals are nice, aren't they?
+6776|(The children's pictures are on display.)
+6777|This girl won't talk to people, even here. What should I do...?
+6778|Thank you so much.
+6779|Girl: ...I'm a little different from other people.{w30} So...
+6780|{n02}: ...{w20}So they bullied you, didn't they?
+6781|Girl: ...What...?
+6782|{n02}: ...{w30}You can read people's hearts, can't you?
+6783|Girl: Huh!? ...{w30}How did you...?
+6784|{n02}: I'm the same...{p}Even about being bullied{w20} all the time...{p}You're just like me...
+6785|{n02}: After I touched the God Stone at Tsukubane Mountain,{p}I came to read people's hearts more and more clearly.{p}What everyone thought about me...
+6786|{n02}: After my father and mother died, I lived as if I were always running away.{p}......{w30}I was all alone. I wanted someone to help me.{p}I wanted someone to save me...
+6787|{n01}: So that's how the aliens came to control you...
+6788|{n02}: ...{w40}Yes. Now I understand. What you need to save one person is...
+6789|{n04}: What is it?
+6790|{n02}: One other person's life.
+6791|{n01}: ...{w30}Wait a second, {n02}.{p}You mean you know what we're always thinking, too?!{p}...{w20}Um,{w20} I'm{w20} not that much of a pervert!
+6792|{n04}: What are you talking about?
+6793|{n01}: {n19} understands.{p}Right, {n19}? That's just how guys are, right?{p}{n19}!{w20} Say something!
+6794|That's just how guys are/You're a pervert
+6795|Don't dodge the question! Give me a straight answer!
+6796|{n01}: Whew. Now, let's go on.
+6797|{n01}: {n19},{w10} being a perv is great!
+6798|{n02}: {n01}, relax. I read people's hearts when I'm uneasy.{p}When I feel safe, I don't usually read them.
+6799|{n02}: So you'll be all right.{p}Someday, you'll have a friend, too, who makes you feel safe just by being near you.{p}Until then, you mustn't lose.{p}You mustn't lose to yourself.
+6800|Girl: ......{w20}Thank you.
+6801|{n02}: It may be a sweetheart. It may be a friend.{p}But if you close your heart before you meet that person, you lose.{p}No matter how many times you're hurt, keep opening your heart.{p}Then you're sure to meet them.
+6802|{n02}: Now, go and play with everyone.
+6803|Girl: ...{w10}Okay.
+6805|{n01}: What?
+6806|{n02}: Just now, you thought that girl would be a real looker when she grows up, didn't you?
+6807|{n01}: Huh...?{p}No...{p}Um...{p}Er...
+6808|{n04}: ......{w15}Pervert.
+6811|{n02}: It began when someone spoke to me in town. I... joined a certain religion.{p}I thought I might be saved here...{p}Everyone welcomed me with such smiles.
+6812|{n02}: But... I could read the founder's heart.{p}The founder... was someone who only thought about making money.{p}While pretending to save people, he was thinking about money.{p}I... could read people's hearts. And some of the believers noticed.
+6813|{n02}: And they drove out the founder and started calling me God.
+6814|{n02}: No matter how many times I said I'm no god, they wouldn't believe me...{p}...But some people came truly looking for salvation.{p}I didn't know what to do... And then...
+6815|{n04}: Is this... some kind of keyhole...?
+6816|{n02}: That hole is...
+6817|{n04}: {n19}! "Noah's Crest"!
+6818|(You set Noah's Crest in place!)
+6819|{n01}: What's wrong?
+6820|Old Man: Oh...!{w30} So you broke the seal of this temple!
+6821|Old Man: An old legend says this:{p}"Let the one who carries our feelings bring the 'Stone of Truth' and offer it to the holy bird.{p}Then shall we meet once more."
+6822|{n04}: You know about the Stone of Truth!?
+6823|{n01}: So it's here!?
+6824|Old Man: But... long ago, someone dug it up...
+6825|{n01}: Who dug up the Stone of Truth!?
+6826|Old Man: ...That, I don't know.{p}But my duty of telling the legend is over...
+6827|Um...{w20} Was the truth written on the stone tablet?
+6828|Old Man: Please don't mind her.{p}She came to this temple all alone years ago, over the mountains in the east.{p}She said there should be a book here with the truth written in it.{p}...And that the one she loves would soon come here, looking for the truth...{p}That's all she ever says.
+6829|Was the truth written there...?

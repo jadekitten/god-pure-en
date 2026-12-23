@@ -1,0 +1,253 @@
+150|Hello there, {n19}. You're traveling alone?{p}Your mother must really trust you...{p}I could never do that.
+151|Papa! Take me somewhere!
+152|(What pretty flowers...)
+153|Oh, {n19}. Do you want some flowers?
+154|Let me see... They're really 100G, but for you, 50G will do!{p}Will you buy some?
+155|(You got the pretty flowers!)
+156|Tee-hee. Who are you giving them to, I wonder?
+157|Oh... You don't have enough money...
+158|I see... That's too bad.
+159|I see... But they're so pretty.
+160|Oh, {n19}.{p}How are the flowers?
+161|It's hot.{p}This summer's heat is abnormal.
+162|Chilled soba, or somen noodles... Which should I have?
+163|Hey, welcome! ...Oh, it's just {n19}!{p}You're always so lively! All right! Have this!
+164|(You were given {n12}!)
+165|(You left {n12} behind...)
+166|When it's hot, soba is best! Hey, welcome!
+167|({n19} found {n12}!)
+168|(Found some graffiti...)
+169|Can you say "Toy boat, toy boat" three times?/        - The Brat Boss
+170|"Beware of boars!!"
+171|Traveling alone? Good for you.{w30}.{w30}.{w30}.Huh, Hokkaido?{w20} That's{p}waaaaaaaaaaaaaaaaaaaaaaaay up north.{p}Tsukubane Village is just ahead. Go and rest there.
+172|Write in diary/Read diary/Quit
+175|Hey! You there!!
+176|Never seen your face before!
+177|What're you doing on our turf!?
+178|You've got some nerve!
+179|Take this!
+180|Heh heh! Serves you right!
+181|If you're so mad, come over here and get us!
+182|Nyah nyah!!
+183|(Your letter to Grandma was stolen!)
+184|(It seems to be locked.{p} You can hear cheerful voices...)
+185|Hey, welcome.{w25} Oh, traveling alone? Good for you.{w25} This is Tsukubane Village.
+186|Did you run into the village brats?{p}Lately they've been hanging around the shrine grounds, getting into mischief.{p}You be careful too.
+187|It'll be dark soon. Come on, kids should be getting home.{p}Huh? Traveling alone?{p}Then you should use the inn.
+188|This village is famous for its toad oil.{w30} Do you know what toad oil is?
+189|Oho.{w20} So young, and yet so learned.
+190|It's a medicine that heals any wound in an instant.
+191|Good grief, the Brat Boss took my toad oil. What a nuisance...
+192|Honestly, that Brat Boss is such a nuisance.{p}Then again, when I was young, I was an even worse brat. Hyahyahya!
+193|Tsukubane Mountain is a famous sacred mountain, but it's haunted, so no one goes near it.
+194|I hear the Brat Boss's gang found something amazing on Tsukubane Mountain.{w15} Then again, knowing those kids, it must be a lie.
+195|The key to the gate to Tsukubane Mountain has gone missing.{w30} ...I wonder where it went...
+196|Another day has ended safely. Let's do our best tomorrow, too.
+197|It'll be dark soon, you know. Why don't you rest in the village today?
+198|Where are you going at this hour? It's dangerous, so go back home.
+199|Up ahead is the shrine where the idol of Tsukubane Mountain is kept.{p}Do stop by.
+200|It sounded rather noisy out there...{w30} Did something happen?
+201|What! Your bag was stolen!?{p}...Hmm.{w30} I hear those brats have a hideout somewhere in the village...{p}The young folks here may know something.{p}Why don't you ask around?
+202|Well, that's good...{p}If you're ever in trouble, talk it over with the villagers.{p}Listening to people is the trick to a good journey.
+203|I see, you got it back. You're very brave.{p}But don't push yourself. Be careful, always careful.{p}That's this old man's advice!
+204|({n19} found some graffiti...)
+205|"The Boss is great! The Boss is awesome! The Boss is a man among men!"/        - The Brat Boss
+206|(Welcome to the Tsukubane Inn!!)
+207|Are you traveling alone? Welcome.{w20} Ah yes, while you're here, would you like to hear about Tsukubane Mountain out back?
+208|Good boy, good boy. Tsukubane Mountain is a famous sacred mountain. Long ago, a holy idol was kept there,{p}but now no one knows where it is.{p}What we have here is said to be a fragment of it.{p}Don't be shy. Touch it as a memento of your trip.{p}I'm sure it will bring you luck.
+209|That's a shame. I thought it would make a nice memory...
+210|Come now, don't be shy. Touch it as a memento of your trip.{p}I'm sure it will bring you luck.
+211|If we had the idol itself, we might learn something...{p}But why don't you get some rest for today?
+212|({n19} touched the fragment of the strange stone!)
+213|W-What was that...!?
+214|How strange... Just now, it felt to me as if you were wrapped in some mysterious power.{p}If we had the real idol, we might learn more...{p}You seem to be all right, but why don't you get some rest for today?
+215|(You felt a little strange...)
+216|({n19}'s HP was restored!)
+217|(Your head hurts a little...)
+218|Welcome! How about some "Toad Buns", the specialty of Tsukubane Village, as a souvenir?
+219|...Cats don't always talk, meow.{w50} Ah!{w30} ...I talked...
+220|Waaah! Brat Boss, you big meanie!!
+221|Oh, traveling alone? Good for you. Here, I'll give you our famous Toad Bun.{p}It's the secret to Granny's long life. Granny's full of pep too!
+222|(You got a Toad Bun!)
+223|If you want more, buy some at our shop. Right now they're only 300G.
+224|({n19} found some money!)
+225|Hey! Wake up!
+226|I said wake up!
+227|The Boss says he wants to settle this. Come to the shrine grounds!
+228|The shrine grounds, got it!?
+229|Oh my, welcome. Sorry, we're not open yet today. Come back later.{p}Oh, but I can let you read your diary... Would you like to?
+230|Come again.
+231|It's dangerous for a child to be alone at this hour! Forget the money, just stay here tonight.
+232|Is that so? But it's dangerous, so don't leave the village.
+233|...Read your diary, zzz...
+234|Zzz...
+235|Write in your diary?
+236|Write in diary/Read diary/Sleep
+237|Even in places without a hospital, we doctors are sometimes at hotels and inns like this.{p}If you're hurt or sick, I'll heal you.
+238|Zzzzz...
+239|Oh, did you go to the inn and write in your diary?{p}If you don't keep a record at inns, you'll be sorry if you get badly hurt on your trip.{p}By the way, want a little puff-puff?
+240|Are you serious?
+241|You're still a child...
+242|...The diary... zzz...
+243|Someday, I'm going to leave this tiny village{w20} and live rich in the city.{w30}{p}That's this tiny boy's big dream.
+244|I wonder what's for dinner tonight...
+245|...Mumble mumble... I'm so full...
+246|({n19} found {n12}!)
+247|({n19} left {n12} behind...)
+250|Over here! Hurry up!
+251|"The Origin of Tsukubane Shrine..."
+252|(It was too hard to read...)
+259|Hey, it's you!!
+260|You idiot! You really chased after us!
+261|You've got some nerve, going against us!
+262|We'll clobber you!
+263|Hold it, hold it!
+264|Brat Boss: I'm the one you're fighting!
+265|Brat Boss: All right,{w50} here I come!
+266|Brat Boss: ...All right.{w40} I'll let you off with this for today...
+267|Brat Boss: Let's call it a draw this time!{p}Someday, we'll settle this for sure!
+268|For sure!{w10} For sure!{w10} For sure!{w10} For sure!
+269|Brat Boss: Here! You can have your bag back. You'd better be grateful!
+270|Be grateful!{w10} Be grateful!{w10} Be grateful!{w10} Please be grateful!
+271|(You got the letter to Grandma back!)
+272|Brat Boss: All right! Let's go!!
+274|Brat Boss: You're late, Musashi!
+275|Huh? Was that kid's name Musashi?
+276|I don't think so.
+277|The Boss is just acting up again.
+278|It's no fun for the rest of us, though.
+279|Brat Boss: S{w20}H{w20}U{w20}T{w20} U{w20}P!!
+280|Brat Boss: Ahem!{p}...{w20}So, the time has finally come for you and me, fated rivals, to settle this once and for all!
+281|Brat Boss: What's with that cool attitude!? You've got some nerve!
+282|Some nerve!{w10} Some nerve!{w10} Some nerve!{w10} Some nerve!
+283|Brat Boss: I'll explain the rules!{p}In a plain old fight, I can't wi...{w30} no,{w30} I mean,{w30} it'd be boring!{p}So, whoever beats the ghost that's been showing up at our playground on Tsukubane Mountain wins!{p}No complaints, right?
+284|Brat Boss: Now you're talking.{p}You can get to Tsukubane Mountain from behind the shrine.
+285|Brat Boss: The winner gets praised as the hero of this village!{p}Don't you hold back!
+286|Okay, I'll give the signal!
+287|On your marks...
+288|Get seeeet...
+289|.{w30}.{w30}.{w30}GOOO!
+290|Brat Boss: Ha ha!{p}Serves you right!
+291|Brat Boss: If you say that, we'll never get anywhere!{w40} Come on, compete with me!
+292|The winner gets extolled as a hero!{p}{w20}.{w20}.{w20}.{w20}What does "extolled" mean?
+293|The Boss is strong, but he's kind of sneaky.
+294|What're you doing!? Get going!
+295|...Aren't you scared of ghosts?
+296|Wow... You're amazing.
+297|Right?{w30} I'm scared too.{w20} Brrr...
+298|({n19} used the gate key!)
+299|(It seems to be locked...)
+301|Brat Boss: Nyah nyah! Serves you right!!
+302|({n19} found {n12}!)
+303|(But {n19} already has 99 of {n12}!)
+304|({n19} left {n12} behind...)
+307|Brat Boss: ...I don't like this.{w30} Is there{w15} really a ghost...?{w20} ...{w15}Ah!
+308|(You drank from the spring!)
+309|(Your HP was restored!)
+310|({n19} gazed at the distant towns. You can see your hometown, too...)
+311|Who is it!?{w20} Who dares disturb my sleep!?
+312|.{w15}.{w15}.{w15}Unforgivable!
+313|I'm sorry. I won't play any more tricks, so please spare me. I'm the one who was the ghost.
+314|(The ghost bat is looking at you with pleading eyes...)
+315|(Will you spare it?)
+316|Ghost Bat: Heh heh heh. What a softie! I'm never letting you go home!
+317|Ghost Bat: Not even if I beg this much? I'm a nice guy, you know.
+318|(Will you spare it?)
+319|Ghost Bat: Now I'm mad! And I'm scary when I'm mad!
+320|Ghost Bat: ...I'll remember this!!
+321|Brat Boss: Hey, you're pretty good!
+322|Brat Boss: A ghost or two like that{p}would've been a piece of cake for me, but...
+323|Brat Boss: ...Yeah, it's a real shame.{p}...{w10}I wasn't hiding or anything!
+324|Brat Boss: So, how about we call today's match a draw? What do you say?
+325|Brat Boss: Nice! From today on, you can be my right-hand man!
+326|Brat Boss: You're kinda cold, aren't you?
+327|Brat Boss: But something like this is no test of real courage.
+328|Brat Boss: Come over here!
+329|Brat Boss: Heh heh heh. Don't be too shocked. This is our treasure!
+330|({n19} found a mysterious stone!)
+331|Brat Boss: Awesome, huh!?{p}I bet it's that "idol" the grown-ups were talking about.{p}And we're the ones who found it!
+332|Brat Boss: Well? Do you have the guts to touch it?
+333|Brat Boss: Seriously? When you touch it, you start to feel all weird.{p}Can you still do it?
+334|Brat Boss: Hmph!{p}If you can really touch it, I'll admit you've got as much courage as me!
+335|Brat Boss: Hah! I knew it!{p}Go home, go home! Weaklings should run home to Mama!
+336|Brat Boss: I figured as much!{p}Go home, go home! Weaklings should run home to Mama!
+337|Brat Boss: If you don't like it, try touching it!
+338|Brat Boss: What's the matter? Hurry up and touch it!
+339|Brat Boss: What's the matter? Have you decided to touch it?
+340|(Something is written on it.{p}...But {n19} couldn't read it.)
+341|({n19} touched the mysterious glowing stone!)
+342|(The mysterious light disappeared...{w15} {n19} felt a strange power dwelling inside...)
+343|(...{w15}Your head{w10} hurts a little...)
+344|Brat Boss: Wh... What!? What was that...!?
+345|Brat Boss: It flashed, and I could see right through your body...
+346|Brat Boss: Eeek! S-Stay away!! You{w30}.{w30}.{w30}.{w30}monster!!!
+347|({n19} was enveloped in a mysterious power!)
+348|({n19}'s HP was restored!)
+349|You came all this way... At least read your diary before you go.
+350|See you later.
+351|No one's left who'll talk to me, meow.{p}Everyone's gone, meow.
+352|...Long ago, there was a town here.{p}The aliens attacked it. I ran a convenience store right here.{p}{w20}...It's all gone now.{p}{w20}...Everyone's gone.
+353|No one's left who'll talk to me, woof.
+354|Even a place like this used to be a fine town once.{p}But now everyone's gone.{p}I don't know anything anymore.{p}Whether the people of this town are alive, or dead...{p}The only thing I know is that I hate green peppers.
+355|"Hometown Elementary School"
+356|"Before you set out, please open Croiset's Notes.{p}You can open them anytime with the □ button. They hold all kinds of information you'll need on your adventure. If you're unsure of something, look there."
+357|Professor Croiset: ...{n19}.{w30} {n19}...!
+359|Hey, {n19}. I heard about you from Professor Croiset.{p}You want a weapon, right?{p}{w20}.{w20}.{w20}.Hmm.{w20} You don't look very strong.{p}You won't be able to equip anything too heavy.{p}All right, take these with you.
+360|({n19} got the Training Sword!)
+361|({n19} got the Training Helmet!)
+362|({n19} got the Training Suit!)
+363|({n19} got the Training Boots!)
+364|Don't forget to equip them.{p}Press the △ button and choose "Equip"!
+365|Don't forget to equip them.{p}Press the △ button and choose "Equip"!{p}...And if you're setting out, you'll need to stock up on items too.{p}Will you buy something?
+366|Professor Croiset is dead!
+367|Ah, {n19}! Professor Croiset was looking for you.
+368|Hey!
+369|Going outside without permission is forbidden!{p}It's crawling with aliens and monsters out there.
+370|Going outside without permission is forbidden!
+371|I'll avenge my family and friends!{w30} Oh, it's just {n19} the dropout.{p}Hm? No, no way!{p}With your grades, we can't put you on the Attack Team!
+372|It's been ten years since the aliens came! How long will this battle go on{w20}.{w20}.{w20}.
+373|...I'm the only one who survived...{p}But what am I supposed to do now...?{p}This is about all I can do for you now.
+374|Stay the night/Shop/Quit
+375|Good luck...
+376|...Oh, it's you! You're safe.{p}This is about all I can do for you now.
+377|All I have is a shabby tent, but will you stay the night?
+378|Then would you like to just read your diary?
+379|Be careful...
+380|All I have is a shabby tent, but will you stay the night?
+381|I hear another town was attacked by the aliens...{p}Not that there's any point telling that to a dropout like you.
+382|Hey! You're not a member of the Attack Team.{p}Dropouts, get out of here.
+383|Go left from here to get to the Attack Team's training ground.
+384|It's too soon for you. You naughty boy.
+385|Coward...
+386|We have no chance of winning. You think so too, right?
+387|Yeah. *sigh*{w10}.{w10}.{w10}.
+388|You're right. I'm sure a day of peace will come someday.
+389|How did someone like you become a member of Bless?{p}What is Professor Croiset thinking...?
+390|Yo! Dropout!{p}We're the elite, the Attack Team!{p}To wipe out aliens, we'll go to the ends of the earth!{p}Though the trains and planes are all wrecked, so it's rough having to walk everywhere.
+391|Oh, it's you.{p}The area ahead is no place for a weakling like you.{p}If you insist on going, at least wear proper equipment.{p}Warning{w90} over.
+394|Captain: Then if you'll excuse me.
+395|Professor Croiset: Hmm... So no one reacted to the stone this time, either...
+396|Captain: ...It can't be helped.{p}We'll just have to form an Attack Team with the forces we have.
+397|Professor Croiset: Mm. Be careful.{p}I intend to continue my research here a little longer.
+398|Captain: Any message for your daughter{w20}.{w20}.{w20}. I mean, for Professor Closet?
+399|Professor Croiset: No...
+400|Captain: ...Then if you'll excuse me.
+401|Professor Croiset: Oh! If it isn't {n19}. You're awake.{p}You were having terrible nightmares last night...{p}Did you have that bad dream again?
+402|Professor Croiset: ...{w20}Hm? What's wrong? You look pale.
+403|Professor Croiset: ...What! Your memory's come back!? You remember the past!!{p}I see. Tell me the rest inside.
+404|Professor Croiset: Oh! That's right!
+405|Professor Croiset: Stop by the training ground west of this shrine and get some equipment.{p}It's dangerous to go as you are!
+406|(You can hear a sound inside the shrine...)
+407|You look pale.{w30} Huh?{w30} Where are we?{p}At the Bless base, of course. {n19}, you're acting weird.
+408|A... Aliens... Suddenly...
+409|This used to be Tsukubane Village, famous for its toad oil{w5}.{w5}.{w5}. But now it's just a wasteland.
+410|P... Professor Croiset... Hurry...
+411|The villages and towns up ahead? ...Destroyed by the aliens.{p}Huh?{w30} You were born there?{p}I see{w20}.{w20}.{w20}. But{w30} no one's there anymore.
+412|......
+413|Professor Croiset: I found you about ten years ago...{p}Yes... It was when the aliens came to attack this Earth.
+414|Professor Croiset: ...It seems you're confused from the shock of your memory returning.{p}...You'll remember the details in time.
+415|Professor Croiset: There are clear signs in your brain that you touched a God Stone.{p}But it seems your brain has yet to be unleashed...{p}Now that your memory is back, though, touching the God Stone once more might change something.{p}...Well? Won't you climb Tsukubane Mountain and touch the God Stone again?
+416|Professor Croiset: I see! I'll contact the guard to the north. ...Be careful!
+417|Professor Croiset: ...I see. Perhaps you don't feel up to it just yet...{p}If you change your mind, let me know.
+418|Keh keh keh! I didn't think there were any humans left in a place like this!
+419|Now, you're the only one left! Be a good boy and disappear!!

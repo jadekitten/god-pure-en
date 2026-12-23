@@ -1,0 +1,200 @@
+6400|Sam: Then...! It can't be!{p}You're the unbeatable, rampagin' shogun!{p}The man with 666 on his forehead!{p}The one who gives cryin' kids and their mothers trouble! {n19}!?{p}Oh nooo! I'm done for!
+6401|{n01}: {n19}...{w30} Shall we get him?
+6402|{n02}: Calm down.{p}What was written on those wanted posters is a lie.{p}We found out that the aliens are plotting something behind this signing ceremony, and we've come to stop it.
+6403|Sam: ...Is that true?{p}You ain't gonna slash me the second I let my guard down?
+6404|{n04}: It is true.{p}We have nothing to prove it, but if we do not hurry, something terrible will happen.
+6405|Sam: ......
+6406|Sam: ...I reckon it's true.{p}I may be a country boy, but I can tell a good person when I see one.{p}Your eyes are clear and pretty, just like my pigs' back home.{p}You ain't lyin'.
+6407|Sam: Sorry for makin' a fuss.{p}Truth is, there's a lot about this signin' ceremony we've been wonderin' about, too.{p}Everyone's just followin' the Chief's orders 'cause they have to...{p}Oh, that's right. In that case, take this with ya.
+6408|Sam: It's the key to the cells in the basement.{p}Hope it helps ya some...{p}I see... So there really is somethin' behind this ceremony...{p}Just like I thought!
+6409|All: ......
+6410|Sam: Now, folks! Work good and hard for me, too!!
+6411|Can we really get along with the aliens...?
+6412|Yeah, I wonder...
+6424|This is the British Museum. No one is allowed in without permission.
+6425|I've been told about you. It's complicated and very dangerous inside, so please be careful.
+6426|(The goddess smiled!)
+6427|(The goddess is smiling...)
+6429|(You heard a lock open somewhere...)
+6430|(You found the Flute of Prayer!)
+6431|(You found the Dolphin Flute!)
+6432|{n01}: What are you doing!? Something's really wrong here!
+6433|{n01}: Hey, {n19}...
+6434|{n01}: About Linda before... Do you think I went too far?
+6435|Thanks...
+6436|{n01}: I don't want anyone else to die like {n03} did.{p}But there's no guarantee this base is safe.{p}It was the same with {n03}...
+6437|{n01}: Heh! This isn't like me!{p}In other words, all we have to do is hurry up and wipe out the aliens!
+6438|{n01}: Heh! Forget what I just said!
+6439|The monsters of the Amazon are strong! So I'm standing watch here to keep them from getting out.
+6440|Ah! Captain!{p}All clear today, too!
+6441|*yawn*... So sleepy.
+6442|All clear today, toooo!
+6443|All clear today, toooo!{p}Leave this base to us!
+6444|Welcome to the middle of nowhere!{p}This is Amazon Bless, a top secret Bless built to investigate the jungle!
+6445|Ah! Captain Linda! It's been a long time!
+6446|Why don't you leave tomorrow morning?
+6447|Please do your best!
+6448|Everyone! Thank you for all your hard work! Captain Linda and the advisor are waiting for you upstairs!
+6449|A salute to the heroes of the jungle!
+6450|This is Amazon Bless! It's Bless's secret base!
+6451|This is Amazon Bless! Our mission is to investigate the Amazon!
+6452|A salute to Captain Linda!{p}The advisor is waiting for you in the back!
+6453|Captain Linda... *blush*
+6454|Everyone! Please do your best!
+6455|Thank you, everyone! Please be careful!
+6456|Maaail! It's the mailman, delivering anywhere in the world.{p}{w30}Pant,{w30} pant,{w30} pant.{w30} You wouldn't happen to be {n19}, would you?{p}Whew. I finally found you.{p}You had to go all the way to South America.{p}Here, it's express mail!
+6457|(You got a letter... It's from Dan Kichi, of all people!)
+6458|See yaaa!
+6459|({n19} read the letter.){p}"{n19}, how are you? For tomorrow's sake, Number 5. It's the 'White Ash Slash'.{p}It's the ultimate skill, which can only be used when you're near death!{p}Hold your breath, take aim, and focus everything... Slash!{p}...Slash!"
+6460|(You learned "White Ash Slash"!)
+6461|{n02}: Huh? {n19}, where's {n01}?
+6462|The advisor was once the Chief of New York Bless.
+6463|Captain Linda! When did you get back!?
+6464|I-I-I-I'm in love at first sight.
+6465|The monsters around here are pretty tough.{p}Please be careful!
+6466|I was really worried for a while there. Thank you so much!
+6467|Captain Linda's nice, too, but... {n02}'s the greatest...
+6468|Do you know the Nazca plains, along the west coast of South America?
+6469|The meteorites changed the shape of the land.{p}You can't get in by land or by sea anymore.
+6470|It's a very mysterious place, with huge drawings called geoglyphs all over the ground.
+6471|The aliens kill humans, but they don't touch nature like the Amazon...{p}I wonder why...
+6472|A gigantic UFO appeared over Chichen Itza a while ago.{p}What are the aliens doing in ruins like those...?
+6473|{n02}... What's your type? How about... a guy like me?
+6474|Leave the Amazon to us!
+6475|Linda: This place is done for! Fall back!
+6476|Advisor Taran: Hold on, no matter what! Until they come back safely!{p}If we lose this place, they'll be caught between two enemies!{p}Defend it to the death, no matter what!
+6477|{n01}: You there! That's enough!!
+6478|Linda: {n01}! Everyone!
+6479|Advisor Taran: Oh, everyone. Did you sleep well last night?{p}I've already told the guards of the underground tunnel about you.{p}Be careful out there!
+6480|Linda: Everyone, please be careful. Leave the defense of this place to us.
+6481|{n01}: All riiight! Let's go!
+6482|{n04}: Hmm, hmm... The history of the Amazon is fascinating, too...
+6483|Advisor Taran is in an important meeting right now!{p}Outsiders may not enter!
+6484|Advisor Taran is in an important meeting right now!{p}Outsiders may not...
+6485|Linda: Thank you for your hard work.
+6486|Captain Linda! Please forgive me. Go right in.
+6487|Advisor Taran: Oh! If it isn't Miss Linda! It's been a long time.
+6488|Linda: I told you to stop calling me "Miss"!{p}...I came today to ask you something.{p}That tunnel... is it finished?
+6489|Advisor Taran: Er... yes. It's finished, but...
+6490|Linda: Could you let us use it?
+6491|Advisor Taran: Whaaat?
+6492|Linda: To get to Chichen Itza, that tunnel's the only way.
+6493|Advisor Taran: Chichen Itza!?
+6494|Linda: Yes.
+6495|Advisor Taran: Do you have any idea how far that is!?
+6496|Linda: It's all right!{p}These people are veteran heroes who've traveled all over the world, beating aliens.{p}They can do it!
+6497|Advisor Taran: ...All right.{p}I'll give you permission to go through. But on one condition.{p}Captain Linda, you will stay here at this base.
+6498|Linda: No!{p}I'm a member of Bless, too. I'm going with them!!
+6499|{n01}: No! This time, I'm against it, too.{p}There's no telling what'll happen from here on.{p}Besides, we need you to protect this base.{p}If you don't, we won't have a place to come back to.
+6500|{n02}: New York Bless can't do without you.{p}Please leave this to us.
+6501|Linda: All right... If that's how it is.{p}But everyone, please be careful...
+6502|Advisor Taran: Oh! Everyone! I'm glad you've come back safely!{p}You saved us!
+6503|Linda: Everyone! Welcome back!{p}Thank you for saving us.{p}You've rescued me again.
+6504|{n04}: No. If this base had fallen into enemy hands, there is no telling what would have become of us, either... Thank you.
+6505|Advisor Taran: It seems things are settled at Chichen Itza, too.{p}Hm? What's that stone...?
+6506|{n04}: We got it inside the mothership.{p}I believe it may be the heart of the flight engine...
+6507|Advisor Taran: ...The Levistone.
+6508|{n02}: Huh?
+6509|Advisor Taran: There's a story about a stone much like that in an old legend of the Amazon...{p}They say the ancients once used that stone to fly around the sky as they pleased.{p}If it's the legendary Levistone, that may be proof that the aliens are an ancient people.
+6510|Advisor Taran: ...Professor Orangiset at New York Bless should know more about it.{p}Why not go back once, to report as well?
+6511|Linda: I'll stay here for a while longer.{p}Please say hello to my father and the professor.{p}{n01}, when there's peace, let's have a drink together!
+6512|Advisor Taran: I've known Miss Linda since she was little.{p}She was a lively tomboy, but she's a very kind person.{p}You may think I was overprotective this time, but please forgive it as an old man's last selfish wish...
+6513|Advisor Taran: Go through the tunnel and head further north, and you'll come to Chichen Itza.{p}...Be very careful.
+6514|Advisor Taran: Thank you! Everyone!
+6515|Zzzzzz... ...Captain Linda... mumble mumble...
+6516|The gigantic UFO that appeared at Chichen Itza is still hanging in the sky above it.{p}What in the world are they plotting...?
+6517|Besides Chichen Itza, South America has other ruins that haven't been investigated, like Nazca and Easter Island.{p}...I wonder if they have something to do with the aliens, too...
+6518|Zzz... *twitch twitch*...
+6519|Please be careful!
+6520|You have an early morning tomorrow, don't you? We only have a shabby tent, but will you be staying?{p}Oh, there's no charge.
+6521|Then will you write in your diary?
+6522|Please tell me when you want to rest.
+6523|Thank you for all your hard work. We only have a shabby tent, but will you be staying?{p}It's 1800G a night.
+6524|You don't have enough money.
+6525|It's really hot, so be careful!
+6526|Welcome! How about something to remember us by?
+6527|{n02}: Why isn't anyone here...?
+6528|{n04}: Something is not right...
+6529|{n01}: It can't be!?{p}{n19}! Hurry!
+6530|Linda: I heard about someone called {n03}...{w30} I...
+6531|Linda: Please be careful...!{w30} {n01}! Don't push yourself!
+6532|Linda: Please say hello to everyone in New York.{p}{n01}! Don't push yourself!
+6533|Oh, Captain Linda!{p}...The tunnel is open, it's true, but I can't let you through without the advisor's permission.
+6534|Aren't you leaving tomorrow morning?{p}Please have a good rest until then.
+6535|I've been told about you.{p}Please go on through.
+6536|Thank you so much! Please be careful!
+6537|Whew...{p}Who can dig tunnels in this heat...?
+6538|I'm not slacking off. I'm just taking a break!
+6539|Ah! Captain Linda!{p}No, I wasn't slacking off, I was making my rounds!
+6540|It's so hot I can't sleeeep...
+6541|What!? All the way to Chichen Itza?{p}...Please do your best!
+6542|You beat the aliens at Chichen Itza!?{p}You really are heroes of the jungle!
+6543|Heave-ho, heave-ho! Dig here, woof, woof!
+6544|Whew, I'm beat.{p}Do you want to rest, too?
+6545|Then do you want to write in your diary?
+6546|When you're tired, you rest. That's the basics!
+6547|Heave-ho, heave-ho! There's a long way to gooo!
+6548|I found this while I was digging the tunnel.{p}You can have it, if you like.
+6549|There are lots of ruins around here. We often find things like this.{p}If I find something else, I'll give it to you.
+6550|Who's there!? Who disturbs my sleep!?
+6551|Batty: Aieeee!
+6552|{n04}: .{w20}.{w20}.{w20}That was a fun event.
+6553|{n01}: Wh... What is this!?{w60}
+6554|{n02}: We're being sucked in!{w60}
+6555|{n02}: Th... That's...!
+6556|{n04}: The mothership!?
+6557|{n01}: {n19}! Let's go!
+6558|{n02}: These ruins belong to the aliens, too... Let's investigate!
+6562|(You found a God Stone!)
+6563|({n19}'s Chakra Level is now 6!)
+6564|({n01}'s Chakra Level is now 6!)
+6565|({n02}'s Chakra Level is now 6!)
+6566|({n04}'s Chakra Level is now 6!)
+6568|{n04}: What is the matter?
+6569|{n02}: This place... I feel a very strong power of prayer here.
+6570|{n01}: This is{w20}...{w20} the bird's eye!
+6571|{n02}: ...There's an eye here.{p}It's on the other side! {n19}!
+6572|{n02}: ...I can feel it... a very strong power of prayer...
+6573|{n02}: ...This... is where the bird's eye would be, isn't it?
+6574|{n04}: Hmm... The eye on this side seems to be missing...
+6575|(You set the Stone of Truth in the bird's eye!)
+6576|{n02}: It's as if the bird... is writhing...
+6577|{n04}: {n19}! For now, let us return to the airship!
+6578|Elder: Oh my goodness!!{w30} It's just as the legend said!{p}"Someday, they will return from the sky aboard a golden ship."{p}It's just as the legend saaaid!!{p}...{w30}How long it's been. We've waited for you here for more than two thousand years...{p}My father, and my grandpa, and my great-grandpa, and my great-great-grandpa, and my great-great-great...{w30}...{w30} I'm worn out.{p}Anyway, we've been waiting a looong time!{p}"Set out with the Stone of Truth, and the holy bird will reach that land..."{p}It's a legend from ancient times. We've waited a long, long time to pass these words on.{p}I haven't a clue what it means, but you came on the golden ship of legend, so maybe you do...{p}Well, be careful.
+6579|Elder: "Set out with the Stone of Truth, and the holy bird will reach that land..."{p}It's a legend from ancient times. Be careful.
+6580|Elder: Oh! Could that be...? I see, I see, so you've got the Stone of Truth!{p}Then offer it to the holy bird!
+6581|Elder: I started writing to an English pen pal lately. I LOVE JENNY!{p}...Spring has come for me, too!
+6582|Huh? The Stone of Truth?{p}That land?{p}It's no use asking an old geezer. THINK FOR YOURSELF.
+6583|Huh? Aliens?{p}Peace?{p}It's no use asking an old geezer.{p}DO IT YOURSELF.
+6584|They say that long, long ago, the Stone of Truth was moved from this land to another place.{p}...But no one knows where...
+6585|So the legend from long, long ago was true!{p}You came on the golden ship and brought the holy bird back to life.{p}This is something!!
+6586|We have nothing here, but please stay the night. It's 200G a night.
+6587|Be careful...
+6588|(You drank the water in the jar...)
+6589|({n19} and friends were cured of all ailments!)
+6590|My, my, a customer! What would you like?
+6591|Welcome! How many years has it been since we had a customer!?{p}How about some Nazca weapons?
+6592|You're going to buy something? I'm so moved!{p}...Now, let me start over.{p}Welcome! This is the Nazca armor shop!
+6597|Monkey: Ook keee!
+6598|(It seems to be happy...)
+6599|(There's no one here...)
+6600|(The monkey took {n19}'s hand...)
+6601|(It eased your loneliness a little.)
+6602|(The monkey wants to come with you.{p}Will you let it join you?)
+6603|Monkey: Ook keee! Ook keee!!
+6604|(Lemur joined your party!)
+6605|Mimi: Ah! It's you!
+6606|Mimi: This is terrible!{p}A shark was attacking me, and to save me,{p}a big man jumped in!{p}Hurry and help him!
+6607|Don't say that, just hurry up and go!!
+6608|{n01}: Whew, that was close... OW!
+6609|{n01}: {n04}!{p}So you're okay, too! I'm so glad, so glad!{p}You had me worried... I'm happy, baby!{p}What!? America signed a peace treaty with the aliens!?{p}Goddamn! I'm unhappy, baby!{p}We can't waste any time! Hurry up, baby!
+6610|{n01}: Hey there! Monkey! Nice to meet you!
+6611|Mimi: Everybody!
+6612|Mimi: Thank you so much! You saved Mimi!
+6613|{n04}: Your mother and grandfather are worried about you.
+6614|Mimi: Okay. But I was just so worried about my sister...
+6615|Lemur: Ook kyah ook kyah!
+6616|Mimi: What!? Really!? My sister's safe!
+6617|{n01}: All right! In that case, we'll take you to that Lemur Village or whatever!{w20} Right, {n19}!
+6618|({n01} rejoined your party!)
+6619|(Will you rest?)

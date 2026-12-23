@@ -1,0 +1,404 @@
+2800|I'll see you again at the wedding.
+2801|I just got back from Honmaka. ...That was one scary town.
+2802|This cabin is finally back to the way it was.
+2803|{n03}: ...Mmm...
+2804|{n01}: Doctor! What's wrong with {n03}...?
+2805|Doctor: Congratulations are in order.
+2806|{n01}: ...Huh?
+2807|Doctor: She's going to have a baby.
+2808|{n02}: What does this mean?
+2809|{n01}: .{w15}.{w15}.{w15}Well{w15}.{w15}.{w15}.{w15} it's, um, my{w15}.{w15}.{w15}.{w15} child.
+2810|{n02}: !?
+2811|{n03}: M...{w30} Mmm.
+2812|{n03}: ...It's embarrassing, so don't stare at me!
+2813|{n02}: When did you two...?
+2814|{n02}: Ah... that time...?
+2815|{n03}: Good luck, everyone.{p}{n19}, take care of {n01} for me.
+2816|{n02}: ......
+2817|{n01}: ...Well, that's how it is...
+2818|{n02}: So that's what it was... Congratulations, {n03}, {n01}.
+2819|Doctor: Well, she has to stay in bed for a while.
+2820|{n03}: No way! I'm going with you!
+2821|Doctor: Don't be foolish.{p}If you travel now, you'll ruin your health, and the baby will be in danger.{p}You understand that, don't you?
+2822|{n01}: Don't push yourself. Just wait for me here.{p}Once I've been to the Bless in Honmaka, I'll be right back.
+2823|{n02}: Shouldn't you stay with her?
+2824|{n01}: Don't be silly. For the sake of the kid too, we've got to bring peace to this world...
+2825|{n01}: All right, let's hurry to the Bless and beat those aliens!
+2826|{n02}: Wait, {n19}.{p}Let's throw a party for the two of them.
+2827|{n03}: I'll be fiiine! {n01}, everyone! I'll be waiting!
+2828|{n01}: {n03}! How have you been!?
+2829|{n03}: {n01}! Welcome back! I'm fine!
+2830|{n03}: Huh? Who's this monk?
+2831|{n04}: My name is {n04}. Pleased to meet you.
+2832|{n01}: Just wait a little longer. I'll be right back after I report to Honmaka Bless!
+2833|{n02}: {n01}, you should stay here...
+2834|{n01}: I'm a member of Bless!
+2835|{n03}: I told you, I'll be fiiine! {n01}, I'll be waiting!
+2836|{n01}: Yeah, I'll be right back!
+2837|{n03}: {n01}! Welcome back!!
+2838|{n02}: He's a friend who has the same kind of power as we do.
+2839|{n01}: {n03}, we beat the aliens at Angkor Wat!
+2840|{n03}: Congratulations!{p}I knew you guys would win!{p}But wait a second.
+2841|{n03}: Doctor, that thing, please.
+2842|Mm.
+2843|{n03}: Thank you.
+2844|{n02}: What's that?
+2845|{n03}: A traveler from Honmaka left it here the other day.{p}It's the yellow powder that used to fill the air all over Honmaka, only it's been made artificially.
+2846|{n01}: What!?
+2847|{n03}: It seems to be made in secret by the Honmaka underworld... That's all we know.
+2848|{n04}: But then there was no meaning in defeating the aliens!
+2849|{n03}: Yeah. So listen, everyone. I don't think we can just ignore this problem.{p}To bring true peace to Honmaka, let's do everything we can!
+2850|{n01}: ...All right, {n03}. But you're staying here in bed!
+2851|{n03}: No way! If we're not up against aliens, then I can...
+2852|{n01}: No!{p}Besides, you've got an important job: protecting everyone in this cabin!
+2853|{n03}: Me, protect this cabin...?
+2854|{n01}: That's right. So leave Honmaka to us!{p}Right, everyone!?
+2855|{n02}: That's right, {n03}.
+2856|{n04}: Leave the rest to us.
+2857|{n03}: Okay... But be careful!
+2858|{n01}: Well, I'll be right back.
+2859|{n03}: See you later.{p}I'll be fine, okay!? Take your time!
+2860|{n01}: ...{n03}? Are you all right?
+2861|{n02}: Shh! It looks like she's still asleep...
+2862|You can leave {n03} to me.{p}I'll treat all of you, too, of course.
+2863|My friend was killed by aliens in this cabin long ago.{p}I'm going to work hard for my friend, too.
+2864|I'm sorry there's not much here. We were in a hurry!{p}We'll make the wedding much, much grander!
+2865|Oh, there's no need to worry.{p}She'll wake up soon!
+2866|I'm sorry, but you don't have enough money.
+2868|{n03}: {n01}!
+2869|{n01}: What is it, {n03}?
+2870|{n03}: ...No, it's nothing. I'll be fine, okay!?{p}Here, take this! It's a lucky charm!
+2871|({n01} got a Heart Pendant!)
+2872|{n01}: Now, let's hurry to Honmaka!
+2873|Good grief, traveling in her condition...{p}How reckless.
+2874|{n01}, was it?{p}Please come back to her soon.
+2875|It's because of times like these that a new life is so precious.{p}...Take good care of it.
+2876|Congratulations!{p}Be happy!{p}Peace on Earth!{p}If you cheat on her, I won't forgive you!{p}We'll make the wedding a lot more lavish!{p}...Hic. We'll drink even more at the wedding!{w30} Hic!
+2877|{n01}: I'm blushing, {n19}.
+2878|{n03}: Thank you, {n02}.
+2879|{n02}: When we get back from the Bless in Honmaka, we'll be sure to have the wedding.
+2880|{n03}: Thank you, {n19}.
+2881|{n02}: {n03}... looked so happy!
+2882|{n03} is so beautiful. I am now deeply, deeply jealous.{p}...Going to bed already?
+2883|(The lively party went on late into the night...)
+2884|Be happy!
+2885|Mmm! I'm deeply, deeply moved! Be happy!
+2886|Oh, isn't it wonderful!? I'm so happy!
+2887|Ahh, I'm so jealous... I want to be happy, too...
+2888|Mumble mumble... I'll give you this, so let me sleep...
+2889|Mumble mumble...
+2890|{n01}: I've got to hurry up and bring peace to the world...{p}{w30}...Heh!{w20} That's not like me!
+2891|{n03}: Mumble mumble... {n01}...
+2892|Everyone!
+2893|Everyone, welcome back!
+2894|I put flowers on {n03}'s grave every day.
+2895|It's thanks to {n03} that we're alive today.{p}...{w30}Um,{w30} I'm{w30} getting{w30} married soon.
+2896|{n01}: ...{w20}Congratulations. Be happy, for {n03} too.
+2897|Welcome back, everyone.{p}We'll be happy, for {n03} too!
+2898|I put flowers on {n03}'s grave every day!
+2899|{n01}: Whew... The monsters around here sure are tough...
+2900|{n02}: It'll be dark soon... We have to find a place to stay tonight...
+2901|{n03}: ......
+2902|{n01}: Hm? What's wrong, {n03}...?
+2903|{n03}: ...Huh!? No, it's nothing!
+2904|{n02}: You look a little pale... Are you all right?
+2905|{n03}: I think I'm just a little tired from the long trip. Don't worry!{p}I'm totally fine!
+2906|{n01}: Are you really all right?
+2907|{n03}: I said I'm fine! Don't worry! Now, let's go!
+2908|{n01}: ...Yeah.
+2909|{n01}: Hey! {n03}!
+2910|{n01}: {n03}{w30}.{w30}.{w30}.
+2911|(...Something warm filled {n01}'s heart...)
+2912|({n01} learned Man among Men!)
+2913|Now...{w20} let's go!
+2914|(Here lies {n03})
+2916|This is Honmaka... It's a niiice town. You'll be happy here. Take your time...
+2917|This is Honmaka... My head feels kind of clear...{p}...Damn it! Why!? I wanted to keep on dreaming...!
+2918|Heh heh heh... This is Honmaka!{p}Welcome, travelers!{p}You should be happy, too! Ahahahahaha...
+2919|This is Honmaka!{p}There are all kinds of problems, but it's a fun town!!
+2920|This is Honmaka...{p}This town is... finished.
+2921|This is Honmaka... My head has finally cleared.{p}I feel like I was in a long dream...
+2922|Are you haaappy?
+2923|See!? Just being in this town makes everybody happy! Hee hee hee hee...
+2924|No! No! Take a biiig, deep breath of this yellow powder!{p}Soon you'll forget all your troubles! Hee hee hee hee...
+2925|So it was you!? You're the ones who stopped that yellow powder!
+2926|...Don't mess with me! You had to go and butt in! Get out of here, now!
+2927|Damn it! Who did it...!? Give me back my happiness!!
+2928|Hey, you... You wouldn't have any of that powder, would you?
+2929|Please... pleeease, sell me some too!
+2930|No waaay!!{p}I heard you can't get it anymore!
+2931|Yeah, I figured{w20}.{w20}.{w20}.{p}They say you can't get it anymore, after all...
+2932|If someone realizes what this drug really is...{p}No, it's nothing...
+2933|I was running from reality because I was scared...{p}But the more I ran, the more scared I got.{p}But now I feel like I'm just a little less scared.{p}Thank you so much.
+2934|Ahh... I don't want to think about anything anymore... I want to just sleep forever...
+2935|I hear some outsiders beat the aliens at Angkor Wat...{p}Thanks to that, the yellow powder in this town's gone, too... Frankly, they should mind their own business!
+2936|Yo, mister. I've got some good stuff here. Want to buy it? It's just 5000G!
+2937|(You got the Yellow Powder!)
+2938|Hm? I already sold you some, didn't I!?{p}No hogging it!
+2939|Heh.{p}I had a past like that, too...{w60}
+2940|Hmph! Fine by me! I've got plenty of customers!
+2941|At a time like this you say "yes", even if it's a lie!!
+2942|Aliens know human weakness very well...{p}But now it's our turn to show them human strength!
+2943|La la la la la... What a wonderful wooorld...
+2944|Ahh... I should be thankful that the yellow powder's gone, but...{p}Ahh...
+2945|I knew iiit... The world really is rose-coloooored!
+2946|Whaaat!!{p}You can't get the yellow powder anymooore!!?
+2947|We don't need that powder. I'll make this town a wonderful town!!
+2948|Tee hee hee. My head's all fuuuzzy, and it feels good!
+2949|The yellow powder's gone, isn't it...? Should I be happy? Should I be sad?
+2950|...A man gave me that powder. He said, "just a little"... Tee hee hee hee hee hee...
+2951|Hey, did you hear?
+2952|Aww, you're no fun.
+2953|They say you can't get the yellow powder anymore!!
+2954|I was laughing even though nothing was funny. That's sad, isn't it? Now...{w20} tee hee hee! I'm laughing because I'm having fun!!
+2955|Welcooome! This shop and bar are run by Boss Xiu!{p}The shop's in front, and the bar's in the back! Please stop by!
+2956|Welcooome! The owner's changed, but business hasn't!{p}Please stop by!
+2957|I can't be bothered to be serious!
+2958|Huh?{p}How do you do things seriously again?{p}I was like that for so long, I forgot.
+2959|Thank you so much.{p}From now on, I'll live seriously!!
+2960|Whaaat!?{p}Oh well.{p}Then maybe I'll try being serious, just a little.
+2961|Welcome. This is Honmaka's{w20}.{w20}.{w20}.{p}Ble?{w60} Ble{w20}.{w20}.{w20}.?{p}{w10}.{w10}.{w10}.What was it again??
+2962|Welcome. This is Honmaka's{w20}.{w20}.{w20}.{p}Bra?{w60} Bra{w20}.{w20}.{w20}.?{p}{w10}.{w10}.{w10}.Brainbuster!!
+2963|Welcome. This is the temporary headquarters of Bless.
+2964|Welcome. This is Honmaka's{w20}.{w20}.{w20}.{p}Ble?{w60} Ble{w20}.{w20}.{w20}.?{p}{w10}.{w10}.{w10}.Temporary Bless headquarters, sir.
+2965|"Honmaka Bless: Temporary HQ"/- Young people, join us! -
+2966|This is... the Kowloon Hotel.{p}Hardly anyone stays here anymore.{p}It's 750G a night. Please stay.
+2967|You don't have enough money...
+2968|Ni hao! This is the Kowloon Hotel!{p}It's 750G a night. Please stay.
+2969|You don't have enough money!!
+2970|Then will you sneak a look at your diary?
+2971|We always have empty rooms.
+2972|This is a souvenir shop. Are you Japanese, sir? I love rich Japanese tourists!
+2973|This is a designer-brand armor shop! Everything's made to order!
+2974|How about a shiny weapon, polished every day?
+2975|They say there's a Bun King near this town who collects rare buns from all over the world.{p}But I have no idea where he is.
+2976|I used to be a Bless trooper. I gambled a little, and look at me now.
+2977|I'm gonna be a rich man's bride!{p}So I'm taking good care of my body already.{p}.{w10}.{w10}.{w12}Hey, what does it mean to "take good care of my body"?
+2978|Chief Wong: It really should be our own members going...{w40} {n19},{w16} don't die.
+2979|Chief Wong: ...The threat of Angkor Wat is gone, it's true...{p}But the people of this town are still as corrupt as ever... What in the world should we do...?{p}No, this is our town's problem.{p}We can't trouble you with it. Please be careful on your journey.
+2980|Chief Wong: Oh, {n19}!!{p}You came back!{p}It seems someone is secretly making that yellow powder and selling it...{p}Sadly, there are many people who buy it, too. Who in the world...?
+2981|Chief Wong: What!?{p}I see...... So that was it...{p}I understand. Please leave the rest to us!!
+2982|Chief Wong: Oh... It's you.{p}We never could stop that yellow powder...{p}And this is the result.
+2983|Chief Wong: What!? Boss Xiu!? I see...{p}But now this town will change, too...{p}Thank you so much! I thank you on behalf of the whole town!
+2984|Chief Wong: Oh! It's you!{p}Thanks to you, the whole town is starting to change!{p}Thank you! Thank you so much!
+2985|Professor Shroiset: I want you to go to Angkor Wat, in the south. Be careful, everyone!
+2986|Professor Shroiset: Now, where could the remaining God Stones be...?{p}We don't know yet, but they're probably sleeping in places you haven't been to...{p}You should be able to go west on the Trans-Siberian Railway now. Good luck!
+2987|Professor Shroiset: Hm? What's wrong, {n19}? Didn't you get on the Trans-Siberian Railway?
+2988|({n19} and friends told him about their promise to {n03}.)
+2989|Professor Shroiset: I see... I'm sorry to worry you.{p}...The yellow powder blowing in from Angkor Wat did stop, and the town went back to normal.{p}But it seems that powder is being sold on the black market...{p}We don't know where it comes from, but someone in town might...
+2990|Professor Shroiset: Oh, {n19}.{w20}.{w20}.{w20}.So that was it after all.{p}Hm!? By the way, the Trans-Siberian Railway train will be leaving soon!{p}You'd better hurry.{p}Leave this town to us!
+2991|Professor Shroiset: Oh, {n19}. Thank you for everything you've done!!{p}Hm!? By the way, the Trans-Siberian Railway train will be leaving soon!{p}You'd better hurry.{p}Leave this town to us!
+2992|Professor Shroiset: Oh, {n19}. Are you doing your best?{p}Leave this town to us!
+2993|Professor Shroiset: {n19}... I'm sorry. We were going to take care of this town ourselves...{p}But one day, everyone in town suddenly turned into monsters.{p}The rest is as you see.{p}If only we'd been stronger...
+2994|{n19}!{w10} You're here at last!{p}Don't be surprised.{w10} I'm Croiset's twin brother, Shroiset.
+2995|Professor Shroiset: I heard a lot about you, {n19}, from my late brother Croiset.{p}...{w25}I'm amazed you've made it this far.{p}{n19},{w20} {n01},{w20} {n02}.
+2996|Chief Wong: I've heard about you from Chief Akashi of Neo Kobe.{p}I have a favor to ask of you...{p}Would you go to Angkor Wat for us?
+2997|{n01}: Angkor Wat!
+2998|Chief Wong: As you can see, Honmaka is in ruins because of this strange yellow powder...{p}People who breathe it in go mad one after another. They run from reality and drown in a world of pleasure, in gambling and drugs...{p}Even we don't know how long we can stay sane...
+2999|Professor Shroiset: According to my research, the powder comes from Angkor Wat, in the south!{p}But Angkor Wat is under alien control, and there's nothing we can do right now.{p}That's why we'd like to ask you to take on this mission.
+3000|{n02}: Understood. {n19} and I will go.
+3001|{n01}: What are you talking about!? I'm going, too.{p}Right, {n19}?
+3002|Let's go!/You wait here!
+3003|What!? You're saying it doesn't matter either way!?
+3004|{n01}: Of course!
+3005|{n01}: {n19}! I'm going, no matter what you say.
+3006|Professor Shroiset: Then we're counting on you. I have high hopes for you, as members of Bless.
+3007|Chief Wong: We really should be sending an Attack Team...{p}But we can't gather enough troopers. Far from launching an operation, it's all we can do to protect this town.{p}I'm sorry, but we're counting on you.
+3008|Professor Shroiset: ...That's right. I forgot something important.{p}At Angkor Wat, there's a legend of a mysterious stone.
+3009|{n01}: A mysterious... stone?
+3010|Professor Shroiset: Yes. They say that whoever touches it is granted eternal youth and life.
+3011|{n01}: Could it be...?
+3012|Professor Shroiset: Croiset said it might be the same thing as the idol on Tsukubane Mountain...{p}But because of the aliens, we can't investigate it properly.{p}If you find out anything, would you let me know? I'm counting on you.
+3013|Chief Wong: According to our investigation, there's a secret switch in the right eye of the giant stone head at the entrance to Angkor Wat.{p}If you press it, you should be able to get inside.{p}...Be careful.
+3014|Chief Wong: What! You beat the aliens at Angkor Wat!?{p}Thank you!{w10} Thank you so much!{p}...Now this town is saved!!
+3015|Professor Shroiset: Oh, so there was a God Stone after all!{p}Then the legendary stones and orbs scattered all over the world may refer to a fourth and a fifth God Stone...{p}If so, there must still be more hidden God Stones!
+3016|{n01}: ......!
+3017|{n02}: ......!
+3018|Professor Shroiset: There are many legends like that in Europe, in particular.{p}{n19}, everyone, head west!{p}If you do, I'm sure the way will open to you!
+3019|{n02}: West...
+3020|Chief Wong: Leave this town to us.{p}It's true that this town still can't be called peaceful.{p}But from here on, it's our job.{p}I promise we'll turn it back into the peaceful town it used to be!{p}...{w30}We just heard that a train has arrived at Vladivostok Station on the Trans-Siberian Railway.{p}If you're heading west, you should take that train.{p}...Good luck.
+3021|Chief Wong of Honmaka Bless is out at the moment.{p}If you have business with him, please come back later.
+3022|Professor Shroiset has been studying Angkor Wat for a long time.{p}He says there's a mysterious stone there...
+3023|What! You beat the aliens at Angkor Wat!?{p}That's amazing!!
+3024|You went and beat the aliens for us, but the people of this town haven't changed at all.{p}Is there any point in protecting this town...?
+3025|I see{w20}.{w20}.{w20}.{p}Don't worry! We'll manage the rest ourselves!!
+3026|Thank you so much! Now the way people here think will start to change, too!!
+3027|This is Honmaka Bless... But there are hardly any troopers...
+3028|I hear a monk went alone to investigate Angkor Wat, in the south.
+3029|Everyone!{p}It's been a while!
+3030|The yellow powder is gone, but the dark cloud in people's hearts still hasn't cleared...{p}What in the world should we do...?
+3031|The dark cloud nesting in people's hearts is trying to burst out, with the help of the yellow powder...{p}At this rate, what will become of this town...?
+3032|What!?{p}Is that so?{p}Thank you so much.{p}Now this town is saved, too!!
+3033|You didn't just defeat the aliens. You helped to truly rebuild this town.{p}Thank you so much!
+3034|This is Honmaka Bless.{w10}.{w10}.{w15}.This town is rotten.
+3035|This is Honmaka Bless. ...{w20}Even if this town is rotten, we will never rot.
+3036|We don't know for sure where the yellow powder comes from, but it seems someone powerful in this town is pulling the strings...
+3037|I see...{w60} Boss Xiu was...{p}But we don't have to worry anymore.
+3038|We owe all our peace to you.{p}But from now on, we want to protect this town with our own strength!!
+3039|{n19}, I heard everything.{p}I can't go with you, but please take this with you.
+3040|(You got the Sanity Bracelet!)
+3041|Hm? Hmmm? Is there someone named {n01} with you?
+3042|Then never mind! ...{w20}Hic!
+3043|It's nice to be young. ...{w20}Hic!
+3044|Then it's time for work!
+3045|Maaail! It's the mailman, delivering anywhere in the world.{w40} ...{w20}Hic!{p}Um, you're {n01}, right? It's express mail.
+3046|({n01} got a letter...{p}It's from {n03}!)
+3047|That was the mailman who never shows his hard work. See yaaa!
+3048|({n01} read the letter...){p}"{n01}, everyone, how are you? I'm fine.{p}Don't worry about me. Just go and beat up those aliens and monsters.{p}{n01}... I can't say it to your face, so I'll say it in this letter.{p}I love you, {n01}!{p}...See yaaa!"
+3049|Happiness comes on a yellow powder!
+3050|Damn, and I was happy for free...{p}Why did it have to disappear!?{p}My yellow powder of happiness!
+3051|...Hilarious Honmaka, happy Honmaka, everybody's Honmaka, Honmaka!!
+3052|...Hilarious Honmaka, happy Honmaka, everybody's Honmaka, Honmaka!!{w120}{p}......By the way,{w30} you can't get the yellow powder anymore? Honmaka?
+3053|I hope this town becomes decent, little by little...{p}...No, I'll make sure it does!
+3054|My daddy said he'd come home with looots of money.{p}I can't wait!
+3055|That child's father spent all his money gambling and disappeared.{p}I feel so sorry for the poor child...
+3056|Honmaka... Honwaka...{p}Honwaka... Fuzzy waaarm!!
+3057|Boo hoo hoo{w20}.{w20}.{w20}.{p}So it wasn't a dream!
+3058|{w20}.{w20}.{w20}.It's no...{w30} It's no use!!
+3059|Welcome! Hm? You're... outsiders!?{p}Go home! The boss gets mad if we sell yellow powder to outsiders!
+3060|The boss stopped supplying the yellow powder, so the price shot up!{p}I'm an overnight millionaire!
+3061|The yellow powder has started going around again! I just can't stop smiling!
+3062|I can't get the yellow powder anymore, again.{p}Honestly, business is really, really hard!!
+3063|...I feel like I was in a long dream.
+3064|Come on, come on! No business with poor folks!{p}How about some yellow powder, the specialty of Honmaka?{p}...Hm? What, you're outsiders!? Go away!
+3065|Ever since the yellow powder disappeared, business has been terrible!{p}It makes me so angry!
+3066|Now, step right up! If you want a taste of heaven on Earth, buy the original yellow powder!
+3067|Now, step right up! This is the very last one!!
+3068|...What in the world was I doing...?
+3069|Please... sell me some yellow powder...{p}I'll pay you later, I promise... Please...
+3070|I can't get any yellow powder...
+3071|......{w60}{p}I couldn't have afforded it anyway.
+3072|...My head hurts...
+3073|I'm squeezed dry.
+3074|"...Trans-Siberian Railway News...
+3075|The train to Moscow is not yet scheduled to depart."
+3076|The train to Moscow is scheduled to depart shortly!"
+3077|Service is suspended due to a derailment. No estimate for recovery."
+3078|This is the rich, high-class part of town, Honmaka Rich Town. It's 100G to go in.{p}.{w12}.{w12}.{w15}But today's special service: it's free! Please go through.
+3079|...{w30}Want to hear something? Then pay 100G.
+3080|(Will you pay?)
+3081|Welcome to Honmaka, the town of fine food and gambling!
+3082|Hey, you don't have enough money!
+3083|......
+3084|Honmaka Bless is up here.{p}They say there's an important operation, but we just can't gather any troopers...
+3085|Huh, you beat the aliens at Angkor Wat!?{p}...You can do anything if you try, can't you?
+3086|Honmaka is changing, little by little.{p}Another young person joined Bless today!!
+3087|There's no decent food lying around here, woof.{p}Grrr...
+3088|D-Don't stop meee!! I'm going to diiie!!{p}.{w10}.{w10}.{w15}Huh? A rooftop isn't a place to jump off?{p}It's "the place closest to the blue sky"?{p}.{w10}.{w10}.{w15}You idiot! I'm going to diiie!!
+3089|({n19}'s party had all their money taken.)
+3090|({n19}'s party's HP dropped to 1.)
+3091|No!! If you look behind the dream, you'll get hurt.{p}.{w10}.{w10}.{w12}You'd better get out of here, quickly.
+3092|Welcome, come in, come in! This is the place of dreams, Honmaka Kowloon Town!
+3093|It's 2000G to leave. I won't let you through unless you pay.{p}"Getting in is easy..." and all that! ...Huh? You're from Bless?{p}That doesn't matter!!{p}(Will you pay?)
+3094|Come again!
+3095|You don't have 2000G!
+3096|Poor folks, get out!
+3097|I won't let you through until you pay!
+3098|Welcome! This is the "High-Low" game.{p}Now, you're sure to win the next one.{p}It's 1000G a go. Triple your money if you win!
+3099|Will you play?
+3100|High or low?
+3101|Low
+3102|High
+3103|Now, let's roll!
+3104|Oh dear, you don't have enough money. Sell your equipment and come back!
+3105|It's looow!
+3106|You wiiin!!
+3107|It's hiiigh!
+3108|You looose!
+3109|Welcome! This is the "Big-Small" game. Now, you're sure to win the next one.{p}It's 100G a go. Double your money if you win!
+3110|Big or small?
+3113|Oh dear, you don't have enough money. Sell your items and come back!
+3114|It's smaaall!
+3115|It's biiig!
+3116|Welcome! This is the "Odd-Even" game. Now, you're sure to win the next one.{p}It's 3000G a go. Five times your money if you win!
+3117|Odd or even?
+3118|Odd
+3119|Even
+3120|Oh dear, you don't have enough money. Sell your friends and come back!
+3121|It's oddd!
+3122|It's eeeven!
+3123|Rich or poor, it makes no difference!!
+3124|You don't have enough money!
+3125|...Should I choose money, or love...? Hey, what should I do?
+3126|Rather than money, rather than love, I'd rather have you.
+3137|{n01}: Didn't I tell you!? I knew he'd come!
+3138|{n02}: ...{n19}! Now, let's go!
+3139|{n04}: {n19}... Thank you. Thank you so much!{p}Let us fight together!
+3140|({n04} joined your party!)
+3141|{n01}: So you're the boss around here!!
+3142|Vishnu: Heh heh. I didn't expect you to make it this far... How futile...
+3143|{n04}: We won't know if it is futile until we try!
+3144|Vishnu: How foolish...{p}Do you think you can match us, who have power equal to the gods?{p}If you'd just breathed in the yellow powder like good children, you could have died without a thought...
+3145|{n02}: ...So that powder really was...!
+3146|{n01}: I'll never forgive you!!
+3147|Vishnu: Oho... This power... I see. So you were chosen by those stones!
+3148|{n01}: !!
+3149|{n02}: ?!
+3150|{n04}: ...What did you say!!?
+3151|Vishnu: Interesting! Then show me that power! Show it to me, the great Vishnu!
+3152|Vishnu: Defeating me changes nothing... You humans are destined to perish...{p}Taste your own powerlessness{w60}...{w60}
+3153|{n04}: Now... Honmaka, too, is saved.
+3154|{n02}: That alien... seemed to know about the God Stones.
+3155|{n04}: To be chosen by a God Stone... What does it mean...?
+3156|{n01}: There should be one here too, right?
+3157|{n02}: Yes. {n19}, let's look for it.
+3158|{n02}: Wait, {n19}!
+3159|{n02}: I sense a mysterious power from that direction...
+3163|(A stone is placed on the altar...)
+3164|{n04}: Oh...
+3165|{n02}: I knew it...
+3166|{n01}: So here it is.
+3167|({n19}'s Chakra Level is now 3!)
+3168|({n01}'s Chakra Level is now 3!)
+3169|({n02}'s Chakra Level is now 3!)
+3170|({n04}'s Chakra Level is now 3!)
+3171|{n02}: The third God Stone...
+3172|Oh! You're awake!
+3173|The others seem to be all right, too.
+3174|{n01}: Did you guys save us?
+3175|{n02}: Who are you...?
+3176|Ton: We have been training here at Angkor Wat for a long time.
+3177|Chin: By order of our master, we were keeping watch so that no one would wander into this place.
+3178|Kan: Our master went to defeat the aliens inside, all alone...{p}We wanted to help him, but we aren't strong enough to defeat that flower...
+3179|{n01}: How did this master of yours get inside?{p}You're in big trouble if you breathe in that flower's powder, right?
+3180|Ton: Through long years of training, our master can make his body as hard as stone.{p}In that state, he broke through the courtyard where the flower is.{p}...It's impossible for an ordinary person.
+3181|Chin: Please! Please help our master!{p}Even for him, all alone...
+3182|Kan: It may be a monster, but it's still a plant.{p}If you cut off its source of nutrition, perhaps...
+3183|(The door is shut... You can hear a terrible voice coming from inside...)
+3184|Ton: ...We have nothing here, but will you rest?
+3185|Please be careful.
+3186|Ton: Master! Everyone! I'm so glad you're safe.{p}...We have nothing here, but will you rest?
+3187|Ton: I'll wait forever.{p}By the way, will you rest?
+3188|Then will you sneak a look at your diary?
+3189|Chin: ...Hurry... Our master...
+3190|Chin: Master!{p}The yellow powder has stopped, but it seems the alien is still alive in the back.{p}Please be careful!
+3191|Chin: Master {n04}, please come back safely.
+3192|Chin: Master {n04}!{p}We found a mysterious scroll deep inside Angkor Wat!{p}We can't read it, but perhaps you can, Master...{p}Here it is!
+3193|({n04} read the scroll...)
+3194|({n04} learned Chant!){w98}
+3195|Chin: That's our master for you! I'll keep up my training, too!
+3196|Kan: It's a plant... If you cut off its source of nutrition, perhaps...
+3197|Kan: Master! You're safe!{p}Please be careful!
+3198|Kan: Everyone, please be careful. It's not much, but please take this with you.
+3199|(You got an Effort Bun!)
+3200|Kan: I'll give you more when I make another batch of "Effort Buns".
+3201|{n01}: Wh-What's this...?
+3202|{n02}: ...What a huge flower!
+3203|{n01}: So this is what was making the yellow powder!
+3204|{n02}: ...No! It's dangerous to breathe any more of this powder!{p}First, we have to do something...{w10} about that...
+3205|{n01}: {n02}!
+3206|{n01}: ...Huh?
+3207|...Somehow... I'm...
+3208|...feeling... strange... too...
+3209|{n01}: We can't go on like this...
+3210|{n02}: First, we have to do something about this flower...
+3211|{n02}: The flower... has withered!
+3212|{n01}: Now we can go inside!
+3213|{n01}: Is this... what's left of a gigantic flower?
+3214|{n02}: It seems the flower underground was sending nutrition to this gigantic flower...
+3216|Master!
+3217|{n04}: Oh! You're all safe!!
+3218|Ton: Master {n04}!
+3219|Kan: You finally did it!
+3111|Small
+3112|Big

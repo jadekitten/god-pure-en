@@ -1,0 +1,270 @@
+420|Professor Croiset: ...What do you want? Why did you come to Earth!?
+421|We've no need to tell an insect like you! ...Hm?
+422|So there was still an insect left... Kill it!
+423|Oho... Not bad. But how about this!!
+424|Hmph! You're a tough one! But this is the end!
+425|Professor Croiset: {n19}! Awaken, {n19}!
+426|Professor Croiset: There's a mysterious, unknown power sleeping within you!
+427|Shut up, old man!
+428|{n19}: Professor!
+429|You!{w20} ...That power!?
+430|It can't be... An insect like you...{w20} can use...{w30} that power...!
+431|Professor Croiset: Be careful!{p}Oh, that's right. When you're hurt or tired, get some rest on the futon there.
+432|Professor Croiset: Oh, {n19}!{p}Do you feel like going to Tsukubane Mountain and touching the God Stone again?
+433|(Professor Croiset has already breathed his last...)
+434|Professor Croiset: ...{n19}!{w20} Is that you, {n19}!? You've finally done it...!{p}That is the mysterious, unknown power that slept in your brain.{p}...And it's the only trump card we have against the aliens...
+435|Professor Croiset: I have been researching that power for a long time...{p}I've written the details down in this.{p}These are the fruits of my research. If you're ever in trouble, look through it...
+436|(You got Croiset's Notes!){p}(Press the □ button to read the notes.)
+437|Professor Croiset: ...{n19}, go to the Bless in Neo Kobe.{p}There is another person there with an unknown power.{p}{n19}, hurry!{p}Unleash the unknown power sleeping in your brain and defeat the aliens!{p}When you had no memory, you kept murmuring these words.{p}"Where do we come from, and where are we going...?"{p}If you defeat the aliens, I'm sure you'll find the answer.{p}...I don't have long.{w20} Don't mind me, go!
+438|Professor Croiset: ...What are you doing!? Hurry and go!{p}...The aliens could come back at any time.{p}As you are now, you're still no match for the elite of the alien army.{p}Set out on your journey, {n19}. And learn to master that power, more and more...{p}Only then will we humans be able to stand against the aliens.{p}......{w30}The rest{w20} is up to you.
+439|Professor Croiset: ...{w30}Farewell...{w30} {n19}.{p}Become{w30} strong.{w20} Stronger...{w50} than{w60} anyone{w50}...
+440|(There's a futon. Will you sleep?)
+441|(Then will you just write in your diary?)
+442|(It's in no condition to sleep on...)
+443|Then will you read your diary?
+444|Come anytime.
+445|"July, 2009"{p}"Special Ward: {n19}"/- Nothing unusual at present{w30}.../Memory loss persists{w30}.../Connection to the "mystery stone" unknown{w30}... -
+446|"Out of order"
+447|({n19} touched the fragment of the strange stone!)
+448|({n19} felt a little strange...)
+449|"Bless, Tsukubane Branch"/Authorized personnel only!!
+451|Professor Croiset: But in my despair, I found you there.{p}You were sleeping quietly, as if something were protecting you...{p}However, you had lost all of your memories.{p}From your bag and hat, I was barely able to learn your name, {n19}...
+452|Professor Croiset: And here, I finally discovered the God Stone.
+453|Professor Croiset: But the God Stone gave me no power at all...
+454|Professor Croiset: Against the overwhelming might of the aliens, the armies of the world were helpless.{p}So I decided to fight them by unleashing the "mysterious power" sleeping in the human brain, which I had long been researching.
+455|Professor Croiset: Since ancient times, this Tsukubane Shrine has held an idol called the "God Stone".{p}It's a mysterious stone with many legends... I came here to investigate it...
+456|Hey, {n19}. Huh? What's wrong? You're spacing out.{p}It's dangerous up ahead, so I can't let you through without Professor Croiset's permission.{p}...But you already knew that, right?
+457|Hey, {n19}. The professor contacted me about you.
+458|But climbing this mountain with that equipment is crazy. Equip a weapon first!
+459|This mountain is crawling with monsters, so be careful.
+460|Oh, that's right. Take this with you!
+461|This mountain is crawling with monsters, so be careful.
+462|Ugh...{p}Suddenly, the aliens attacked......{p}*cough*
+463|- DANGER.........
+464|This is Tsukubane Mountain, famous for its toad oil... Or it used to be.{p}Tsukubane Village at the foot of it was destroyed ten years ago.{p}If you're tired, want to spend the night? It's 100G.
+465|You don't have enough money!
+466|Want to read your diary?
+467|Do as you please.
+468|(But you already have 99 of {n12}!)
+469|(You left {n12} behind...)
+470|({n19} found {n12}!)
+471|DANGER! KEEP OUT!/- A request from Tsukubane Bless
+472|({n19} gazed at the distant towns.{p}...You can no longer see your hometown...)
+473|Batty: ...You'd better remember this!
+474|{n02}: What's that? ...A statue?
+475|{n04}: ...No... It's alive!
+476|Poseidon: Heh heh heh. What foolish creatures...
+477|{n01}: So you're the boss of the aliens!
+478|Poseidon: ...My name is Poseidon.{w40} King of Atlantis.{p}{w40}Know now that all your battles have been in vain.
+479|{n01}: {n19}! Let's get out of here!
+480|(It's sealed...)
+481|(Where do we come from, and where are we going?)/(Atlantis)
+482|My, my, {n17} is KO'd. It will cost {n0d}G. Shall I heal them?
+483|My, my, {n17} has turned into a monkey. It will cost {n0d}G. Shall I heal them?
+484|My, my, {n17} is poisoned. It will cost {n0d}G. Shall I heal them?
+485|My, my, {n17} is paralyzed. It will cost {n0d}G. Shall I heal them?
+489|Hey! You there!
+490|Don't move!
+491|You! Who are you!?
+492|What!? The professor!?
+493|...Hurry and inform the Chief!
+494|{n19}!
+495|Professor Closet is waiting for you in her laboratory!
+496|I can't believe the professor...{p}Hurry and report to the Chief!
+497|This is Under Neo Kobe.{p}Unauthorized entry is forbidden.
+498|Ah,{w10} you're...{w20} The Chief is waiting for you. Please hurry to the operations room!
+499|{n19}! Please go through, and be careful!
+500|Oh yes, Professor Closet is waiting for you in her laboratory!
+501|It seems there are still aliens left outside.{p}Please be careful as you continue your journey.
+502|{n19}! Professor Closet is waiting for you in her laboratory!
+503|Please be careful!!
+504|This is terrible...! I don't know how long this underground city will last...!
+505|The Chief is in the operations room in the back.{w25} Hurry!
+506|At least it's safe inside this city.
+507|The Attack Team made it back safely!{p}It's all thanks to you.
+508|It's still dangerous outside! Please stay safe!
+509|By the way, Professor Closet was looking for you...
+510|The Chief is waiting. Please hurry.
+511|Good work out there! Please make yourself at home!
+512|Leave this city to us!
+513|This is terrible! It's all we can do to keep people from panicking!
+514|{n01}. {n19}.{w20} Welcome back.{p}We've been waiting for you.
+515|{n01}! Welcome back!{w40} ...I'm so glad you're safe.
+516|This here's Under Neo Kobe, built underground to hide from the aliens.{p}This is the real Neo Kobe!{p}The city up top is just for show, to fool the enemy!
+517|You beat Dr. Z!? 'Cause of him, my Pochi got turned into a monster.{p}Thanks for avengin' him!
+518|Yo, pal!{p}Been hearin' a lot about you guys lately.{p}Keep it up and wipe the floor with them aliens!
+519|Don't it feel like it's gotten hotter?{p}...Could it be 'cause Mt. Fuji erupted...?
+520|Hey, I heard! You made mincemeat outta the aliens at the Sea of Japan Meteorite!{p}That's really somethin'!
+521|Hey, I heard! You're makin' mincemeat outta aliens all over the world!{p}That's really somethin'!
+522|Under Neo Kobe's split into the city district and the Bless district!{p}Go left for the Bless district, right for the city district!{p}They're connected by other tunnels too, so have a look around!
+523|Hey, I heard all about it! You really did it!
+524|I ain't just wanderin' around. This here's a patrol.{p}Man, I'm busy, so busy!
+525|This is bad! This is real bad!!
+526|Well, leave this city to us!{p}We'll take care of whatever small fry are left!
+527|If you get poisoned or KO'd, come here.{p}Huh? "Instead of a church"?{w20} You can't heal injuries at a church.{p}...Hey,{w20} hasn't someone told you that before?
+528|Puff-puff?{w20} Please don't fool around at a time like this!
+529|I'm so busy, I don't even have time to fall in love!{p}You're in the way! Move, move!
+530|Damn it! Just you wait, aliens!
+531|What a shame! If I weren't injured, I'd be out there too...
+532|Nuuurse, my athlete's foot isn't cured yet, so I don't have to leave the hospital, right?{w40} ...So itchy.
+533|This tunnel isn't finished yet.{p}If you're going to Bless, go around through the city.
+534|This is still under construction.{p}Good grief, I want to finish up and go have a drink...
+535|Here we look after children whose parents were killed or abducted by the aliens.{p}The surface is dangerous, so I feel bad that we can't let them play outside...
+536|Come on, everyone, please be quiet!
+537|Thanks to you, we can let them play outside now and then.{p}On behalf of the children, thank you.
+538|Come on, everyone, be quieeeet!
+539|If only I could show these children a peaceful Japan...{p}But is it hopeless now...?
+540|Watching these children teaches me so many things.{p}They're all such good kids!
+541|Them stupid aliens took my ma.{p}I wanna get stronger.{w40} I wanna get stronger!
+542|Oh, it's you!{w25}{p}I'm gettin' stronger, bit by bit.{p}Someday, I'm gonna save my ma from the aliens.{w25} Just you watch!
+543|Hey, wasn't there a huge earthquake just now?
+544|Hey, you guys! I'm the one who's gonna avenge my pa and ma!{p}So don't go buttin' in!{p}...But,{w30} well,{w30} thanks.
+545|Hey, you guys! Are you hangin' in there?{p}I'm doin' my best too!
+546|Hey, mister. Do you know my papa?
+547|I hope he comes home soon...
+548|He went to Tsukubane Mountain to protect an important professor!{w20} Isn't that great!?
+549|They say Papa's on a business trip to a faraway country.{w25} I hope he comes home soon...
+550|That was a surprise!
+551|I have a feeling Papa isn't coming back.{p}But I'm not sad!{p}Papa said he'd always be with me!
+552|The Attack Team soldiers went to beat up the aliens!
+553|Will you do me a favor?
+554|Beat up the aliens for me!
+555|...I'm sorry. That was selfish of me...
+556|Is Japan going to sink because of the earthquake? ...That's not true, is it?
+557|See! It's just like I said!{p}I knew you'd never lose to those aliens!
+558|Yay! Yay!!
+559|Are you strong, mister? Wow!
+560|I want to play outside soon...
+561|Did ya know?
+562|The captain of the Attack Team's super strong!{p}Aliens are nothin' to him!
+563|The Attack Team set out for Inuyama Zoo!
+564|I can't believe it!
+565|They say there's someone as strong as the captain!
+566|There ain't nobody like that! Right!?
+567|Somebody saw a gigantic snake up north.{p}And they say it had eight heads!
+568|At last, or should I say, finally...
+569|They say Mt. Fuji erupted!
+570|Huh? What d'ya know? Tell me!
+571|Tch!
+572|You ain't from around here, are ya?{p}Ah,{w20} it's fine, it's fine. We snuck in here ourselves, so don't worry about it!
+573|I heard you were the star at Inuyama Zoo!{p}That's my boy! I knew you had it in ya!
+574|Life's gotten a whole lot nicer lately!{p}And it's all thanks to you!
+575|Just when I thought life had gotten a whole lot nicer, this happens...
+576|Humanity wins,{w30} the aliens leave Earth,{w30} and the world's at peace.{p}I wanna see that three-homer streak real soon...
+577|I came here to spread the way of Myaa, myaa!{p}...But{w20} the takoyaki here's not half bad either, myaa...
+578|What! You beat the aliens at Inuyama Zoo, myaa!?{p}Hmm... Then the way of Myaa has spread one step further, myaa!
+579|...Oh? Could you be the honorary citizen {n19}!?{p}I've heard all about you, myaa! ...Be happy with Princess Myaa, myaa!
+580|Oh! That's right!{p}Please take this, myaa!
+581|I can't stand earthquakes, myaa! Somebody do something, myaa!
+582|That's our honorary citizen! I'm so proud, myaa!
+583|Now that's what I'm talking about! I'm so proud, myaa!
+584|The Chief told us to wait here.
+585|What's going on in there!?
+586|The Chief went inside, but...
+587|What's going on...?
+588|The bar manager came and told the Chief there was trouble.{p}We tried to stop him, but the Chief went in alone...
+589|They say a ghost appeared!
+590|"WAAAH!!"{w40}
+591|{n01}: That voice...! All right! Let's hurry!!
+592|It sounds noisy up above...
+593|Everyone! Please go through!
+594|This passage leads to the headquarters of Neo Kobe Bless.
+595|Welcome. A room is 300G per night. Will you be staying?
+596|I'm sorry, but you don't have enough money.
+597|Then will you sneak a peek at your diary?
+598|We look forward to seeing you again.
+599|The GREAT person in Bless with psycho power?{p}OH!{w5} Don't you mean the Captain?{p}...I THINK so! VERY much!{p}{w5}You want to know about HIM?
+600|He is my best FRIEND.{p}Long ago, he was in the ARMY of AMERICA.{p}Now, somehow he is in the Kobe Bless.{p}GREAT super powers. His Psycho is psych-tacular!
+601|If you don't ask,{w10} I don't tell.{w10}{p}Then we go nowhere.{p}ONE MORE question!
+602|OH! I'm glad the Captain is safe.{p}I KNEW his Psycho was psych-tacular!{p}...By the way, a religion called Fatimaism is popular in Kyushu.{p}They say if you join, the aliens won't attack you.{p}Fatima? What's-a-matta?!
+603|OH! {n01}! Are you well? You still go on your journey?{w20} Go with CARE.{p}HAVE A NICE JOURNEY. BYE-BYE.
+604|Chief Akashi: He's a bit too much for us. I'm sorry, but please get rid of him!
+605|Ken: Yo!!{p}I hear you guys are pretty famous.{p}Well, someday I'll be too...!!
+606|Oh! It's you!{p}I'm the one you saved under Izumo Shrine.{p}It's not much of a thank-you, but please take this!
+607|(But you already have 99 of {n12}!)
+608|I'm a waitress here now.{p}Please make yourselves at home!
+609|These days, no place can be called safe.{p}All I can do is wait tables here, but I'm going to live my life to the fullest!
+612|Batty: Ah! It's you!
+613|Batty: Why are there two {n19}s!!?
+614|Ken: ...Like I said! I'm not {n19}!
+615|Ken: So you're {n19}! Do something about this thing, quick!
+616|Batty: Damn it! Then I'll just start over from the beginning!!{p}{w30}Liiiights!
+617|Batty: Music!{w30} Start!!
+618|Batty: Who is it!? Who dares disturb my sleep!?{w60}
+619|Batty: Spotlight!!
+620|Batty: O-Oh no.{w80} I can't stand bright places...{w60} GYAAAH!{w90}
+621|Batty: You'd better remember this!{w100}
+622|{n01}: What was that all about?
+623|Ken: Not bad, you guys!{p}The name's Ken! Nice to meet you!{p}Oops, no time for this! Gotta get ready for the show!
+624|Chief Akashi: Well done, both of you!{p}I'm going back to my office, so come see me later.
+625|Chief Akashi: Oh! It's you two!
+626|{n01}: Chief! What's this...!?
+627|Chief Akashi: I heard a commotion, so I came and found that thing hiding in a corner of the bar.{p}When I tried to catch it, that band member jumped out...
+628|Batty: Take that, and that, and that! How dare you disturb my sleep!{p}Damn you, {n19}! Take that! And that!!
+629|Ken: Like I SAID! I'm not "damn {n19}"!{p}You're ruining our show! Get lost, you rotten bat!!
+630|Batty: EEEEEK!!!! How dare you say that to a cutie like me!!{p}Take that, and that, and that, and that!!!
+631|Chief Akashi: ...So that's how it is. He's a bit too much for us.{p}I'm sorry, but would you get rid of him?
+632|{n01}: That bat... Is he a friend of yours?
+633|{n01}: ...Choose your friends more carefully!
+634|{n01}: I figured.
+635|{n01}: Oh well. All right! Let's go!
+636|Welcome to Bar Tsutenkaku! Drink up!!
+637|Alcohol is good medicine!{p}Good medicine tastes bitter!{p}That's why beer is bitter!{w20} Wahaha!{w30} Hic!
+638|We may be underground, but it's not like we're hiding.{p}In any age, the resistance comes from the underground! ...Get it?
+639|Drink and music are the only entertainment in this closed-off space.{p}Well, as long as we can still enjoy life, humanity's not done yet.
+640|All right! Tomorrow's omelet rice!
+641|Welcome, newlywe{w20}.{w20}.{w20}. I mean, welcome, customers!{p}Drink up!!
+642|Hic...{w30} Who could fight aliens sober...?{w30} Hic.
+643|We're still tuning up.{p}We'll play in a little while!
+644|Rock music, in times like these?{p}It's BECAUSE of times like these that we need rock!!
+645|The guy who was playing guitar over there went off to look for bandmates.{p}...I told him not to, since it's dangerous outside.
+646|You know the guy who was playing guitar over there?{p}He's pretty famous now.
+647|Neo Kobe is lucky to have Bless, but other towns have a hard time defending themselves.{p}I guess that's why a town like Myaa Town came about.
+648|"Jukebox - 100G per song"
+649|(Put in money?)
+650|(You don't have enough money...)
+651|"Please select a song."
+652|Song 1/Song 2/Song 3/Song 4
+653|Oh no, you can't cancel!{p}Choose one more time!
+658|How about some stylish weapons, the pride of Neo Kobe?
+659|Come on in! How about some armor?
+660|Step right up! We got new weapons in! Buy somethin'!
+661|It's the latest armor! Take a look!
+662|This is the operations room. An important operation is under way, so unauthorized entry is forbidden.{p}Do you need something?
+663|What! Professor Croiset...!{w20} Understood. Go report to the Chief!
+664|The Chief is busy. Come back another time.
+665|Mind your manners with the Chief!
+666|The Attack Team was wiped out!? ...What are we going to do...?
+667|Oh, it's you! Please, go in!
+668|Oh, it's you!{p}The Chief is currently in the city district.{p}Something seems to have happened at the bar...
+669|I heard you saved the Chief!!{p}That's {n19} and Captain {n01} for you!
+670|Oh, everyone! The Chief is waiting!
+671|This is Professor Closet's laboratory.{p}She's in the middle of research and has ordered that no one be let in.{p}If you need something, come back later.
+672|Professor Closet has gone to see the Chief.{p}Please go there.
+673|Oh, {n19}!{p}The professor is with the Chief now.
+674|Oh, welcome.{p}The professor is waiting. Please go in!
+675|Platoon Leader: While the Attack Team is out, we'll protect Neo Kobe!!{p}And for that, train!{w20} Train!
+676|Platoon Leader: ...These are all rookies, still wet behind the ears.{p}They're no use for rescuing the Attack Team...{p}Damn! If only they'd trained more!
+677|Platoon Leader: To protect Neo Kobe, I need to turn these kids into real troopers.{p}And for that, train!{w20} Train!
+678|Platoon Leader: I need to turn them into real warriors like you.{p}And for that, train!{w20} Train!
+679|Attennnn-TION!!
+680|We didn't make it onto the Attack Team...
+681|The Attack Team's in trouble!? ...But we'd only slow them down...
+682|We'll avenge the Attack Team!
+683|It's a shame I didn't make the Attack Team, but I'm relieved I don't have to go through anything scary.
+684|If the Attack Team loses, it'll be our turn next...{p}I don't like this...
+685|I wonder if we can get strong too...
+686|I'll definitely make the next selection!
+687|Damn it! If only I'd been with them!
+688|I'm definitely joining the next operation!!
+689|Will our weapons even work on aliens...?{p}It'd be different if we had mysterious powers like the Captain...
+690|That's our Captain! Someday I'll...{w20} That's what I keep telling myself!
+691|I've never been in real combat.{w20} I don't want to die...
+692|I hope the war ends soon...{p}Then I'm going to be a florist!
+693|We have no chance of winning this war...{w20} You think so too, right?
+694|I knew it.{w15} *sigh*...
+695|You're right.
+696|When I hear the stories about you, I start to feel like we might just make it.
+697|Neo Kobe Bless is the last Bless left in Japan.{p}If it falls, Japan is finished...
+698|Oh, you're... I've heard about you.{p}But I doubt you're a match for the Captain yet.
+699|To use even the forces of nature... Damn those aliens...!

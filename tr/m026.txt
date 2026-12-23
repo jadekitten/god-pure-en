@@ -1,0 +1,241 @@
+7466|Please wait!
+7467|Um, this is a present from Miss Kouran.{p}She said she doesn't need it anymore...
+7468|(You got the Trans-Siberian Railway Ticket!)
+7469|Miss Kouran said to tell you thank you so much.
+7470|Past here is the room of Boss Xiu, the most powerful man in Honmaka!{p}No one may enter without permission!
+7471|Past here is the room of Boss Xiu, the most powerful man in Honmaka!{p}Boss Xiu is very busy. He sees nobody without an appointment!
+7472|Past here is the room of Boss Xiu, the most powerful man in Honmaka!{p}Hm? You want to meet Boss Xiu?
+7473|Normally, I couldn't let you see him, but...
+7474|Hm? That's the young lady's ring! Please excuse me! So you're friends of hers!{p}Please, go right in.
+7475|But you scratch my back, I scratch yours. Give me some of that "yellow powder", and I just might let you through!
+7476|Hm... That's it!{p}That powder you've got there! Give it to me, and I'll let you through!
+7477|(You gave him the Yellow Powder!)
+7478|Xie xie! Please, go right in.
+7479|I'm not forcing you!
+7480|Hmph! Then forget it!
+7481|You can go in, but... don't tell Boss Xiu!
+7482|When you buy Honmaka souvenirs, make sure they have our very own "Honma Mon" mark!
+7483|Long ago, this was a very prosperous place...{p}But then a strange drug that turns people into monsters began to spread...{p}And now, look at it.
+7484|Ling Ling: Welcome to Kowloon Tower, the tower of dreams! I'm Ling Ling, your guide. What do you want to know?
+7485|About this town...100G/About Boss Xiu...100G/About the aliens...100G//Quit
+7486|Thank you so much!
+7487|Is there anything else you want to know?
+7488|Ah!! You're...{p}I'm not telling you anything more!!!
+7489|Here in Honmaka, there's Kowloon Tower, where the very rich Boss Xiu and his people live,{p}and all around it are the junk boats where the poor people live!{p}Well, the junk boats outside are just an extra, so don't pay them much mind!{p}But there's nowhere to stay in this tower, so if you want to spend the night, you'll have to use the filthy inn in the junk boat town!{p}...It has weird bugs.{p}Well, it may be just right for you people!
+7490|You don't have enough money!
+7491|Boss Xiu is the ruler of this town! He's very rich!{p}Everything above the second floor of this tower belongs to him!{p}Too bad, but it's off limits to outsiders!{p}Boss Xiu has connections everywhere. Rumor has it that's the reason the aliens don't attack this town!{p}Boss Xiu has just one relative, a Chinese beauty named Kouran!{p}Well, that has nothing to do with you people!
+7492|The aliens around here seem to be based in Angkor Wat, to the south!{p}Bless members went to look into it many times, but they say not one came back!{p}Some people say they saw a giant lizard or snake or something...{w30} Well, that's got to be a lie!{p}If you're going to Angkor Wat, you have to go north first, then circle around from the west!
+7493|(I've got some secret info! It's a little expensive, though! Will you pay 500G?)
+7494|(On a small island south of this town, there lives a strange old man.{p}They say he collects the flavors of buns from all over the world.{p}He has all sorts of odd things, and he rewards people who tell him about a flavor!{p}But you can't get there by land, so there's no way to be sure.{p}Too bad, but that's life!)
+7495|I don't care anymore. I'll just leave eeeverything to Boss Xiu, and go la-la-la...
+7496|The price of yellow powder has gone up lately, and I'm in trouble...{p}I even sold my house...
+7497|La-la-la-la-la...{p}Come to think of it, I haven't seen my wife lately...{p}.........{w30}/.........{w30}/.........{w30}/...{w30}Oh well.{p}La-la-la-la-la...
+7498|What!?{p}You mean I can't get any more yellow powder!?{p}N... Nooo...
+7499|If only I'd never touched that drug, my wife would... Ohh...
+7500|I'm going la-la-la with my husband. It's all right. I've given up on thinking.
+7501|Dear...{w30} How much do you think this jewel would sell for...?
+7502|He should be out!
+7503|Ohh! You're the ones who...!{p}Thank you so much!
+7504|My, this place is heaven!{p}Of course... only for people with money.
+7505|Please... Just a little. Spare me some change...
+7506|La la-la-la~ Are you happy~?
+7507|N... Nooo...{w60}{p}What am I supposed to cling to from now on?
+7508|I knew it was wrong.{p}...I wonder if I can still start over...
+7509|Ah! Aren't you the honorary citizen of Myaa Town, myaa!?{p}I'm so moved to meet you in a place like this, myaa!
+7510|That's it! We're both spreading the way of Myaa, so I'll help you out, myaa!
+7511|(You got 5000G!)
+7512|Keep up the good work, myaa!
+7513|Joy: Mmm! This is the best!
+7514|Apple: So you are {n19}.{p}How do you do?
+7517|Ken: {n19}! If it isn't {n19}!
+7518|Ken: It's been a while! Not since Snow Village!
+7519|{n01}: You...! How did you get to the continent!?
+7520|Ken: Don't sweat the details!! Music knows no borders!
+7521|Ken: Ahem! Oh yeah, let me introduce this town's songstress! This is Kouran!
+7522|Ken: Kouran! These guys are my friends. They're on a journey to defeat the aliens.
+7523|Kouran: Pleased to meet you. My name is Xiu Kouran.{p}Ken has been so good to me.
+7524|Ken: And that guy banging the drums over there is Wang. Hey! Wang!
+7525|Wang: It is an honor to meet you. I am called Wang.
+7526|Ken: He may look like that, but he's a first-class drummer!{p}...All right! To celebrate meeting again, we'll play you a song!
+7527|Ken: {n19}!
+7528|Ken: Long time no see, {n19}!{p}I've been hearing all about you guys!{p}So we don't lose to you, we've added a new member!
+7529|Ken: Now, have a listen to our new song!!{p}One! Two!
+7531|Ken: Here we go!!{p}...One! ...Two!!
+7532|Stooop!!!
+7533|...Xiu! It's Boss Xiu...
+7534|What's he doing in a place like this...?
+7535|Boss Xiu: What are you doing in a place like this, Kouran!?
+7536|Kouran: ...Father! Why are you here...!?
+7537|Boss Xiu: That's what I'd like to know! I told you over and over not to leave your room...!{p}We're going home, Kouran!
+7538|Kouran: ...Father! Please listen to me! The people of the town are so happy when they hear me sing!{p}Please! Let me sing for everyone!
+7539|Boss Xiu: I forbid it! You don't need to worry about trash like these people!
+7540|Boss Xiu: Grrr! What are you waiting for!? Hurry up and bring my daughter here!!
+7541|Kouran: No! Let me go!!
+7542|Ken: Kouran!!! What do you jerks think you're doing!?
+7543|Ken: Ow! Why, youuu!!
+7544|Kouran: Ken!!!
+7545|Wang: Cease this violence!
+7546|Wang: Urgh...!!
+7547|Kouran: Wang!!!{p}...Please, stop it!!
+7548|Kouran: Father! Stop it!!!{p}All right... I'll go with you.{p}So please, no more violence! I'm begging you!
+7549|Boss Xiu: Hmph! Very well.{p}As for you! Let this be a lesson. Never lay a hand on my daughter again!
+7550|Ken: Wait!
+7551|Kouran: Ken! ...It's all right.
+7552|Ken: ...Tch!!
+7553|Boss Xiu: You should've just come along quietly from the start... We're going home!
+7554|{n01}: Hey, {n19}! Are we just going to let this happen!?
+7555|Let's wait and see/Let's go help her
+7556|{n01}: ...Yeah. I guess this really isn't something we should butt into...
+7557|{n02}: But... I feel so sorry for her...
+7558|{n01}: Heh heh! Now you're talking!
+7559|{n01}: Hold it, old man!
+7560|Boss Xiu: Hm? Who are you?{p}I see. You're those outsiders who got rid of the alien at Angkor Wat.
+7561|{n02}: Please let Kouran go!{p}Look how many people are waiting to hear her sing!
+7562|Boss Xiu: Sing? Sing, you say!?{p}Hah! Don't make me laugh. What good is singing in times like these!?{p}Outsiders should mind their own business!
+7563|{n01}: What was that!!?
+7564|Kouran: Wait!!
+7565|Kouran: Father, these people saved our town! Don't touch them!{p}I'll come along quietly!
+7566|Kouran: Thank you. I'm glad you feel that way, but I don't want to see any more fighting...{p}Oh, that's right. We never thanked you for saving the town, either...{p}It's nothing much, but please take this...
+7567|(You got the Dragon Ring!)
+7568|Boss Xiu: Let's go!
+7569|Kouran: ...If my singing makes everyone happy... That's what I feel when I sing...
+7570|Kouran: It's true that the town is peaceful again.{p}But I wonder why... There's no peace in people's hearts.
+7571|Kouran: My father changed after the aliens came.{p}...What's going to become of us?
+7572|Kouran: I don't know what I can do, but...{p}I'm going to keep on singing!
+7573|One! Two!
+7574|Wang: Ken's a good singer, but...{w60} he's weak... And that's what I love about him!!
+7575|Wang: See!!{p}Ken is weak, but isn't he cool!?
+7576|Ken: ...Her songs are the hope of this town.{p}I'm going to make sure she gets to sing!
+7577|Ken: Dang! You guys stole the spotlight!{p}Well, from here on, it's our time to shine! Just you watch!
+7578|Ken: Yo! You guys!{p}We're doing great! You hang in there, too!
+7579|Ken: Want to hear one of our songs?
+7580|Here we go!
+7581|Talk to me anytime!
+7582|Kouran's singing is enchanting... It feels like it clears up my foggy head...
+7583|I want to hear Kouran sing, but I can't go against Boss Xiu...{p}If I did, I couldn't get any more of that stuff...{p}Oh,{w30} no,{w30} it's nothing...
+7584|What!?{p}You mean I can't get that stuff anymore?
+7585|Kouran! You're the best!
+7586|When the yellow powder makes me feel strange, I come here and listen to Kouran sing.{p}It's a wonder how it calms me down...
+7587|Kouran sometimes used to sneak out of her room at the top of the tower to come and sing, but...{p}Now I guess we won't be seeing her for a while...
+7588|Kouran's sure to come back here, isn't she?
+7589|I never knew Boss Xiu was such a bad guy...
+7590|When I start missing the yellow powder, I come here and listen to Kouran sing. It really does calm me down.
+7591|Kouraaan! You're the beeest!!
+7592|He may be powerful, but that's just awful...
+7593|Kouran{w20}.{w20}.{w20}. I wonder when she'll come here again.
+7594|When I hear Kouran sing, I feel like I can do my best!
+7595|Listening to Kouran sing is the only joy I have!!
+7596|Oh well... Can't be helped.{p}I suppose I'll go home and sniff some yellow powder...
+7597|Honestly!{p}That Boss Xiu!! Taking away an old man's joy...{p}...Grumble, grumble...
+7598|Kouran! Woo-hoo!
+7599|Kouran is this town's idol! Her father's a nasty piece of work, though!
+7600|Kouraaan! Come baaack!
+7601|It doesn't matter what kind of man Boss Xiu was!{p}Kouran is still Kouran, right?
+7602|It's my dream to be a wonderful songstress like Kouran...
+7603|Oh, that makes me so mad! I'm going home to sniff some yellow powder!
+7604|Ohhh...{p}I'm soooo{w120} very{w45} b{w45}o{w45}r{w45}e{w45}d!!
+7605|Kouran! You're wonderful!
+7606|Now, now, young folks, don't make faces like that. Come on and spend lots of money!!
+7607|Just between you and me, the yellow powder pained Miss Kouran very much.{p}She was working so hard, hoping her songs could help people resist the lure of the powder...{p}But it seems Boss Xiu didn't like that...
+7608|Just between you and me...{p}I'm sure Miss Kouran will come back.{p}After all, she truly loves to sing.
+7609|Thanks to Miss Kouran, this town has gotten a little better!{p}Well, please make yourselves at home!
+7610|After that, the yellow powder spread again like wildfire...{p}Everyone died in no time...
+7611|It's her songs and the way she lives that keep this town going.{p}What a truly wonderful woman!
+7612|The aliens broke our slots and our roulette tables.{p}But Honmaka, the town of gambling, is immortal!!
+7613|Come and play. Don't think too hard about it. If you have fun, you can even forget about the aliens.
+7614|Welcome! Enjoy yourself!
+7615|Spend lots and lots of money!
+7616|My, what are poor folks like you doing here? ...Ha-ha-ha. Excuse me, excuse me.
+7617|My!{p}Can even poor folks like you appreciate Kouran's singing?{p}...Ha-ha-ha. Excuse me,{w30} excuse me.
+7618|No problem. If I run out of money, I'll just win more by gambling, so no problem!
+7619|Wooow!! That's electrifying!!!
+7620|Darn it!! Now I'm going to bet everything I've got!
+7621|Ahh{w20}.{w20}.{w20}. Somehow{p}I feel as if my heart is being washed clean.
+7622|Dear, please stop!!
+7623|Why did I never notice until now what a wonderful voice this is!?
+7624|...It's no use. I'm out of money... All I can do is die...
+7625|It's no gooood! If I die like this, I'll never rest in peace!!
+7626|What do you think? That voice!!{p}Isn't it splendid!?
+7627|...I hate it!!
+7628|That's right!! Go for it, honey!!
+7629|I wonder what it is.{p}Listening to this song somehow makes me feel better.
+7630|...Darn it!! Why can't I win!?
+7631|Today's song is something special!!
+7632|Gahaha, jackpot! This is why you can't give up gambling!
+7633|Shh!!{p}Be{w30} qui{w30}et,{w30} you people!!{p}You're ruining the song!!
+7634|I've come this far. I can't stop now! ...I'll give up my wife and my kids!
+7635|I'm so touched!!{p}I'm ashamed of myself for always, always running away!!
+7636|Hi there! Sorry to keep you waiting!{p}You're happy! I'm happy! Everybody's happy! It's time for HAPPY9!{p}Want to hear the rules?
+7637|It's 300G per game! Want to play?
+7638|Come again!!
+7639|A HAPPY9 card has nine spots you can scratch!{p}Out of those nine, you can only scratch three!{p}When you scratch one, there's a number from 1 to 4.{p}The combination of numbers decides your prize!{p}Ask the guy next to me for the exact combinations!{p}Also, if you find a bomb instead of a number, the game is over then and there!{p}It's sad, but those are the rules!
+7640|Wow! Too bad!
+7641|Aiyaa! Too bad!
+7642|Congratulations! Here! This is for you!
+7643|(You got an Air Knife!)
+7644|(You got a 5000 Dragon Sword!)
+7645|(You got a Life Seed!)
+7646|(You got a Brain Drink!)
+7647|Life is one failure after another. Try your luck again! It's 300G per game!
+7648|You're facing a super lucky direction right now. If you're going to play, now's the time! It's 300G per game!
+7649|111...Air Knife/222...5000 Dragon Sword/333...Life Seed/444...Psycho Seed/11?...Life Drink/22?...Miss You SP/33?...Brain Drink/44?...Turbo Drink{f1}
+7650|Boss Xiu: ...Now then, Lord Crewel. Here are the promised women.
+7651|General Crewel: Hmm... I hope there's a good "mother" among them...
+7652|Boss Xiu: Now, about my reward...
+7653|General Crewel: Take as much as you like.
+7654|Boss Xiu: Ohh... So much! Thank you very much.
+7655|General Crewel: When you've gathered more women, let me know.{p}I'll give you all the yellow powder you want!{p}Heh heh heh...
+7656|{n01}: Could that be...?
+7657|{n04}: Boss Xiu, with an alien!?
+7658|{n02}: {n19}, let's go!
+7659|Boss Xiu: Wh-Wh-Wh-What!!? Who are you!?{p}Where do you think you are!? Get out of here this instant!
+7660|{n01}: Boss Xiu!{p}Isn't that the yellow powder you've got there!?
+7661|{n04}: So you have been dealing with the aliens...!
+7662|{n02}: What are you going to do to those women!?
+7663|Boss Xiu: I-I don't know! I don't know anything!!
+7664|{n01}: Do you have any idea what you're doing!?
+7665|{n04}: Unforgivable!
+7666|{n01}: You're no better than the aliens, the enemies of mankind!
+7667|Boss Xiu: Eek... F-Forgive me...!!{p}I know! Let's split the money from the yellow powder!{p}You can live a life of leisure forever!{p}So, please forgive me!
+7668|{n01}: {n19}, are you serious!?{p}We'll never forgive him!
+7669|Boss Xiu: Ho ho ho.{p}That young man there knows what life is about.
+7670|{n04}: {n19}!{p}I was wrong to think that I should follow you.
+7671|Boss Xiu: Now, what is it you wish for?{p}Ho ho...{w40} Gah!{p}...M-{w40}My body... C-{w30}Could it be...{w60} ...The yellow powder...{w60} is making my body...
+7672|Boss Xiu: You could live a life of leisure forever!{p}So, be smart and...{w40} Gah!{w60} ...M-{w40}My body... C-Could it be...{w60} ...The yellow powder...{w40} is making my body...
+7673|Boss Xiu: Eek... P-Please forgive me...!!{p}I know! I'll give you this! I'll give you this, so let me go!
+7674|Boss Xiu: It's the money from the yellow powder... 5000G in all.{p}I'll give you this, so let me go!
+7675|Boss Xiu: Th... Then I'll throw in my whole fortune! That makes 10000G.{p}I'll give you this, so let me go!
+7676|(You got 10000G!)
+7677|Boss Xiu: I'll throw in the 5000 Dragon Sword from my collection, too!{p}Please, let me go!
+7678|Boss Xiu: Th-Thank you. I'll never sell yellow powder again!{p}I never knew the yellow powder would have such terrible results!{p}I was fooled by the aliens, too!{p}To thank you for forgiving me, I'll give you this!
+7679|Boss Xiu: D... Damn it...!! In that case... I've got nothing to lose!!
+7680|Boss Xiu: Y... You... I've been waiting for you...{p}Come... Let us go together...{w30} to hell!
+7681|Boss Xiu: Believe me! I'll never sell yellow powder again.{p}...Looking like this, I can never show myself to people again.{p}I can never see Kouran again, either...
+7682|(Boss Xiu is already cold...)
+7683|Y... You... I've been waiting for you...{p}Come... Let us go together... ...{w30}to hell!
+7684|{n02}: Kouran...
+7685|{n01}: The truth is...{w30} Um...
+7686|Kouran: ...I know...{p}I was here, and I heard everything.
+7687|{n04}: ...Miss Kouran.
+7688|Kouran: ......
+7689|Kouran: ...I think my father was punished on behalf of all the people of Honmaka.
+7690|{n01}: Kouran...
+7691|Kouran: ...As his daughter, I should be punished, too.
+7692|{n04}: That is right.{p}You, too, should be punished, Miss Kouran.
+7693|{n02}: {n04}!?
+7694|{n04}: Miss Kouran. Your punishment is to sing.
+7695|Kouran: What?
+7696|{n04}: Your punishment is to sing, and give courage to the people of Honmaka.
+7697|{n04}: Now, that cool but weak young man named Ken is waiting for you.
+7698|Kouran: ...Thank you.{p}I accept my punishment.
+7699|{n01}: Not bad, old man.
+7700|{n04}: Wisdom comes with age.
+7701|What! Who are you!?
+7702|...Boss Xiu... all of a sudden...
+7703|I came to get some yellow powder, and they locked me up...
+7704|The women were taken upstairs...
+7705|...My daughter is upstairs...
+7706|Kouran: Oh! Everyone! You've come this far...{p}My father is on the floor above.{p}But at this time, he never lets anyone near him...{p}I don't know what goes on in there, but some people have gone in and never come out.{p}Please! Please go and see what's happening!{p}...All I can do is let you rest here, but...
+7707|Kouran: My father told me not to leave this room.{p}...Just kidding. I'll sneak out as many times as it takes, and sing!
+7708|Kouran: There isn't much here, but would you like to stay the night?
+7709|Then will you at least write in your diary?

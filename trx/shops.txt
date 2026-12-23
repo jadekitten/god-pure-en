@@ -1,0 +1,101 @@
+何かごようですか?|Can I help you?
+何を買うんだい?|What'll you buy?
+他にも買うかい?|Buy anything else?
+お金がたりないよ!|Not enough Gold!
+これ以上もてないよ!|You can't carry more!
+何を売るんだい?|What'll you sell?
+他にも売るのかい?|Sell anything else?
+買えるものがないよ!|You've nothing to sell!
+{n10}だよ!/いいかい?|That's {n10}!/Okay?
+いらっしゃい!|Welcome!
+何か買うんでっか?|Whatcha buyin'?
+他にも買うてくれるんか?|Buyin' anythin' else?
+お金が足らんで!|Ya ain't got the Gold!
+もう、持てへんで!|Ya can't carry more!
+何を売るんや?|Whatcha sellin'?
+他にも売るんけ?|Sellin' anythin' else?
+買えるものがないやんけ!|Ya got nothin' to sell!
+{n10}やで!/ええんか?|That's {n10}!/Sound good?
+いらっしゃいませ!|Welcome!
+何にいたしましょうか?|What would you like?
+他にもいかがですか?|Anything else?
+お客さん/お金が足りませんが・・|I'm afraid you/lack the Gold...
+にもつが、/いっぱいのようですよ。|Your bags seem/to be full.
+何を売りますか?|What will you sell?
+他にも売りますか?|Sell anything else?
+買えるものを/持ってないようですが・|You have nothing/I can buy...
+{n10}です!/いいですか?|That's {n10}!/Is that okay?
+いらっしゃいみゃあせ!|Welcomyaa!
+なにを買うみゃあ?|What'll ya buy, myaa?
+もっと買うかみゃあ?|Buy more, myaa?
+お客さん、/ビンボーだぎゃ!|Ya're too poor,/myaa!
+もう、持てないみゃあ!|Ya can't carry it, myaa!
+何を売るみゃあ?|What'll ya sell, myaa?
+もっと、売るみゃあ?|Sell more, myaa?
+買えるものが/ないみゃあ!|Ya got nothin'/to sell, myaa!
+{n10}だみゃあ/いいにゃあ?|{n10}, myaa!/Okay, myaa?
+まんず、まんず、/いらっしゃいだべ!|Well, well,/welcome, y'all!
+何を買うがや?|What're y'all buyin'?
+他にも買うがや?|Buyin' anythin' more?
+お客ざん、/お金がたりんようだべ!|Reckon y'all ain't/got the Gold!
+お客ざん!/にもづがいっぱいだべ!|Reckon y'all's/bags're full!
+何を売るだべか?|What're y'all sellin'?
+他にも売るだべか?|Sellin' anythin' more?
+お客ざん、/買えるものがないがや!|Y'all ain't got/nothin' to sell!
+{n10}だべ!/いいだべか?|That's {n10}!/That all right?
+なんでも/おもうしつけ下さい|Ask me/for anything.
+いらっしゃいだびっち!|Welcomsky!
+何がほしいだびっち?|What you wantsky?
+他にも買うのかだびっち?|Buy moresky?
+お金がたりんだびっち!|Not enough Goldsky!
+お客さん!/もう、持てんだびっち!|You can't carry/moresky!
+何を売るんだびっち?|What you sellsky?
+他にも売のかだびっち?|Sell moresky?
+買えるものが/ないよだびっち!|You have nothing/to sellsky!
+{n10}だびっち!/いいか?|{n10}sky!/Okay?
+いらっしゃいあるよー!/何のようある?|Welcome, welcome!/What do you need?
+どれ ほしいあるか?|Which one you like?
+他にも買うあるか?|You buy more?
+お金がたりないあるよ!|You not have enough Gold!
+お客さん!/もう、持てないあるよ!|Honored customer!/You carry too much!
+何を売るある?|What you sell?
+他にも売るあるか?|You sell more?
+買えるものが/ないあるよ!|You have nothing/I can buy!
+{n10}あるよ!/いいあるか?|That is {n10}!/Is okay?
+いらっしゃいませ!/何か買ってく?|Welcome!/Like to buy something?
+何を買うの?|What are you buying?
+他にも買う?|Buying more?
+お金が足りないわ!|You don't have the Gold!
+これ以上もてないわ!|You can't carry any more!
+何を売るの?|What are you selling?
+他にも売る?|Selling more?
+買えるものがないわ!|There's nothing I can buy!
+{n10}よ!/いいの?|That's {n10}!/Is that okay?
+いらっしゃいざます!/何のようざます?|Welcome, dahling!/What is it you need?
+何を買うざますか?|Buying what, dahling?
+他にも買うざますか?|More, dahling?
+お金がたりないざます!|You lack the Gold, dahling!
+シェ~~!!/もう、持てないざます!|Good heavens!!/Your bags are full!
+何を売るざますか?|Selling what, dahling?
+他にも売るざますか?|More, dahling?
+もう、買えるものが/ないざます!|There's nothing/to buy, dahling!
+{n10}ざます!/いいざます?|{n10}, dahling!/Is that all right?
+いらっしゃいだす!/何だす?|Howdy there!/What is it?
+何を買うだすか?|What ya wanna buy?
+他にも買うだすか?|Wanna buy more?
+お金が足りないだすよ!|Ya don't have the Gold!
+お客さん!/にもつがいっぱいだす!|Hey there!/Yer bags're full!
+何を売るだすか?|What ya wanna sell?
+他にも売るだすか?|Wanna sell more?
+もう、買えるものが/ないだすねえ|Ain't nothin' left/I can buy.
+{n10}だす!/いいだすか?|That's {n10}!/That okay?
+いらっしゃい!/買ってくれよぺんぎん!|Welcome!/Buy something, penguin!
+何を買うんだぺんぎん?|Buying what, penguin?
+他にも買うかぺんぎん?|More, penguin?
+お金が足りないぺんぎん!|You lack Gold, penguin!
+これ以上持てないぺんぎん!|You're full, penguin!
+何を売るんだぺんぎん?|Selling what, penguin?
+他にも売るかぺんぎん?|More, penguin?
+買えるものがないぺんぎん!|Nothing to sell, penguin!
+{n10}だよ!/いいぺんぎん?|That's {n10}!/Okay, penguin?
+いらっしゃいませ!/何がごキボウですか?|Welcome!/What would you like?

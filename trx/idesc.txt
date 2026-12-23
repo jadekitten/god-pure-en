@@ -1,0 +1,282 @@
+1|Restores 250 HP and 150 MP.
+2|Cures an ally of Monkey.
+3|Cures Seduction.
+4|Restores 50 HP.
+5|Restores 250 HP.
+6|Restores 25 MP.
+7|Restores 150 MP.
+9|Cures Poison.
+10|Cures Daze.
+11|Cures Paralysis.
+12|Cures all ailments except KO.
+13|Revives and restores 25 HP.
+14|Revives and restores 250 HP.
+15|Cures Confusion.
+16|Restores all HP.
+17|Cures Sleep.
+18|Cures Spaced Out.
+19|Poisons an enemy.
+20|Raises Max MP.
+21|Raises Defense.
+22|Raises Speed.
+23|Raises Strength.
+24|Raises Spirit.
+25|Raises Max HP.
+26|Cures Bliss.
+27|The best booze in Japan.
+28|Trips an enemy and stops it moving.
+29|Inflicts Monkey on an enemy.
+30|A mask that summons Duck-Duck.
+31|A mask that summons Gaia Man.
+32|Raises Psycho Defense.
+33|Raises Smash Hit rate.
+34|Its effect is unknown...
+35|Heals wounds without a scar.
+36|Inflicts Seduction on an enemy.
+37|Revives and restores 250 HP.
+39|Inflicts Confusion on an enemy.
+41|Casts Quake during battle.
+43|2X Cosmo Stones after a victory.
+44|Confuses all enemies.
+45|Inflicts Paralysis on an enemy.
+46|Puts an enemy to sleep.
+48|2X EXP after a victory.
+49|Throw to hit all enemies with fire.
+51|Throw to deal fire damage.
+52|Throw to deal ice damage.
+103|A cute blouse with frills.
+104|A monkey badge. Raises Evasion.
+105|Tasty octopus balls from Neo Kobe.
+106|Delicious cake from Nagasaki.
+107|Birds of Cape Hope love these.
+108|A weapon that always strikes first.
+109|Kills an enemy within a few turns.
+110|Dazes an enemy.
+111|Drives the enemy away.
+112|Forces an end to the battle.
+113|A Bless Army combat sword.
+114|A cardboard sword for training.
+115|The favored sword of Dak Solja.
+116|Cures Mummy.
+117|Warrior's armor from feudal Japan.
+118|Chief Pierre's tasteful outfit.
+119|The plastic bat you always play with.
+120|A seal case with the Myaa crest.
+121|Sword used by Bless special forces.
+122|A new, light, easy-to-hold sword.
+123|A combat sword with a wide blade.
+124|Oceania Bless's newest sword.
+125|A sword that can cast Mega-Fa.
+126|Dan Kichi's own sword.
+127|A sword Batty made with love.
+128|The Polar Bless's best laser sword.
+129|Myaa Town's treasure. Hits all.
+130|A rare gun with a trick mechanism.
+131|The old Russian Army's newest sword.
+132|A legendary sword from the Andes.
+133|An old Japanese pistol.
+134|Slashes all enemies with energy.
+135|A sword shaped like a blowfish.
+136|A large gun with a long barrel.
+137|Works well on spirit-type foes.
+138|Bless's state-of-the-art laser sword.
+139|An energy cannon that hits all foes.
+140|Sandals made of African tiger skin.
+141|A reeeeally rare weapon.
+142|Just using it makes you happy.
+143|A popular, mass-produced sidearm.
+144|High power but low accuracy.
+145|Damages all enemies.
+146|A new model of bazooka.
+147|A mighty EM sword by NY Bless.
+148|A laser gun with superb accuracy.
+149|Sometimes also casts Fuba.
+150|A ray gun used by aliens.
+151|A bazooka used by the Bless Navy.
+152|Sometimes also casts Re-Fuba.
+153|An old US Army rocket launcher.
+154|Heavy arms that crush a single foe.
+155|Damages foes with powerful waves.
+156|A bazooka with improved recoil.
+157|Sometimes casts Giga-Thunder.
+158|A mighty EM cannon by NY Bless.
+159|Trades accuracy for raw power.
+160|A popular small handgun for women.
+161|A large .44 handgun from China.
+162|Small, but it packs a real punch.
+163|Using it makes you happy.
+164|Oceania Bless's newest gun.
+165|A tiger badge. Raises Attack.
+166|A popular knife used by Bless.
+167|Knife used by Bless special forces.
+168|A new, light, easy-to-hold knife.
+169|A combat knife made in China.
+170|Knife of the old People's Army.
+171|Oceania Bless's newest knife.
+172|An ancient knife that restores HP.
+173|A Fatimaist ceremonial knife.
+174|Rare shoes that make you athletic.
+175|Sometimes poisons an enemy.
+176|A knife that slices the air itself.
+177|Cotton gloves for training.
+178|Warm gloves by the old Russian Army.
+179|KGB anti-alien arms. Hits all foes.
+180|Flattens foes with a mighty punch.
+181|Sometimes KOs an enemy.
+182|Gloves with the claws of a devil.
+183|Bless's newest weapon.
+185|A small sword with a short blade.
+186|A legendary whip of Chichen Itza.
+187|Can attack all enemies.
+189|A rare wig that makes you smart.
+190|A famous sword from Osore Village.
+191|Your everyday cap. It's dirty.
+192|A light helmet for training.
+193|Helm used by Bless special forces.
+194|A combat helm once used by MI6.
+195|A combat helm made of ceramic.
+196|A helmet with an embedded IC chip.
+197|Bless's newest combat helmet.
+198|A helmet for construction work.
+199|An antique helmet.
+200|The Fatimaist guru's hair ornament.
+201|Your favorite flowery bandana.
+202|A headband to get you fired up.
+203|A crown shaped like a coiled naga.
+204|A chic hat from high-end shop Vitton.
+205|A hat made of brown bear fur.
+206|A high-class tiara made of gold.
+207|Dan Kichi's favorite belly band.
+208|A cotton turban for training.
+209|A chic hood from high-end shop Vitton.
+210|A turban made of wolf fur.
+211|A hood made of African tiger skin.
+212|Raises Psycho Defense.
+213|An ancient god's hood.
+214|Dan Kichi's favorite boots.
+215|A Bless Army combat suit.
+216|A Bless Army combat helmet.
+217|Legendary helm said to be from Mu.
+218|A new shirt bought for the trip.
+219|A light suit for training.
+220|Makes you look sexy.
+221|Suit used by Bless special forces.
+222|A combat suit once used by MI6.
+223|Bless's electronic control suit.
+224|Lenault Co.'s new combat suit.
+225|A suit with an embedded IC chip.
+226|Bless's newest combat suit.
+227|A king's armor.
+228|An ancient god's armor.
+229|Vestments of the Fatimaist faith.
+230|Easy-to-move-in women's wear.
+231|A combat suit gentle on the skin.
+232|A coat made of brown bear fur.
+233|Lawrence of Arabia wore one, too.
+234|A high-class coat made of fur.
+236|Legendary robe said to be from Mu.
+237|Cotton clothes for training.
+238|Chic clothes from high-end shop Vitton.
+239|Silk clothes imbued with magic.
+240|Clothes made of African tiger skin.
+241|Clothes worn by Buddhist monks.
+242|Legendary ancient clothes.
+243|Prevents abnormal status.
+244|A suit made by the old Russian Army.
+245|A red Chinese dress made of silk.
+246|A hat made by the old Russian Army.
+247|Boots made by the old Russian Army.
+248|A dress from high-end shop Tifunny.
+249|A high-class Armanly suit.
+250|Armor worn by the god of wind.
+251|Legendary clothes from Lemuria.
+252|Legendary armor said to be from Mu.
+253|Armor worn by the god of thunder.
+254|Bless's electronic control helmet.
+255|A special suit that prevents Sleep.
+256|Rare glasses that raise Accuracy.
+257|Worn-out sneakers.
+258|Light boots for training.
+259|A large, bright-red ribbon.
+260|Combat boots once used by MI6.
+261|Spikes used by the old Russian Army.
+262|Combat boots made of ceramic.
+263|Boots with an embedded IC chip.
+264|Bless's newest combat boots.
+265|Boots with high Psycho Defense.
+266|Legendary shoes of the ancients.
+267|Sandals of the Fatimaist guru.
+268|Slightly large pumps.
+269|Bless's electronic control boots.
+270|Shoes left by...Cinderella?
+271|Chic heels from high-end shop Tifunny.
+272|Turbo boots. High Psycho Defense.
+273|Bless Army combat boots.
+274|Sandals made of wolf fur.
+275|Cotton sandals for training.
+276|Legendary shoes said to be from Mu.
+277|A sword used by the Attack Team.
+278|Bright-red high heels made of silk.
+279|The robe Gandhi always wore.
+280|Footwear from the north country.
+281|Raises various parameters.
+282|Raises Evasion when equipped.
+283|Prevents Confusion.
+284|A combat hat worn by Cossacks.
+285|A combat outfit worn by Cossacks.
+286|Prevents Sleep/Paralysis/Poison.
+287|Prevents Daze.
+288|Reduces fire damage.
+289|Prevents Seduction.
+290|Reduces ice damage.
+291|Reduces thunder damage.
+292|Reduces wind damage.
+293|Reflects all Psycho.
+294|A ring from high-end shop Tifunny.
+295|Prevents various abnormal statuses.
+296|A brand new brand-name watch.
+297|Raises Max HP by 50%.
+298|Raises Max MP by 50%.
+299|Prevents some abnormal statuses.
+300|A legendary sword from Ryukyu.
+301|A phantom sword of ancient China.
+302|Legendary helm said to be in Izumo.
+303|A strange sword that strikes first.
+304|A strange orb. Raises Defense 50%.
+305|Restores HP with every step.
+306|Raises parameters.
+307|Prevents various abnormal statuses.
+308|Doubles Gold and EXP when used.
+311|Revives and restores all HP.
+312|A strange bazooka that strikes first.
+313|Bun King's daughter's panties.
+315|Slightly naughty girls' nightwear.
+316|Strange clothes that raise Spirit.
+317|Handmade earrings shaped like monkeys.
+318|The Moscow mayor's treasured sword.
+319|The brush used by Leonardo da Vinci.
+320|Prevents Frostbite.
+321|Shoes made of sealskin.
+322|A crystal orb. Raises Psycho Defense.
+323|A sash to get you fired up.
+324|Gentleman thief Lupin's favorite suit.
+325|Raises Attack when worn.
+326|A charm that brings good luck.
+327|The treasured sword of Lemur.
+328|Large prayer beads carried by monks.
+329|Armor modeled after nine dragons.
+330|A cute, flowery one-piece dress.
+335|Restores all MP.
+336|Restores all HP and MP.
+337|The old Russian Army's newest knife.
+338|Lemur's favorite necklace.
+339|The Juliet dress used on stage.
+340|Sandals worn by Buddhist monks.
+341|A combat greatsword used by Cossacks.
+343|Glover's rare weapon.
+344|A badge only the Attack Team has.
+346|A super-sexy high-cut swimsuit.
+347|A panda badge. Raises Defense.
+348|Boots used by Bless special forces.
+349|An aloha shirt with a fruit print.
+350|Cute, bright-red shoes.

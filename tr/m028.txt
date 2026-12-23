@@ -1,0 +1,150 @@
+# debug room (map file 178)
+7324|Welcome to the debug room!
+7325|World Chapter debug room
+7326|Please choose a flag.
+7327|After Dr. Z, Chief clear/After Glover letter talk/After Kobe Batton/After Kanmon attack/All
+7328|After Dr. Z
+7329|After Glover letter talk
+7330|After Kobe Batton
+7331|After Kanmon attack{f1}
+7332|All
+7333|After Dr. Z/After Glover letter talk/After Kobe Batton/After Kanmon attack/All
+7334|Got the rare book/Borrowed Glover's ship/Beat Fatimaria/Ship after Fatimaria/All
+7335|Got the rare book
+7336|Borrowed Glover's ship
+7337|Beat Fatimaria
+7338|Borrowed the ship from Mr. Glover after Fatimaria
+7339|Pick any flag you like!
+7340|Osore flashback seen/Got Izumo Charm/Beat Yamata no Orochi/Awakening 2 done/All
+7341|Saw the flashback in Osore Village
+7342|Got the Izumo Charm
+7343|Beat Yamata no Orochi
+7344|Awakening 2 done
+7345|2nd Osore visit done/Mirage event done/Neo Kobe quake done/Dark Soldier done/All
+7346|2nd Osore Village visit done
+7347|Mirage House event done
+7348|Neo Kobe quake done
+7349|Dark Soldier done
+7350|Pokin clear/Honmaka 1 clear/Angkor clear/Honmaka 2 & Pokin clear/All
+7351|Pokin clear
+7352|1st Honmaka visit clear
+7353|Angkor clear
+7354|2nd Honmaka visit & Pokin clear
+7355|Will you pick a flag you like?
+7356|Honmaka boss: helped/Honmaka boss: didn't help/Ai died/Load/Save/All
+7357|Beat the Honmaka boss: helped
+7358|Beat the Honmaka boss: didn't help
+7359|Ai died
+7360|London 1 clear/Stonehenge 1 clear/Got the prayer flute/Stonehenge 2 clear/All
+7361|1st London visit clear
+7362|1st Stonehenge visit clear
+7363|Got the prayer flute
+7364|2nd Stonehenge visit clear
+7365|All pyramid buttons/Pyramid clear/King, princess and rain/All
+7366|All pyramid buttons pressed
+7367|Pyramid clear
+7368|The king, the princess and the rain
+7369|Lem's death
+7370|Shop check 1
+7372|Shop check 2
+7374|Shop check 3
+7376|Shop check 4
+7378|Shop check 5
+7380|Shop check 6
+7382|Welcome back!
+7383|Now Gen's grown up, you can choose your friends, and use skills, Psycho and Chakra!{p}And you've got lots of money!{p}Now, choose your friends!
+7384|Add Heath/Add Mina/Add Ai/Add Basil/Add Lem/Add Dan Kichi/Remove all/Rename
+7385|Time to change names!!
+7386|Gen/Heath/Mina/Ai/Basil/Quit
+7387|Battle effects
+7391|Psi-Fa/Mega-Fa/Giga-Fa/Bana-Dora/Magna-Dora/Thunder/Mega-Thunder/Giga-Thunder/Purna-Dora/Geola-Dora
+7392|Fuba/Re-Fuba/Ze-Fuba/Buri-Dora/Glare-Dora/Rikua/Rikua-Su/Rikua-Lu/Rikua-Aza/Rikua-Dora
+7393|Poisona/Love/Parazona/Orgas/Critical/Attack/Direct attack/Direct attack decoy/Telepathy/Analyze
+7394|Blind/Analyze X/Heredity/Wilting Rose/Recover each turn/Love + full HP/Love + Rikua/Love + Rikua-Lu/Absorb MP/Spirit DOWN
+7395|Psycho attack UP/Psycho attack decoy/Swap MP/Gust/Downpour/Blizzard/Tsunami/Sandstorm/Lava/Go-go GEN
+7396|Go-go HIS/Go-go MIN/Go-go AI/Go-go BAZ/Song/Gaiaman/Go-go GEN2/Go-go HIS2/Go-go MIN2/Go-go AI2
+7397|Go-go BAZ2/Song 2/Kamo-kamo/Centipede/Rest and return/Pummel Strike/Giant GEN/Giant HIS/Giant MIN/Giant AI
+7398|Giant BAZ/Pummel Strike 2/Meteor/Smash Hit/Wild Slash/X Counter/Two-Handed Slash/2X Counter/White Ash Slash/Lullaby
+7399|Devotion/Prayer/Great Lullaby/Seduction/Tomboy/Stone body/Seal/Spell/Fist 0 red/Fist 0 blue
+7400|Fist 0 green/Fist 1/Fist 2/Fist 3/Fist 4/Rod 0 red/Rod 0 blue/Rod 0 green/Rod 1 red/Rod 1 blue
+7401|Rod 1 green/Rod 2 red/Rod 2 blue/Rod 2 green/Knuckle 0 red/Knuckle 0 blue/Knuckle 0 green/Knuckle 1 red/Knuckle 1 blue/Knuckle 1 green
+7402|Knuckle 2 red/Knuckle 2 blue/Knuckle 2 green/Knuckle 3 red/Knuckle 3 blue/Knuckle 3 green/Knuckle 4 red/Knuckle 4 blue/Knuckle 4 green/Sword 0 S
+7403|Sword 0 S (blue)/Sword 0 S (red)/Sword 1 M/Sword 1 M (blue)/Sword 1 M (red)/Sword 2 L/Sword 2 L (blue)/Sword 2 L (red)/Sword 3 L+glint/Sword 3 L+glint (blue)
+7404|Sword 3 L+glint (red)/Sword 4 L+triangle/Sword 4 L+tri. (blue)/Sword 4 L+tri. (red)/Sword L+sparks/Sword L+sparks (blue)/Sword L+sparks (red)/Sword L+twinkle/Sword L+twinkle (blue)/Sword L+twinkle (red)
+7405|Titanium type/Titanium type (blue)/Titanium type (red)/Shachihoko type/Shachihoko type (blue)/Shachihoko type (red)/Fire sword (blue)/Fire sword (yellow)/Fire sword (green)/Pulse Sword attack
+7406|Bash-bash/Knife 0/Knife 0 (blue)/Knife 0 (red)/Knife 1/Knife 2/Knife 2 (blue)/Knife 2 (red)/Knife 3/Knife 3 (blue)
+7407|Knife 3 (red)/Knife 4/Knife 4 (blue)/Knife 4 (red)/Claw 0 (S)/Claw 0 (S blue)/Claw 0 (S red)/Claw 1 (M)/Claw 1 (M blue)/Claw 1 (M red)
+7408|Claw 2 (L)/Claw 2 (L blue)/Claw 2 (L red)/Claw 3 (glint)/Claw 3 (glint blue)/Claw 3 (glint red)/Claw 4 (triangle)/Claw 4 (tri. blue)/Claw 4 (tri. red)/Claw 5 (sparks)
+7409|Claw 5 (sparks blue)/Claw 5 (sparks red)/Claw 6 (twinkle)/Claw 6 (twinkle blue)/Claw 6 (twinkle red)/Claw 7 (zap)/Claw 7 (zap blue)/Claw 7 (zap red)/Claw 8 fire (yellow)/Claw 8 fire (blue)
+7410|Claw 8 fire (green)/Pistol S/Pistol M/Pistol L/Shotgun S/Shotgun M/Shotgun L/Machine gun/Laser gun (yellow)/Laser gun (blue)
+7411|Laser gun (red)/Radio gun/Bazooka 0/Bazooka 0 (blue)/Bazooka 1/Bazooka 1 (blue)/Bazooka 2/Bazooka 2 (blue)/Launcher Gun/Launcher Gun (blue)
+7412|Laser blast 1/Laser blast 1 (blue)/Laser blast 2/Laser blast 2 (blue)/Laser rapid fire/Q Bana-Dora Gun/Q Bana-Dora (blue)/Buster Cannon/Absolute Zero Gun/Pulse Gun charge
+7413|Pulse Gun/Rare weapon/Mega-Fa (blue)/Old Mega-Thunder/Twinkle/ITEM twinkle A blue/ITEM twinkle A green/ITEM twinkle A red/ITEM twinkle B/ITEM twinkle C blue
+7414|ITEM twinkle C green/ITEM twinkle C red/ITEM twinkle D/Poison item/Old Rikua/Old Rikua-Su/Old Rikua-Aza/Spirit up/Physical up/Down
+7415|Make magic wall/Make physical wall/Magic wall/Physical wall/Waves + sleep/Waves + unequip?/Strange sound/Photosynthesis/Dry death/Cold wind
+7416|Drool/Root/Curse/Thorns/Scales/Poison scales/Powder: ice/Powder: poison/Powder: pollen/Powder
+7417|Fog/Poison blizzard/Bone/Barnacle/Wind slash/Splash/Spider web/Big Bang/Crewel barrier/Pendant
+7418|God's tentacle: reach/God's tentacle: stop/One explosion/Flash
+7419|Battle effects{p}When you call one from an event, use the number minus one.{p}Note: nobody but Itonaga needs to worry about this message.
+7423|Window ON!
+7424|It was...
+7425|{f2}It was a long, long battle.{p}Tired bodies hung heavy as dolls stuffed with lead, and hearts wept tears of blood, longing only for a rest that might never come.
+7426|Gen's level/Heath's level/Mina's level/Ai's level/Basil's level
+7427|First battle/Next battle/Kanmon
+7428|Save/Set level/EXP/Battle/Load/Music fix flag/Diary & key items/Ai
+7429|If you haven't seen the event where the sandstorm on the African field stops, all world field music after that turns into the earthquake.{p}Here you can set the flag as if you had seen it.{p}Yes: stop the sandstorm./No: leave it.
+7430|Do you want Ai?
+7431|Who gets 64000 EXP?
+7432|EXP for Gen/EXP for Heath/EXP for Mina/EXP for Ai/EXP for Basil
+7433|Sound effect list
+7434|1-10/11-20/21-30/31-40/41-50/51-62/Music/Pictures
+7441|Arranged music: Itonaga Select
+7443|Pictures
+7445|Bath event/HAPPY9/Bun King/Notebook/Diary
+7446|Event/Movie
+7447|Japan debug warp 0
+7448|Hometown/Rice Paddy Road/Tsukubane Village/Tsukubane Mountain/Hometown (2009)/Tsukubane Village (2009)/Tsukubane Mtn. (2009)/Myaa Town/Neo Kobe/Neo Kobe underground
+7449|Japan debug warp 1
+7450|Inuyama Zoo/Kanmon Bridge/Nagasaki/Glover Mansion/Shuri Castle/Osore Village/Izumo Shrine/Mirage House/Lake Biwa/Fuji Meteorite
+7451|Japan debug warp 2
+7452|Tsugaru Tunnel/Snow Village/Cape Rebun/Snowscape Hot Spring/Drift Ice/House of Salvation/To Japan Field
+7453|World debug warp 0
+7454|Northern Coast/Vladivostok/Pokin Cabin/Pokin Cabin (ruined)/Pokin Cabin (rebuilt)/Honmaka/Angkor Wat/Trans-Siberian Railway/Valley of Ice/Moscow
+7455|World debug warp 1
+7456|Shelter/Escape landing point/Euro Tunnel/Free Paris & London/British Museum/Stonehenge (no barrier)/Euro Coast/Kasbah/West Pyramid/East Pyramid
+7457|World debug warp 2
+7458|Pyramid/Equator forest/Cape Hope Coast/Hope Hotel/Lemur Coast/Lemur Village/Coral Town/Lemur Shrine/Ancient ship cockpit/Bali
+7459|World debug warp 3
+7460|Golden Gate/New York/Angel Town/Alaska Meteorite/UN Building/Amazon Bless/Chichen Itza/Mothership/Nazca/Easter Island
+7461|World debug warp 4
+7462|Moai Island 1/Moai Island 2/Bun King/Ararat (water)/Ararat (no water)/Ayers Rock/Lemuria/Siberia Hot Spring/Luna City/Atlantis
+7463|World debug warp 5
+7464|Mu/Siberia Hot Spring/Ice cave/Australia Meteorite/Europe Meteorite/Balloon/Stonehenge (barrier)/World Field
+7371|Shop 0/Shop 1/Shop 2/Shop 3/Shop 4/Shop 5/Shop 6/Shop 7/Shop 8/Shop 9
+7373|Shop 10/Shop 11/Shop 12/Shop 13/Shop 14/Shop 15/Shop 16/Shop 17/Shop 18/Shop 19
+7375|Shop 20/Shop 21/Shop 22/Shop 23/Shop 24/Shop 25/Shop 26/Shop 27/Shop 28/Shop 29
+7377|Shop 30/Shop 31/Shop 32/Shop 33/Shop 34/Shop 35/Shop 36/Shop 37/Shop 38/Shop 39
+7379|Shop 40/Shop 41/Shop 42/Shop 43/Shop 44/Shop 45/Shop 46/Shop 47/Shop 48/Shop 49
+7381|Shop 50/Shop 51/Shop 52/Shop 53/Shop 54/Shop 55/Shop 56/Shop 57/Shop 58/Shop 59
+7388|1-10/11-20/21-30/31-40/41-50/51-60/61-70/71-80/81-90/91-100
+7389|101-110/111-120/121-130/131-140/141-150/151-160/161-170/171-180/181-190/191-200
+7390|201-210/211-220/221-230/231-240/241-250/251-260/261-270/271-280
+7420|275/276/277/278/279/280/281/282/283/284
+7421|285/286/287/288/289/290/291/292/293/294
+7422|295/296/297/298/299/300/301/302/303/304
+7435|1/2/3/4/5/6/7/8/9/10
+7436|11/12/13/14/15/16/17/18/19/20
+7437|21/22/23/24/25/26/27/28/29/30
+7438|31/32/33/34/35/36/37/38/39/40
+7439|41/42/43/44/45/46/47/48/49/50
+7440|51/52/53/54/55/56/57/58/59/60/61/62
+7442|1/2/3/4/5/6/7/8/9
+7444|0/1/2/3/4/5/6/7/8/9/10/11
+1|Bath event/HAPPY9/Bun King/Notebook/Diary/Mosaic
+2|Imagineer/Opening/Awakening/Awakening/Awakening 3/Dolphin
+3|Ship/Balloon/Train/Nazca/Mu 1/Mu 2
+4|Mu 3/Mu 4/Mt. Fuji/Sea/Night sky/Sea 2/UN
+5|Basil/Ai/Gen/Heath/Mina
+11|Movie 0/Movie 1/Movie 2/Movie 3
+8|Debug/Event/Battle/Load/Save/Movie/Set level/Opening/Staff roll/EXP
+13|Dummy/Hippo/Street band/Outie

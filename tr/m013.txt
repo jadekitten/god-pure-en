@@ -1,0 +1,193 @@
+4480|At the southernmost tip of Africa, on the edge of a cliff, the cafe on the edge: welcome to the Hope Cafe!{p}So, what can I do for you?
+4481|Stay the night/Eat/Information/Quit
+4482|Come again, hoy-hoy!
+4483|Hoy, coming right up, hoy-hoy!{p}It's 1300G a night. Will you be staying?
+4484|Thank you! Feel free to use the upstairs!
+4485|You don't have enough money!
+4486|Then will you sneak a look at your diary?
+4487|Come anytime!
+4488|Our food's the best in Africa! It fills you with courage and hope, no matter what!{p}So, what'll it be?
+4489|Whole Roast Ngapa 1000G/Smoked Popo 1000G/Melmelime Special 1000G/Never mind
+4490|...But it's so good.
+4491|I'm all worn out.
+4492|Hoy, coming right up, hoy-hoy! Wait just a little!
+4493|(Your HP was restored!)
+4494|(...Hm? There's something in the food...)
+4495|(De...licious...?)
+4496|(You feel a little hope!)
+4497|Sorry.{p}This old body of mine is falling apart...
+4498|(Your MP was restored!)
+4499|(You got a Psycho Seed!)
+4500|(You feel a little courage!)
+4501|(Your Love went up by 5!)
+4502|(You feel a little kinder!)
+4503|So, what do you want to know? It's 1000G a go!
+4504|About the aliens/About Cape Hope/About Bless/Never mind
+4505|Aww, too bad!
+4506|Let's see, the aliens. ...We don't know much about them...{p}But they're spreading out from the ancient ruins all over the Earth.{p}I wonder if there's some connection...
+4507|Cape Hope, south of this cafe, is the cape that Vasco da Gama found on his way to India, long, long ago.{p}He was sailing south down the west coast of Africa, and when he found this cape, he could finally get out to the eastern sea.{p}He left his feelings at that moment to the cape as its name.{p}...These days it's just the old man's workplace, though.
+4508|Of all the Blesses in the world, the only one that's still in decent shape is the headquarters, NY Bless!{p}Almost all the rest have been wiped out.{p}Though there are some still scraping by, like Africa Bless!
+4511|Mysterious Voice: GYAAAAAH!!!
+4512|Hoy, sorry to keep you waiting! Whew, that was a tough one!
+4513|(You ate the food...)
+4514|{n19}: ......
+4515|{n01}: ......
+4516|{n02}: ......
+4517|{n04}: ......
+4518|Welcome! How about something to remember your visit to the southernmost tip of Africa by?
+4519|Are you people from Bless?
+4520|Is it true that the American Bless is going to join hands with the aliens?
+4521|...I see. Um,{w20} is it true that the American Bless is going to join hands with the aliens?
+4522|But it seems to be true. I wish someone would find out!
+4523|America, with the aliens...
+4524|If it's true, then this world is finished.{p}I wish someone would find out!
+4525|I heard a rumor that someone stopped America from joining hands with the aliens.{p}There are some amazing people out there.
+4526|The owner's old man is the best shipbuilder in Africa.{p}I wanted to have him build me a ship to America, but...
+4527|...My husband was a very skilled shipbuilder.{p}But no matter how many ships he built, the aliens destroyed them, so he finally gave up his tools...{p}Now he spends every day playing with the birds on the southern coast.
+4528|...My husband's started working!? I'm so glad, so glad!{p}Now I can relax.
+4529|My husband's been so cheerful lately. He says he's found something new to live for.{p}Anyway, I'm so glad, so glad.
+4530|I wanna gooo to America{p}and be a staaar, but...{p}there aren't any shiiips to America...
+4531|I'm a doctor of the hot countries.{p}Shall I take a look at you?
+4532|Aww. I always dreamed of coming here, but I can't stand hot countries, da.
+4533|(There's a straw bed... Will you stay the night?)
+4547|Shipbuilder: Oh! It's you! Everything's ready!
+4548|{n02}: This is...
+4549|Shipbuilder: Mm. I made a deal with the birds here, using the Baobab Nuts you collected.{p}If they help you go by air, you may be able to slip past the aliens' eyes.{p}I call it "Operation Flap-Flap in the Sky"!
+4550|Shipbuilder: Ahem...{w20} Well, you can set out as soon as you're ready!
+4551|I wanted to have the old shipbuilder build me a ship to escape on, but he won't do it. What should I do...?
+4552|Shipbuilder: ......
+4553|Shipbuilder: You'd better give up your reckless journey, too, and live here with the birds...{p}Well? Won't you try feeding the birds?
+4554|(You scattered the Baobab Nut!)
+4555|(The birds happily ate the Baobab Nut!)
+4556|Shipbuilder: Could that be what I think it is...?
+4557|Shipbuilder: Oh! It IS a Baobab Nut!
+4558|{n02}: You know about them?
+4559|Shipbuilder: The birds here love those nuts...{p}But ever since the aliens came, you just can't get them anymore.
+4560|Shipbuilder: ...I see, if we had those nuts...
+4561|Shipbuilder: The total weight... per bird...
+4562|{n04}: Have you thought of something!?
+4563|{n01}: Can we get to America!?
+4564|Shipbuilder: Hm...{w10} No,{w20} but...
+4565|{n02}: Tell us! Please!
+4566|Shipbuilder: ...Can you people collect 20... no, 30 of those Baobab Nuts?
+4567|{n19}: ?
+4568|Shipbuilder: If you can, there may be a way...{p}But it's a very dangerous one.
+4569|{n01}: We don't care! All riiight! 30, right!?
+4570|Shipbuilder: The monsters that appear around here have Baobab Nuts.{p}Beat them and you should get some... Got it?
+4571|Shipbuilder: Beat the monsters that appear around here{p}and collect 30 Baobab Nuts.{p}Nothing can start until then!{p}Got it?
+4572|Shipbuilder: When you've got 30 of them, come back.{p}I'll get everything ready by then.
+4573|(You didn't have anything to feed them...)
+4574|Shipbuilder: I see... If you ever feel like it, let me know.
+4575|Shipbuilder: Oh! It's you! You're safe!{p}I'm so glad, so glad!
+4576|Shipbuilder: Oh! It's you!{p}Thanks to you, I've got something to live for.{p}My only problem now is a successor.{p}How about it, won't you take over for me?
+4577|Oh! It looks like you've collected 30 Baobab Nuts!{p}Good, good. Now, wait for me at the Hope Cafe, up north.{p}Everything will be ready by tomorrow morning!
+4578|Shipbuilder: Collect 30 Baobab Nuts.{p}If you do, I may be able to do something for you...{p}Beat the monsters that appear around here and you'll get them!
+4579|Sorry, but it looks like it'll take a little longer to get ready.{p}Get some rest at the Hope Cafe. I should be done by tomorrow morning!
+4580|Shipbuilder: Oh, are you ready?
+4581|Shipbuilder: All right!
+4582|Shipbuilder: You can get on!
+4583|Shipbuilder: When you're ready, just let me know!
+4584|{n02}: Excuse me. Um...
+4585|{n04}: The king of Kasbah told us about you.{p}We hear that you build ships.
+4586|{n01}: We're on a journey to beat the aliens!{p}So won't you lend us your skills, old man?
+4587|{n02}: Um...
+4588|Shipbuilder: ...For a long time, building ships was all I lived for...{p}Even after the aliens came, I built ship after ship for the young people and soldiers who said they'd beat them...{p}And look what happened!
+4589|Shipbuilder: ...They're all dead. All because I built those ships...
+4590|Shipbuilder: I never want to feel that way again...{p}Not even if the king himself asks.
+4591|Shipbuilder: I just want to play with the birds like this.
+4592|Inventor: Africa's a nice place, isn't it?
+4593|I thought so. The safari I saw from a balloon long ago was amazing.
+4594|Tch. See a safari from a balloon and you'll change your mind!
+4595|Huh? That's right, I'm an inventor.{p}I'll do whatever the king orders, as often as he likes, but you people only get one order.{p}Just one thing. Which will it be?
+4596|Money
+4598|The strongest sword
+4599|Inventor: The strongest sword, is it? Here.
+4600|Inventor: That's the strongest sword in Africa.{p}I never said it was the strongest in the world. Wahaha!
+4601|Inventor: A ship, is it? Here.
+4602|Inventor: It's fun to play with! Wahaha!
+4603|Inventor: Money, is it? Here.
+4604|Inventor: Don't spend it all at once! Wahaha!
+4605|Inventor: Huh? You people... Were you all right in that typhoon?
+4606|Inventor: Ah! That's rubber you've got there! What? You want to go to America!?{p}All right, give me 5000G,{p}and I'll use that rubber to repair my balloon! How about it?
+4607|({n19} handed over the rubber!)
+4608|({n19} paid 5000G!)
+4609|You contrary people!
+4610|Inventor: All right! Get a night's sleep and wait for me!
+4611|(Cape Hope Workshop)
+4613|{n04}: This is terrible! All the monkeys in the village have been making a racket...
+4614|Village Chief: Oh, you're up! The monkeys of the village are making a racket about something...
+4615|Old Woman: They haven't been like this since that night. That night of terror, when the aliens came...
+4616|Village Chief: No one's seen Lord Lemur for a while.{p}The villagers say he ran out of the village...
+4617|Kee kee kee keee!
+4618|Village Chief: Oh! Lord Lemur!
+4619|Lemur: Ook kyah kyah kyah!
+4620|{n04}: Now, what could be the matter?
+4621|Lemur: Ook keeeeeee!!
+4622|Lemur: Kyah kyah kyah!!
+4623|Old Woman: Hm!?{p}He's so frantic... Something may have happened over in the city!
+4624|{n04}: {n19}! Let us go with him, in any case!
+4625|Old Woman: Lord Lemur's mysterious power may have sensed something...{p}He's so frantic. I hope it's nothing bad...
+4626|Village Chief: What in the world...?
+4627|You're an outsider! This here's Lemur Village.{p}Our law says no outsiders allowed!{p}Now go on home, go on!
+4628|You're an outsider! This here's Lemur Village.{p}Our law says no outsiders allowed!{p}Now go on home, go on! ...Hm?
+4629|Ain't that Kiki's pendant you've got there?
+4630|Lemur: Ook keee!!
+4631|Ah! If it ain't Lord Lemur! Oh my! Please forgive me.{p}If you know Lord Lemur and Kiki, then there's no problem. Please come in.
+4632|Mimi: Thank you!
+4633|Ook kyah kyah kyaaah!
+4634|Ook kyah kyah...
+4635|(It's terribly excited...)
+4636|Ook kyah kyah?
+4637|(You got a Banana Peel!)
+4638|(You got a Golden Banana!)
+4639|Ook kyah...
+4640|Ook kyah?
+4641|(The monkey is holding a piece of paper. Will you read it?)
+4642|("Do not enter. Meditation in progress. - Old Woman")
+4644|No one has ever gone inside the shrine. What's it like in there?{p}...{w10}I'm much too humbled to know such a thing.
+4645|It's been a long time since I've seen the monkeys so excited...{p}What in the world...?
+4646|If there's something you don't know, you should go and see the Old Woman.
+4647|Oh, what happened to Lord Lemur?
+4648|Lord Lemur...
+4649|Ook kyoo?
+4650|Ook kee! Ook kee!
+4651|Ook keeeeeeeee!
+4652|Ohhh-pee!? Hibbi-kee!?!? Opi{w15} opi{w15} opi{w15} opi,{w15} hibi{w15} hibi{w15} hibi{w15} hibi!
+4653|In the back of this village is the shrine dedicated to Lord Lemur.
+4654|Ahh, calm down! Please!
+4655|I was really worried for a while there... I'm so glad, so glad.
+4656|Lord Lemur...
+4657|Please do your best, for Lord Lemur, too!
+4658|As long as Lord Lemur's protecting us, this village is safe, yup.
+4659|Some big light flew off to the north, yup!{p}It's true, yup!
+4660|Lord Lemur really did protect us, yup!
+4661|...Lord Lemur's soul will keep on protecting this village forever, yup...
+4662|Lord Lemur is a wise monkey, said to be a messenger of the gods.{p}He's always watching over this village. Bless him, bless him...
+4663|What in the world happened...?
+4664|I heard everything. That's Lord Lemur for you!{p}He's not a messenger of the gods for nothing!{p}Bless him, bless him...
+4665|Was there an earthquake just now?
+4666|...Lord Lemur lives on forever in our hearts.
+4667|(The door is shut...)
+4668|(You used the Lemur Crest!)
+4669|(The door of the shrine opened!)
+4670|(...{w20}The door won't open.)
+4671|This is Lemur Village. ...It's a village in the Oceania Islands.{p}You were brought here by Lord Lemur? I'm so jealous.{p}Lord Lemur hardly ever shows himself.
+4672|This is Lemur Village. ...It's a village in the Oceania Islands!
+4673|...Please do your best!{w20} Do your best for Lord Lemur's soul, too!
+4674|Lord Lemur comes to the village when human sorrow grows.
+4675|Village Chief: Oh! It's you! It seems you've found your friends.
+4676|There's going to be a festival! Won't you come, too?
+4677|Lord Lemur came all this way for us.{p}We can't do much, but please enjoy yourselves.{p}And I'd love to hear all about my daughter...
+4678|Village Chief: Good, good! Then let's start the festival!
+4679|Village Chief: Now! A toast to Lord Lemur's return!
+4680|The people welcomed you warmly...
+4681|Please wake up!{w20} {n19}!
+4682|(It's noisy outside for some reason...)
+4683|Village Chief: Hm, you're...
+4684|Village Chief: I'm the chief of this village.{p}So you're the one Lord Lemur brought here...
+4685|Nice to meet you. I hear you have Kiki's pendant.{p}Was Kiki... Was my daughter well?
+4686|Hello! I'm Mimi, Kiki's little sister!{p}My sister has a really, really hard job!{p}...Was my sister cool?
+4687|Village Chief: Now, now! You people are startling our guests!
+4688|Village Chief: Please forgive us, guests. This is an undeveloped village, after all.{p}No news reaches us from outside, so we have no way to know if my daughter's safe.{p}So, what brings you to this village?
+4689|Village Chief: Hmm, I see... You're looking for friends you got separated from...{p}Oh! That's right! Four or five days ago, there was someone lying on the shore!{p}Now, what became of that person?
+4597|A ship

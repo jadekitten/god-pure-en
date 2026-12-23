@@ -1,0 +1,219 @@
+1|Psi-Fa
+2|Mega-Fa
+3|Giga-Fa
+4|Burna-Dora
+5|Thunder
+6|Mega-Thunder
+7|Giga-Thunder
+8|Purna-Dora
+9|Fuba
+10|Re-Fuba
+11|Ze-Fuba
+12|Buri-Dora
+13|Magna-Dora
+14|Geola-Dora
+15|Glare-Dora
+24|Rikua
+25|Rikua-Su
+26|Rikua-Lu
+27|Rikua-Aza
+28|Rikua-Dora
+33|Poisona
+34|Love
+35|Parazona
+36|Orgas
+39|Exas
+81|Teki-Ki
+82|Ka-Ki
+83|Jou-Ki
+84|Shin-Ki
+85|Great Teki-Ki
+86|Great Ka-Ki
+87|Great Jou-Ki
+88|Telepathy
+89|Analyze
+90|Escape
+91|Safe Zone
+92|Battle Zone
+93|Analyze X
+94|D-Change
+95|Wilting Rose
+96|Life Wind
+97|Radiant Wind
+98|Mental Stream
+99|Revival Rose
+100|Eu-Life Wind
+101|Eu-Revival Rose
+102|Mind Drain
+103|Mind Down
+104|Mind Up
+105|Mind Decoy
+106|Mind Swap
+107|Mind Down EX
+108|Mind Up EX
+109|Gale
+110|Downpour
+111|Blizzard
+112|Tsunami
+113|Sandstorm
+114|Earthquake
+115|Megaquake
+116|Go-Go
+117|Sing-Song
+118|Ta-Da
+119|Go-a-Go-Go!
+120|Sing-Song-Sung!
+121|Ta-Da-Dum!
+122|What-What?
+123|Rest Rebound
+124|Pummel Strike
+125|Word Throw
+126|Rest Rebound X
+127|Pummel Strike X
+128|Word Throw X
+129|Meteor Drop
+130|Ki x Mind
+131|Ki x Heal
+132|Mind x Heal
+133|Ki x Spirit
+134|Mind x Spirit
+135|Heal x Spirit
+136|Ki x Sun
+137|Mind x Sun
+138|Heal x Sun
+139|Spirit x Sun
+140|Ki x Joy
+141|Mind x Joy
+142|Heal x Joy
+143|Spirit x Joy
+144|Sun x Joy
+145|Ki x Power
+146|Mind x Power
+147|Heal x Power
+148|Spirit x Power
+149|Sun x Power
+150|Joy x Power
+=敵一体に火系ダメージ|Deals fire damage to one enemy.
+=敵全体に火系ダメージ|Deals fire damage to all enemies.
+=敵一体に雷系ダメージ|Deals thunder damage to one enemy.
+=敵全体に雷系ダメージ|Deals thunder damage to all enemies.
+=敵一体に氷系ダメージ|Deals ice damage to one enemy.
+=敵全体に氷系ダメージ|Deals ice damage to all enemies.
+=一人のHPを回復させる|Restores one person's HP.
+=全員のHPを回復させる|Restores the party's HP.
+73|Cures Poison.
+74|Revives a party member.
+75|Cures Paralysis.
+76|Cures various abnormal statuses.
+79|Escapes from a dungeon.
+152|Raises Smash Hit rate.
+153|Lowers one enemy's Attack/Defense.
+154|Raises one ally's Attack/Defense.
+155|Draws all physical attacks to you.
+156|Raises party's Smash Hit rate.
+157|Lowers all enemies' Attack/Defense.
+158|Raises party's Attack/Defense.
+159|Lets you talk with enemy monsters.
+160|Shows an enemy's HP/MP.
+161|Tricks the enemy so you can flee.
+162|No enemies while moving in the field.
+163|Enemies at every step in the field.
+164|Shows HP/MP/attack type/weakness.
+165|Turns an enemy into another monster.
+166|Removes Psycho effects on allies.
+167|Restores HP each turn in this battle.
+168|Revives and restores all HP.
+169|Cures the party's abnormal statuses.
+170|Revives party with a little HP.
+171|Restores the party's HP each turn.
+172|Revives party with some HP.
+173|Absorbs MP from an enemy.
+174|Lowers one enemy's Psycho Atk/Def.
+175|Raises one ally's Psycho Atk/Def.
+176|Draws all mental attacks to you.
+177|Swaps your MP with an ally's MP.
+178|Lowers all enemies' Psycho Atk/Def.
+179|Raises the party's Psycho Atk/Def.
+180|Hits all enemies with a gale.
+181|Hits all enemies with heavy rain.
+182|Hits all enemies with a blizzard.
+183|Hits all enemies with a tsunami.
+184|Hits all enemies with a sandstorm.
+185|Hits all enemies with an earthquake.
+186|Hits all enemies with magma.
+=なにが起こるか分からない|Who knows what will happen?
+194|Rest a turn, then a big attack.
+195|Big punch damage. May paralyze.
+196|Big shout damage. May confuse.
+197|Rest 2-4 turns, then a big attack.
+198|Deadly damage. May doom the enemy.
+199|Deadly damage. May KO the enemy.
+200|Ultimate damage or KO to one enemy.
+201|: Always attack first.
+202|: Speed/Spirit bonus when LV up.
+203|: Prevents all abnormal statuses.
+204|: Reflects all mental attacks.
+205|: Halves mental attack damage.
+206|: Restores MP each turn.
+207|: Damages all enemies each turn.
+208|: Halves item prices.
+209|: Enemies always drop items.
+210|: Powers up Sun commands.
+211|: You can always run away.
+212|: Restores HP with each step.
+213|: No enemies will appear.
+214|: Halves MP usage.
+215|: Halves physical attack damage.
+216|: Raises Smash Hit rate.
+217|: Strength/Defense bonus when LV up.
+218|: Restores HP each turn.
+219|: HP/MP bonus when LV up.
+220|: Doubles EXP received.
+221|: Doubles physical attack damage.
+223|Smash Hit
+224|Wild Slash
+225|X Counter Slash
+226|Two-Handed Slash
+227|2X Counter Slash
+228|White Ash Slash
+229|Quick Shot
+230|Two-Gun Shot
+231|Wild Shots
+232|Man among Men
+233|Lullaby
+234|Devotion
+235|Prayer
+236|Grand Lullaby
+237|Seduction
+238|Tomboy Rage
+239|Stone Body
+240|Seal
+241|Chant
+242|True Stone Body
+244|Big damage with a critical blow.
+245|Slashes an enemy over and over.
+246|Take a hit to land a deadly one.
+247|0 Defense, but damages all enemies.
+248|Performs X Counter Slash twice.
+249|Usable at 25% HP or below.
+250|Lower Defense, swift big attack.
+251|Lower Defense, swift bigger attack.
+252|Lower Defense, swift ultimate attack.
+253|Go berserk and raise Attack.
+254|Puts one enemy to sleep.
+255|Your HP becomes 1, fully heals an ally.
+256|Restores a little MP to an ally.
+257|Puts all enemies to sleep.
+258|Seduces enemies to fight each other.
+259|Go berserk and raise Attack.
+260|Reflects single-target Psycho.
+261|Erases an imaginary-type enemy.
+262|Chants to seal all enemies' Psycho.
+263|Reflects Psycho. Works on allies too.
+264|Ki
+265|Mind
+266|Heal
+267|Spirit
+268|Sun
+269|Joy
+270|Power

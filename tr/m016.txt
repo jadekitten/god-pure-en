@@ -1,0 +1,212 @@
+5110|It was a little while ago, but a pretty lady washed up here.{p}We tried to nurse her, but the pirates took her away.{p}I wonder how she's doing now.
+5111|It was a little while ago, but lots of UFOs flew off to the east.{p}I wonder if something's there...
+5112|Eek! What are you doing all of a sudden!?
+5113|What!? You don't have to be so surprised!{p}I don't bite!
+5114|Please don't come near me!
+5115|Welcome to Bali Island!{p}It's a really peaceful island, but watch out for the pirates in the cave out back!
+5116|Welcome to Bali Island!{p}It's a really peaceful island, but watch out you don't drink too much mushroom juice!
+5117|How rude! You don't call a lady "mister"!
+5118|Hey! Don't shoo me away! I'm not a dog!
+5119|Whoa! A pervert!
+5120|Oh, you came by ship... How nice.{p}If you came by ship, you must have met the Bun King, right?
+5121|Buns are delicious, aren't they!?
+5122|Oh, he's on an island near Honmaka.
+5123|Weeelcome to Bali Island. If you come to Bali Island, you just have to buy souvenirs!
+5124|Oh! You're pretty far gone! Good stuff, huh? That mushroom juice!{p}Everyone looks strange because of the juice.{p}Well, it'll wear off soon, so enjoy it.
+5125|Oh my! Are you all right?{p}Everyone looks strange because of the juice.{p}Well, it'll wear off soon, so enjoy it.
+5126|Now that's going a bit too far.{p}Have you noticed that you're a little old lady?
+5127|Leave me alone. I'll end my days here, happily drinking mushroom juice.
+5128|"Have a nice trip with mushrooms!{p}Medium glass...500G/Small glass...200G"
+5129|Juice Seller: It's the specialty of Bali Island, Magic Mushroom Juice!{p}...What!? You want to take on the Special Glass!?{w20} Are you serious?
+5130|Juice Seller: Good grief!!{p}Well then, it's 1000G a go!
+5131|Juice Seller: Don't blame me!
+5132|Hey, you don't have the money!
+5133|Juice Seller: I thought so. Whew, you scared me!
+5134|Juice Seller: It's the specialty of Bali Island, Magic Mushroom Juice!{p}You can only drink it on this island! Drink it anywhere else and you'll get in trouble!{p}Want to try some?
+5135|Medium glass...500G/Small glass...200G/Quit
+5136|Chicken!
+5137|Juice Seller: It's the specialty of Bali Island, Magic Mushroom Juice!{p}...Sorry, we're getting ready right now. Come again!!
+5138|Have a nice trip!
+5139|A nurse on a southern island is always ready with a puff-puff! ...So, where does it hurt?
+5140|Oh, you! You don't have enough money!
+5141|Sleep in the shade of a palm tree? For 1000G, don't worry, be happyyy!
+5142|Ohh, Granny, sleep in the shade of a palm tree?{p}For 1000G, don't worry, be happyyy!{p}But if you go straight on to heaven, I can't take responsibilityyy.
+5143|Heyyy!{p}Don't talk to me like I'm some mutt!!{p}.{w20}.{w20}.{w20}{w60}Well,{w60} whatever!{p}Sleep in the shade of a palm tree? For 1000G, don't worry, be happyyy!
+5144|Then will you sneak a look at your diary?
+5145|Be happy!
+5146|Live a long life!
+5147|Batty: Honestly... First I'm frozen in ice, then I'm caught in a storm. I can't take any more.{p}You've got to relax like this once in a while...{w30} Hm?
+5148|Batty: ...Ah!{w30} {n19}! You just don't give up!{p}Even I...{w10} even I want a day off now and then!{p}Damn it! I was relaxing, so I'm not ready to fight!{p}The next time we meet will be the end of you, {n19}!
+5149|Batty: ...Please forget about today!
+5150|Waaait!!!
+5151|Pirate No. 1: This is the hideout of the great pirate captain, Captain Cackle!{p}What do you want here?
+5152|Let us in/Let us meet the captain/Let us join you/Nothing
+5153|Hmph! No one but men among men allowed here!{p}Kids like you should go home!{p}Is that all you wanted?
+5154|Hmph! The captain only meets men among men!!{p}Kids like you should go home!{p}Is that all you wanted?
+5155|What!? Are you serious!? You want to join us?
+5156|Pirate No. 1: What? You drank the Special Glass?{p}...But you sure don't look like it.{p}You've got to come right after you drink it. So, try again!
+5157|Pirate No. 1: What!? You really drank the Special Glass!?{p}The way you look...{w70} Ughhh...{w40} You sure did.{p}...Wait here!{p}Oops, before that...
+5158|Pirate No. 1: Did you wake up? Then wait here.
+5159|Pirate No. 1: Our captain, the man among men, Captain Cackle, will see you!{p}You can go in!!
+5160|Hmph! If you don't want anything, get lost!
+5161|Pirate No. 1: ...{w30}Well said! That's a man among men for you!{p}But we can't just let you join right away.{p}You've got to show us whether you're a man among men!
+5162|Pirate No. 1: They sell mushroom juice on the beach, right?{p}Go and drink the Special Glass of that!!{p}If you can drink it all, we'll call you a man among men!{p}Now! Go on, go on!
+5163|Pirate No. 1: Captain Cackle is a man among men!{p}He's scary when he's mad!
+5164|Pirate No. 1: Thanks! My brothers of the sea!
+5165|Pirate No. 2: We're friends of the weak!{p}Because we're men among men!
+5166|Pirate No. 2: No problem! If it's just small-fry monsters, leave it to us!
+5167|This is terrible!{p}I can't do anything, but I can at least help you write in your diary.{p}Will you write in your diary?
+5168|Good luck!
+5169|{n01}: Looks like there's big trouble...!
+5170|{n04}: The one who just ran out of here was {n02}, without a doubt...{p}{n19}, let us hurry!
+5171|Cooking... is tough, sir.{p}But Kitty's busy nursing the new bride...
+5172|I want to get married soon, too, sir.{p}And for that, I've got to be able to cook at least one dish!
+5173|Zzz... zzz...
+5174|I'm so moved that I get to help Kitty, sir!
+5175|Oh, that's right!{p}This is to thank you, sir!
+5176|(You got a Pirate Bun!)
+5177|It's a man's cooking, sir! When I make some more, I'll give you some, sir.
+5178|Kitty: Now, get out! Get out!{p}Mama {n02} is sick!!
+5179|Kitty: Ah! Mama {n02}! I'm all right!{p}You do your best too, Mama {n02}!
+5180|Kitty: Hey, you there! Work harder!
+5181|Aye aye!!
+5183|Pirate No. 3: Hey! You there, new guys!
+5184|Pirate No. 3: We've got to get ready for the wedding!{p}No slacking off!
+5185|Pirate No. 3: All right, everyone! Let's get started!!
+5186|YEAHHH!!!!
+5187|Captain Cackle: Hey, you guys! Today's my wedding day! Enjoy yourselves all you want!
+5188|WEDDING! WEDDING!
+5189|Way to go, Captain!
+5190|Yo! The man among men!!
+5191|He's so cool!
+5192|Captain Cackle: Wahahahaha!! Now, let me introduce my brides!
+5193|Captain Cackle: You can come out now!
+5194|Captain Cackle: Wahahahaha!! Nice, huh? Every one of them's my pride and joy!{p}There's one more, a fresh young one, but she's not feeling well and is in bed. Don't worry about it and have fun!{p}Gwahahahaha!!
+5195|DRINK, DRINK, SING!
+5196|Pirate No. 3: Hey! New guys!
+5197|Pirate No. 3: Cleaning up is the small fry's job!
+5198|Pirate No. 3: Don't be rude in the middle of the wedding!
+5201|Captain Cackle: Heyyy! New guys! What are you doing!?{p}You guys drink, tooo!! *hic!*
+5202|DRINK, DRINK, SIIING!!
+5203|The captain took us all in.{p}He may not look it, but he's a good man.
+5204|The captain's marrying so many brides for us.{w30} ...Probably.
+5205|This is happiness... Zzz...
+5206|When I grow up, I'm going to have looots of brides, just like the captain!
+5207|The captain has an amazing treasure!{p}He's a pirate, after all!
+5208|Way to go! Captain!
+5209|Mama...
+5210|I think my mama might be alive somewhere.{p}So someday, I'll...!
+5211|Hey! You're the new guys! In this business, it's experience that counts, not age! I'll work you hard, so be ready!
+5212|Hey! New guys! Are you working hard?
+5213|What? You're quitting being pirates!? If you leave, I'll be the bottom of the ladder again!
+5214|Ahh, I'm so busy! Come on, you're in the way!
+5215|The captain tells us to become men among men, but what's Kitty going to do...?
+5216|I hear you're the captain's brothers of the sea.{p}Then you're like family to us, too!
+5217|We've been busy since morning! After all, it's the captain's wedding!
+5218|The women who'll be the captain's brides are people he saved when they were in trouble, just like us.{p}When the captain sees someone in trouble, he can't just leave them!
+5219|Are you getting married, too?
+5220|Everyone calls him Captain, but to us, he's like a dad.{p}He's scary when he's mad, but you can really count on him!
+5221|Marrying four brides at once! That's Captain Cackle for you! He does things big!
+5222|Everybody! Thank you so much!
+5223|Nice to meet you!{p}I'm Pippi! I just became Cackle's lawful wife!{p}He's sooo sweet!
+5224|Cleaning up...{w30} ...zzz...
+5225|The captain is so wonderful! Pippi's so moved!
+5226|Hello!{p}I'm Poppo! I just became Cackle's legal wife!{p}He's sooo strong!
+5227|Mumble mumble... So happy...
+5228|I just know he was trying to save Poppo!
+5229|Nice to meet you.{p}I'm Chitchi. I just became Captain Cackle's Number One.{p}The three of us were being attacked by monsters when the captain saved us!
+5230|I can't drink any more... Zzz...
+5231|He couldn't beat the aliens, but Chitchi and the others are drawn to the courage he showed in fighting without running away.{p}Not many people can do that!
+5232|Captain Cackle: Zzzzzzzz...
+5233|Captain Cackle: Do I need a line here?
+5234|WORK!
+5236|{n01}: Zzz... zzz...
+5237|{n04}: Mumble mumble... So this, too, is training...
+5238|Captain Cackle: Hey, you guys! Well done! That's my crew for you!{p}No, from today on, let me call you brothers of the sea!
+5239|BROTHERS! BROTHERS!
+5240|Captain Cackle: By the way... isn't that girl there my fourth bride?
+5241|BRIDE! BRIDE!
+5242|{n02}: Captain...
+5243|Captain Cackle: Gahahaha! Looks like you've got your memory back!
+5244|Captain Cackle: I was thinking I'd have to look after you if it didn't come back.{p}But I'm called a man among men.{p}I can't go back on my word that easily.
+5245|YEAH! YEAH!
+5246|{n01}: What!?{p}So you're saying you won't give {n02} back!?
+5247|Captain Cackle: Don't be so hasty, young fella. Let's do it this way.{p}To thank you for saving my island, I'll give you the finest of all my brides.{p}If one of you takes her as his bride, we'll be brothers of the sea in the reeeal sense.{p}How's that?
+5248|HOW'S THAT? HOW'S THAT?
+5249|{n04}: Could that bride be...?
+5250|{n02}: Me!?
+5251|Captain Cackle: Who else would I mean!?
+5252|{n01}: That's crazy!
+5253|Captain Cackle: I won't accept anything elseee! This is the law of the sea!!
+5254|{n04}: ...What shall we do?
+5255|{n01}: What do you mean, what...?
+5256|{n02}: I'm... a bride?
+5257|{n01}: Gasp!
+5258|{n01}: It can't be me! I can't betray {n03}!
+5259|{n04}: A-And I am still in training!
+5260|{n01}: But...{w60} {n19}'s got Princess Myaa, too...
+5261|{n02}: Princess Myaa...?{p}And who is that?
+5262|{n04}: Oh!?{p}So {n19} has such a past{w20}.{w20}.{w20}.
+5263|{n01}: Well,{w70} who cares!!{p}Compared to the captain's three, it's only two!!
+5264|{n04}: We must set out soon!
+5265|{n02}: Is that okay, {n19}?
+5266|{n01}: That's the spirit!
+5267|{n01}: Be a man! I'm telling you, it's just for show!
+5268|Captain Cackle: Looks like you've decided!{p}So, who's going to take my bride?
+5269|Captain Cackle: All right! Brother!{p}From now on, you and I are brothers of the sea!{p}If you're ever in trouble, I'll help you anytime!{p}Oh, that's right! {n02}, was it? Take this!
+5270|Captain Cackle: It's an amazing gem I got when I was young!{p}Call it a wedding gift. Gahahahaha!
+5271|(You got the Amazing Gem!)
+5272|Captain Cackle: So long, brother! Come and visit anytime! Gahahahaha!
+5273|Kitty: Are you okaaay, Mama {n02}?
+5274|{n02}: Yes... I'm all right. Thank you...
+5275|Kitty: You're sick, Mama {n02}, so you mustn't push yourself!{p}I'll go and get you some water!
+5276|Kitty: Be good and stay in bed!
+5277|Kitty: Eek!!
+5278|Kitty: Ohh, you scared me! ...Do you want something with Mama {n02}?
+5279|Kitty: Hmph...{w20} Mama {n02} is sick, so no funny business!{p}Now, out of the way, out of the way!
+5280|{n01}: {n02}! You're safe!
+5281|{n04}: We were worried... {n02}...
+5282|{n01}: What's wrong, {n02}? Do you feel sick?{p}Come to think of it, they said you were ill or something...
+5283|{n02}: Who... are you?
+5284|{n04}: What is the matter, {n02}!?
+5285|{n02}: I'm sorry... I don't know who you are...
+5286|{n04}: What!?
+5287|{n02}: When I washed up on the beach of this island, all I could remember was my own name...{p}So...
+5288|{n04}: It is amnesia...
+5289|{n04}: She must have hit her head badly in the storm...
+5290|{n01}: That's crazy! You mean she forgot everything!?{p}Our journey, and her friends, too!?
+5291|{n02}: ...I'm sorry.
+5292|({n19} gently took {n02}'s hand...)
+5293|({n19}'s heart flowed into {n02}'s heart...)
+5294|{n02}: No! Stop it!
+5295|{n02}: Don't make me use this power! No!{w20} I've had enough!{w20} Nooooooo!!!
+5296|{n01}: Wh-What's wrong, {n02}!?
+5297|Kitty: Heeey!! What are you doing!?
+5298|Kitty: Mama {n02} is sick!{p}You mustn't do that, you guys!
+5299|Kitty: Now, hurry up and get out!{p}This is a lady's bedroom!
+5300|{n01}: So what do we do now!?
+5301|{n04}: It seems we can only wait and see for a while...
+5302|{n02}: Kitty...
+5303|Kitty: You're going, aren't you, Mama {n02}...?
+5304|{n02}: I'm sorry, Kitty. I...
+5305|Kitty: No, it's okay.{p}I know you were always suffering, Mama {n02}, because you felt you had to do something.{p}It's just that I... thought of you like you were my real mama...
+5306|Kitty: But I'm all right now!{p}I've decided that this time, I'll be everyone's mama!
+5307|Kitty: The captain keeps picking up lots of kids like me,{p}and you can't count on those three girls he just married.{p}So I've got to be the responsible one!
+5308|Kitty: So don't worry, Mama {n02}!!
+5309|{n02}: And I...
+5310|Kitty: Huh?
+5311|{n02}: And I'll fight, so there will never be children like you again.{p}I remembered why I chose to fight.{p}And what I'm fighting for.
+5312|Kitty: Mama {n02}...
+5313|{n02}: Someday, when there's peace, let's have a nice long talk!{p}About fashion, and cooking, and boys, too!{p}Until then, let's both do our best!
+5314|Kitty: Mama {n02}...{w30} Okay!{p}You do your best too, Mama {n02}!{p}
+5315|Kitty: Ah! I know!{p}I'll teach you this, Mama {n02}!{p}My real mama was good at it!
+5316|({n02} learned "Devotion"!)
+5317|Kitty: Bye-bye, Mama {n02}!
+5318|Kitty: {n19}!!{p}If you make Mama {n02} cry, I won't forgive you!!
+5319|{n02}: Now, {n19}! Let's go!
+5324|{n02}: ...It's you.
+5325|{n02}: ...I'm sorry about before. I don't know myself why I said that...
+5326|{n02}: Who in the world am I...?{p}Why do I have this power...?
+5327|{n02}: You know, don't you? Please... won't you tell me?
+5328|{n02}: Please... tell me, no matter what it is!
+5329|({n19} told her everything that had happened.)

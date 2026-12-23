@@ -1,0 +1,425 @@
+3840|This is the Euro Coast, famous for its dolphins.{p}...But ever since the aliens came, no one has seen a dolphin on this beach.{p}It's so lonely...
+3841|...If we had the Dolphin Flute, we might be able to call the dolphins...{p}But it was lost in the chaos when the aliens attacked...
+3842|Oh! Could that be...? Come on, come on! Blow it!
+3843|Dolphins are man's friends. That's what they've always said.{p}Someday, I'd like us to understand each other even without a flute.
+3844|Oh, it's you! Say, won't you let me have that Dolphin Flute of yours?
+3845|(You gave him the Dolphin Flute!)
+3846|Oh! Thank you! Ah yes, I'll give you this in return!
+3847|Now I'm a dolphin rider, too!! I wonder if the girls will like me.
+3848|Riding dolphins isn't just for boys!
+3849|{n01}: Come on, {n19}, blow the flute!
+3850|{n02}: Mr. Dolphin... I hope you'll come.
+3851|Luca: Hi! I'm Luca the dolphin! What can I do for you, eee-eee?
+3852|{n01}: Whoa! It came!
+3853|{n02}: It's a real dolphin!!
+3854|{n04}: Well, I never...!
+3855|Luca: Why are you so surprised? When the flute blows, I come flying. That was the promise, eee-eee!{p}So, what's the matter, eee-eee?
+3856|{n02}: We have a favor to ask. Would you let us ride on you?
+3857|{n01}: It looks like something terrible is happening in Africa.
+3858|Luca: Africa, eee...?{p}I'd like to take you there, but I'm so hungry I've got no strength, eee-eee...
+3859|Ah, that's a Dolphin Bun! Leave it to me, eee-eee!
+3860|(You gave him the Dolphin Bun!)
+3861|Luca: Then hop on, eee-eee!
+3862|{n04}: A Dolphin Bun...?
+3863|Luca: Bring me a Dolphin Bun and come again, eee-eee!
+3864|Ah, it's a Dolphin Bun, eee-eee!{p}Leave it to me, eee-eee!
+3865|Luca: Then hop on, eee-eee!
+3866|Luca: Without a Dolphin Bun, I'm too hungry to swim, eee-eee...
+3867|({n19} used the Dolphin Flute!)
+3868|Luca: Are we going to Africa, eee-eee?
+3869|I can't wait long, eee-eee!
+3870|This is the Euro Coast. It used to be a peaceful beach where dolphins played, but...
+3871|Oh, I know! I'll give you this!{p}It used to be the specialty here.
+3872|(You got a Dolphin Bun!)
+3873|If you run out, I'll give you another one!
+3874|The dolphins came back to this beach recently. I guess it's thanks to whoever got rid of the aliens in Europe.
+3875|Welcome! There's only a tent, but will you be staying?{p}It's 800G a night!
+3876|Then will you look at your diary?
+3877|Come again anytime!
+3879|Oh, you handsome{w20} de{w20}-vil{w20}, you!{w60} Tee hee!
+3880|Excuse me, you there!
+3881|Oh, are you travelers? Won't you do an old man a favor?
+3882|Oh! Thank you!{p}...The truth is, monsters have started appearing in the Louvre back there...{p}Won't you get rid of them...?
+3883|I see! Thank you! They say the monsters usually hide inside the paintings.{p}Be careful...
+3884|I see... What a shame...
+3885|This old man... is sad...
+3886|They say the monsters usually hide inside the paintings.{p}Be careful...
+3887|Oh! Thank you so much!{p}It's not much of a thank-you, but please take this!
+3888|(You got a Holy Ring!)
+3889|Now the people of this town will find the courage to live again!
+3890|Now the people of this town will find the courage to live again!{p}Thank you so very much!
+3891|There are no flowers, but it's still the City of Flowers: Free Paris! Bienvenue!
+3892|Bienvenue! When in Paris, one buys clothes.{p}Everyone in the world knows that, non?
+3893|Love and food. That's all you need in life.{p}This is the open cafe of Free Paris, the Crazy Bozu!!{p}Take your time, mon ami!
+3894|Bonjour! What would you like?
+3895|Oh, monsieur. Won't you fall in love with me?
+3896|Eek. ...I'm a little tipsy, mon cheri.
+3897|You're so cold. That kind of man only makes me burn hotter. Eek.
+3898|I'm a woman who lives for love.
+3899|A journey of battle? What a boring life.{p}The true joy of life is shopping!
+3900|Next door there's a place called Free London, where all the country bumpkins gather.{p}The food is bad there. It's a horrid place.
+3901|Even without the sunlight or the scent of the wind, Free Paris is Free Paris! Life is love!
+3902|You'd better not go west from here. That's where the country bumpkins live.
+3903|Smooch, smooch. Won't you join us, too?
+3904|Smooch, smooch. We don't care what becomes of the world.
+3905|(...It's a wonderful painting.)
+3906|(......)
+3907|{w30}You who{w30} disturb my{w40} sleep... Die!!
+3908|...I'm studying painting here.{p}I want to become a fine painter like the great masters someday!{p}...So, um, would you let me draw your portrait?
+3909|Thank you so much!{p}Then wait just a little!
+3910|Hm-hm-hmm...{w30} Hm-hmm...{w30} Hm-hm-hm-hmm! There!{p}All done!
+3911|(You got a Portrait!)
+3912|That'll be 800G!
+3913|(You were charged 800G!)
+3914|Thank you very much!
+3915|Huh? You don't have enough money? ...That's mean!
+3916|Talk to me anytime!
+3917|Are you going to pay me for the portrait?
+3918|I'm so disappointed...
+3919|Someday, when peace comes, please come to my exhibition!
+3920|Huh? The seven goddesses? Oh, you mean those...{p}It's easy, isn't it? Why don't you think about it yourself?
+3921|That's the spirit.
+3922|Oh, all right.{p}You're going to the British Museum, right?{p}And what's in there?{p}...You get it now, right?
+3923|That's what I mean.
+3924|...Oh, all right.{p}When you think of goddesses in a museum...{p}You get it now, right?
+3925|Phew. Finally.
+3926|The goddess statues! Check the goddess statues!{p}Honestly!{p}{w30}This is why people who don't understand art are so...!{p}...{w40}Ah!{w30} That's not like me.{w20} Forgive me, s'il vous plait!
+3927|That was fun. As thanks, I'll give you this!
+3928|(You got a Louvre Bun!)
+3929|I've been getting into cooking lately, too.
+3930|Would you like one?
+3931|I'll give you more when I make another batch.
+3932|This is a museum displaying the art of Paris.
+3933|Good grief, sorting all this is hard work...
+3934|It's because of times like these that I don't want people to forget the rich heart that loves art...
+3935|What a weird picture!
+3936|This 1999 Beaujolais has a very sad taste...
+3937|- Oh, Champs-Elysees...
+3938|- Alone, we sing and dance, and we are happy!!
+3939|- Together, we sing and dance, and we are happy!!
+3940|- La, la-la-la... Are you having fun?
+3941|WARNING!/Country bumpkins west of here
+3942|WARNING!/Loose morals east of here
+3943|Welcome to Paris Bless, the Bless of taste and art!
+3944|Welcome to London Bless, the Bless of tradition and dignity!
+3945|B-Blast it. Crewel uses a mysterious power, I say.{p}It's no use, whatever we do.
+3946|I see... You beat Crewel... Thank you, old chap!
+3947|You're going around beating aliens!? Jolly good show! Good luck!
+3948|Welcome to the traditional Bless of Free London, old chap!
+3949|...Thank you, old chap!
+3950|No one has ever come back safely from Stonehenge... My friends, too...
+3951|You're the first ones ever to come back safely from Stonehenge.{p}To celebrate, I give you this, mes amis.
+3952|({n19} got a Dolphin Bun!)
+3953|Keep up the good work, mes amis.
+3954|We are far too delicate for fighting!{p}We leave the rest to you!
+3955|This is Free Paris! Paris fell to the aliens, but we're alive and kicking underground.
+3956|We're not hiding, you know.{p}We're simply enduring for now, to prepare for the coming battle.{p}...It's true!
+3957|I hear a big American crossed over to the isle of Britain! There are some reckless people!
+3958|Merci!{p}But you mustn't be too reckless!
+3959|You mustn't be reckless!
+3960|They say that no attack works on the alien at Stonehenge.
+3961|What!?{p}You beat the alien at Stonehenge?{p}Tres bien!
+3962|I'll teach you the trick to not losing to aliens!{p}It's simple. Don't fight!
+3963|We managed to flee here underground, but...{p}Lately, monsters have even been appearing inside the city.{p}It's all very thrilling.
+3964|Will it be a little easier to live here now?
+3965|In the south of Europe is the Dolphin Coast, famous for its dolphins.{p}I often used to play there.
+3966|Is traveling fun?
+3967|Chief Pierre: Are you enjoying life? Nyah, nyah, nyah hah hah!
+3968|Chief Pierre: I looked up the museum's records.{p}This is what it says about where the precious thing is kept.{p}"When seven goddesses smile, the treasure shall be yours."{p}Hmm, even our records are poems!
+3969|Chief Pierre: You found the Dolphin Flute? Felicitations!{p}...Better to live and be called a fool than to die and become a god.{p}I won't die looking cool. I'll live on looking ridiculous.{p}...I have a present for you that isn't very cool.{p}It's for the blond monsieur!
+3970|({n01} learned Two-Gun Shot!)
+3971|(You got an Invisible Suit!)
+3972|Chief Pierre: You mustn't die, you hear? Live on, even if you look ridiculous.
+3973|Chief Pierre went for a walk.
+3974|Chief Pierre came back from his walk. He was angry about something.
+3975|Babysitting Chief Pierre is so very tiring.
+3976|Bonjour! This is the Bless armor shop!{p}I want to buy wine, so I'll take your money.{p}With Paris armor, you can be tres chic, too!
+3977|Bonjour! This is a souvenir shop.{p}Please enjoy some tres bien shopping, worthy of the City of Flowers!
+3978|The inside of the Vatican Museum, southeast of here, is so confusing even aliens get lost.{p}That's how it protects the precious treasures of mankind.
+3979|By order of Chief Churchill, I can't let anyone go to the isle of Britain, I'm afraid!
+3980|To think you're going to the isle of Britain... Do be careful, old chap!
+3981|Wh-What!? You beat General Crewel!?
+3982|You're going to continue your journey, still!?
+3983|Amazing! You have my respect!{p}All I ever do is stand here. Why oh why...?
+3984|This is a temporary museum displaying things from the British Museum.{p}...But monsters have started appearing lately, so it's off limits.
+3985|Welcome to Free London, the town of tradition and dignity!!
+3986|Free Paris, to the east, is terribly vulgar. You'd better not go to such a flashy place!
+3987|Welcome! This is the Big Ben Weapon Shop.{p}How about some weapons of tradition and dignity, by royal appointment?
+3988|Good morning! This is the Big Ben Armor Shop.{p}How about some armor of tradition and dignity, by royal appointment?
+3989|A blond chap crossed over to the isle of Britain in a mad rush.
+3990|Wow, so you're friends?
+3991|I want friends, too.
+3992|Through the tunnel to the west of this town is our homeland, the isle of Britain.
+3993|I hope peace comes soon so we can go back to the isle of Britain...{p}The air's so bad here...
+3994|I've heard about you.{p}To think you're going to the isle of Britain... Do be careful!
+3995|Amazing! You have my respect!{p}All I ever do is stand here.{p}Why oh why...?
+3996|On the isle of Britain there are ruins called Stonehenge.{p}It seems the aliens are using them as a base.
+3997|Hellooo! This is the Hotel London B&B.{p}We're a very cheap and very safe inn. We're even in the "How to Get Lost on Earth" guidebook.{p}It's 800G a night. Will you be staying?
+3998|Then will you look at your diary?
+3999|Welcome! How about some Free London souvenirs!?
+4000|Strong children don't cry.
+4001|You don't have enough money!
+4002|Good work in your battles. Do your best not to get hurt!
+4003|Have a taste of real British rock!
+4004|When I grow up, I'm going to be a rock 'n' roller! Yeah!
+4005|If I were ten years younger, I wouldn't let those aliens throw their weight around...{p}Hic!
+4006|You remind me of myself long ago.{p}In those days, I was a real wild one...{p}Ah, the memories...
+4007|The aliens are obsessed with Stonehenge. I wonder why.
+4008|So Stonehenge wasn't just some old ruins after all.
+4009|Did you know? An American crossed over to the isle of Britain!
+4010|Did you know? They say someone beat the alien at Stonehenge!
+4011|No way!
+4012|Seriously!?
+4013|I dream of days when everyone comes to hear us sing!
+4014|If you go out of the Euro Tunnel on the Paris side and head far south, there's a coast surrounded by trees.{p}It's famous because dolphins gather there.
+4015|They say there's a really big pyramid in Africa, down south!
+4016|Really!?
+4017|Punk,{w20} punk,{w20} punk,{w20} punk,{w20} punk,{w20} punk,{w20} punk,{w20} punk,{w20} punk,{w20} punk,{w20} pants...{w40} ...huh?
+4018|Booorn in the U.K.!!
+4019|I waaas! Booorn in the U.K.!!!!
+4020|There's a strange barrier around Stonehenge on the isle of Britain. There's nothing we can do about it...
+4021|Now the day we can go home is one step closer! Thank you!
+4022|My family was killed when London was attacked...{p}Someday, I'll avenge them with my own hands...
+4023|Thank you so much... Now I can face all my friends who died.
+4024|The aliens are tough enemies, it's true, but I can only think that the general at Stonehenge enjoys killing people...{p}...So many of my friends have been killed...
+4025|Thank you so much!{p}The battle will still go on, but I feel like I have a little hope now!
+4026|Eliza: Mornin', darling!{p}How about some of the latest news, brought to you by Eliza, the idol of London Bless?
+4027|About this town...300G/Alien info...300G/This and that...300G/Quit
+4028|Thank you so much!
+4029|Is there anything else you want to know?
+4030|About this town...300G/This and that...300G/Quit
+4031|I'm sure you know this already, but this town is inside the Euro Tunnel, which connects the isle of Britain and the continent.{p}It's really two towns stuck together. When the aliens attacked, each town fled into this tunnel from its own side, east and west.{p}They ran into each other in the middle and had a big fight.{p}Neither side could go back, so they just started living here.{p}Well, I think they get along fairly well now, though.{p}But they're the same in one way: there aren't any decent men in either one!
+4032|You don't have enough money! You{w20} sil{w20}-ly{w20} thing!
+4033|Well, it has to be General Crewel, doesn't it, darling?{p}He's the boss of the aliens around here, and he uses Stonehenge on the isle of Britain as his base.{p}He's so strong, it's practically cheating!{p}I don't know what his secret is, but our attacks don't work on him at all...{p}And he goes around killing people for fun.{p}The number of people he's killed is more than ten or twenty thousand!{p}I really wish somebody would do something...{p}But I guess there's no one with that kind of backbone...
+4034|Um, today's latest news is...{w120} ah, here it is!{p}"The Tragedy of Carl, London Bless Guard!"{p}Carl is the guard who protects the west entrance of the town.{p}His job is to watch so that monsters from the Euro Tunnel don't get in,{p}and to keep townspeople from leaving by mistake.{p}He may not look it, but he's really good!{p}Anyway, the other day, an American who came to this town punched him and broke three of his back teeth!{p}All Carl did was try to stop the American from going to the isle of Britain...{p}Poor thing, don't you think?
+4035|Um, today's latest news is...{w120} ah, here it is!{p}"General Crewel Defeated! A New Hero Is Born!"{p}It seems there are some people who beat all the aliens at Stonehenge!{p}Ohh, I'd love to meet them, just once!
+4036|Um, today's latest news is...{w120} ah, here it is!{p}"The Secret Craze! Who Are the Rock Band DOG!?"{p}It seems there's a rock band traveling all over the world!{p}Wherever they go, the aliens get beaten,{p}so their popularity is soaring! They're a secret craze right now.{p}Maybe they're the ones who beat Crewel...{p}Ohh, I'd love to meet them, just once!
+4037|This is the London Laboratory. Authorized personnel only.{p}Please leave.
+4038|I heard about you. Please do your best!
+4039|This is London Bless! We're fighting in earnest!
+4040|This is London Bless! We're fighting in earnest! Thank you, old chap!
+4043|Chief Churchill: And who might you be...?{p}...{w20}I see,{w12} so you're friends of that American.{p}I am Churchill, Chief of Free London Bless.{p}We tried to stop him, but he went after the alien Crewel, I'm afraid.
+4044|Chief Pierre: I am Pierre, Chief of Free Paris Bless.{p}How about an Invisible Suit, the latest fashion?{p}Moi, I am on the cutting edge of fashion.{p}{w40}...Are you having a good love affair?
+4045|Chief Churchill: We know that Crewel is at Stonehenge.{p}We couldn't leave him all alone, so we went after him. But...
+4046|Chief Pierre: But I am Pierre, Chief of Free Paris Bless.{p}Are you having good battles?
+4047|Chief Churchill: ...But Crewel uses a mysterious power, and we couldn't lay a finger on him...
+4048|Chief Pierre: I am Pierre, Chief of Free Paris Bless.{p}He was much, much too strong for us.{p}One can only laugh. Nyah hah hah. Are you enjoying life?
+4049|Chief Pierre: Oh? Hey! What are you doing!?
+4050|Chief Pierre: Let go of me! You bumpkins! I am Chief Pierre! Let go of meee!!
+4051|Chief Churchill: I do apologize... There are flowers blooming in that man's head.{p}{w30}...I won't stop you, but do be careful.
+4052|Chief Churchill: Oh! You defeated that devil!? Jolly well done!
+4053|Chief Pierre: Truly amazing! Tres bien!!
+4054|Professor Akaiset: Well done, {n19}... I see, so there really was a fourth God Stone!{p}Now 70% of your brains have been unlocked.
+4055|{n02}: 70%?
+4056|Professor Akaiset: That's right. We found this out in our recent research:{p}it seems there are seven "God Stones" in all.
+4057|{n01}: Seven!!
+4058|Professor Akaiset: Yes. So far, you've already{p}been able to touch four of them.
+4059|{n02}: Then where are the other three?
+4060|Professor Akaiset: Unfortunately, we don't know that yet...
+4061|{n04}: So looking for them is also part of our training...
+4062|Professor Akaiset: Yes. And now that 70% of your brains have been unlocked,{p}you will have new powers.
+4063|{n04}: New abilities, you say...?
+4064|Professor Akaiset: I'll put the details into Croiset's Notes.{p}You should check them later!
+4065|(New information was added to "How to Use Chakras" in Croiset's Notes.{p}Please check it later.)
+4066|Chief Churchill: By the way, what will you do now?
+4067|{n01}: Our mission is to defeat the aliens.
+4068|{n02}: We'll go anywhere to do that.
+4069|Chief Churchill: I see... The truth is, there's something that worries me.
+4070|{n04}: What might that be?
+4071|Chief Churchill: We recently lost all contact with Sahara Bless in Africa...{p}The alien attacks are especially fierce in that area.{p}I've been worried about what's become of them.
+4072|{n02}: Africa...
+4073|Chief Churchill: We'd like to find out, but there's no way to cross to Africa, so we don't know what happened.{p}Now, what to do...?
+4074|Chief Pierre: There is a good way! Ask Luca the dolphin!!{p}A boy sets out on a journey, riding a dolphin... It's a classic story!
+4075|{n01}: A dolphin!?
+4076|Chief Pierre: I left the Dolphin Flute, which can call dolphins, in the British Museum!{p}But I forgot where I put it!{p}Que sera, sera! Whatever will be, will be!
+4077|Chief Pierre: Ah... What are you doing!? To forget is to be human!{p}That is how Pierre got over the pain of love!{p}Rather than be dragged out, I shall leave by myself! Adieu.
+4078|{n02}: Can we get to Africa if we ride a dolphin...?
+4079|Professor Akaiset: I don't know... but it may be worth a try.
+4080|{n01}: {n19}, let's go!!
+4081|Professor Akaiset: Be careful.
+4082|Professor Akaiset: Dolphins...{p}If you go out of the Euro Tunnel on the Paris side and head south, I believe there's a coast where dolphins gather...
+4083|Professor Akaiset: {n19}!! Your power is the last hope we have left.{p}Please do your best.
+4084|Chief Churchill: The American headed for Stonehenge, through the tunnel to the west of this town.{p}Do be careful!
+4085|Chief Churchill: Did Chief Pierre really forget where in the British Museum he put it?{p}That man is such a problem.
+4086|Oh!!{p}You found the Dolphin Flute!{p}Good luck!!
+4087|Oh! It's you!{p}I'm glad you came. Please make yourselves at home.
+4088|Chief Churchill: Do be careful!
+4089|This is the office of the London Chief. Don't be rude to the Chief!
+4090|I'm shocked by Pierre each and every time.
+4091|Thank you. Keep up the good work.
+4092|{n02}: I hope he's all right...
+4093|Trust in my skill. I'll save him, I promise.
+4094|{n02}: That reminds me, we haven't thanked you for saving us. ...But who are you?
+4095|I'm Professor Akaiset, the cousin of Croiset and Shroiset.{p}You must be {n19}.
+4096|Professor Akaiset: I heard about you from Shroiset.{p}When I heard this man had gone to defeat Crewel, I hurried to find a way to break the barrier.
+4097|{n01}: Ugh...{w40} Ugh...{w40} Unngh...
+4098|{n01}: ...{w40}{n19}! {n02}! {n04}! ...{w30}What are you doing here...?
+4099|{n02}: What do you mean, what are we doing here? We looked all over for you.
+4100|{n01}: Ugh...
+4101|{n04}: {n01}!
+4102|{n04}: What are you going to do!?
+4103|{n01}: Isn't it obvious?{p}I'm going to beat him. I'm going to beat Crewel!
+4104|{n02}: You have to stay in bed!
+4105|{n01}: I can't just lie here!
+4106|Professor Akaiset: ...But it may no longer be possible to defeat him...
+4107|{n01}: What do you mean!?
+4108|Professor Akaiset: His barrier uses the power of a God Stone.{p}To break it, you needed the Mirror of Prayer...{p}But the Mirror of Prayer is now shattered.
+4109|{n04}: Then the fourth God Stone is at Stonehenge!
+4110|Professor Akaiset: That's right.
+4111|{n01}: Isn't there any other way to break the barrier!?
+4112|Professor Akaiset: I don't know for certain, but...{p}It seems there's something called the "Flute of Prayer", which is paired with the Mirror of Prayer.
+4113|{n04}: The Flute of Prayer?
+4114|Professor Akaiset: Like the "Mirror of Prayer", it was discovered at Stonehenge long ago.{p}It should have been kept in the British Museum of Free London...{p}If you use it...
+4115|{n01}: So if we have that, we can do something!
+4116|Professor Akaiset: Yes. But lately there have been many monsters there, and it's not easy to get near...
+4117|{n01}: I don't care! I'm going!!
+4118|{n02}: All of us, together.
+4119|{n04}: You must not go alone anymore.
+4120|{n01}: {n19}... I'm sorry. And thank you.
+4121|({n01} rejoined your party!)
+4122|Professor Akaiset: ...I understand. I'll let the museum guards know. ...Be careful.
+4123|Professor Akaiset: The British Museum of Free London keeps all sorts of things excavated from ancient ruins.{p}The Flute of Prayer is one of them, but I wonder where it is...{p}Be careful!
+4124|Professor Akaiset: Good luck!!
+4125|Professor Akaiset: Oh, so this is the "Flute of Prayer"! If you use this, the barrier should disappear.{p}...Be careful.
+4126|({n19} found {n12}!)
+4127|(But {n19} already has 99 of {n12}!)
+4128|({n19} left {n12} behind...)
+4129|{n02}: It's {n01}!
+4130|{n04}: I-I can't move!
+4131|({n19} and friends are trapped by the barrier and can't move!)
+4132|{n02}: No...! ...Why!?
+4133|{n04}: We must save him, quickly!
+4134|Now, hurry, while you can!
+4135|{n02}: Now, {n19}! The Flute of Prayer!
+4136|({n19} used the Flute of Prayer!)
+4138|(The barrier disappeared by the power of the Flute of Prayer!)
+4139|{n01}: All right! Let's go!
+4140|{n04}: To think that something like this was buried beneath Stonehenge...
+4141|{n04}: This probably drew up energy from underground,{p}which they used for the barrier.
+4142|Batty: Who's there!? Who disturbs my sleep!?
+4143|Batty: {n19}, no faaair!!
+4144|(This seems to be a place of rest in Stonehenge...){p}(Will you rest?)
+4145|General Crewel: Heh heh heh. You never learn, do you?
+4146|{n01}: I won't die until I beat you!
+4147|General Crewel: ...Is that the Flute of Prayer?{p}Dear me, you even dug up that old antique. You must be tired...
+4148|{n01}: You've got no more barrier! You're finished!
+4149|General Crewel: Hahaha! And what of it?{p}I don't need a barrier against insects like you!{p}Very well. This saves me the trouble of going to you.{w15} Now die!
+4150|General Crewel: DIE!
+4151|({n19} and friends were badly hurt!)
+4152|(The pendant {n03} left behind began to glow!)
+4153|(The pendant shattered!){w30}
+4154|({n03}'s feelings protected {n01}!)
+4155|{n01}: I'll finish him!
+4156|{n01}: ......{w40}{n03}
+4157|{n02}: {n01}...
+4158|{n04}: {n01}...
+4159|{n01}: ......
+4160|{n04}: ...Hm, those stairs...
+4161|{n02}: Let's go see!
+4162|{n04}: {n19}! Let us look inside there!
+4163|({n19} and friends found a God Stone!)
+4164|({n19}'s Chakra Level is now 4!)
+4165|({n01}'s Chakra Level is now 4!)
+4166|({n02}'s Chakra Level is now 4!)
+4167|({n04}'s Chakra Level is now 4!)
+4168|{n02}: That makes four God Stones...
+4169|{n04}: Mm... Somehow, this one feels different from the others.
+4170|{n01}: Let's go back to Free London first! We'll talk there!
+4172|Welcome to Kasbah Village, the oasis of the heart in the great desert.
+4173|But lately, even that oasis is drying up...
+4174|What was that big earthquake just now...?
+4175|What! You beat the aliens in the pyramid!? That's amazing!
+4176|Ah! It's you! Thank you so much!
+4177|Many of the villagers were killed by the burning sand from the desert...
+4178|I hear a gigantic pyramid appeared in the middle of the desert!{p}Ahh! Is the world finally coming to an end...?
+4179|We're saaaved! The sand stopped!!
+4180|Was it you!? Did you stop the sand!? Thank you so much!
+4181|Oh! It's rain, it's rain! We're saved...!
+4182|Since then, it's started to rain now and then.{p}It's all thanks to you.
+4183|Ever since the meteorite fell near the West Pyramid, the desert has been spreading.{p}The king fled here to Kasbah. It's terrible.
+4184|My! It seems the desert has stopped spreading!
+4185|There's lots and lots of water!
+4186|Welcome. How about some Kasbah Village souvenirs?
+4187|(There's a well... But it seems to be dry...)
+4188|(Will you drink some water from the well?)
+4189|(It looks like the bones of something...)
+4190|Maaail! It's the mailman, delivering anywhere in the world.{p}{w25}Pant,{w25} pant,{w25} pant...{w25} You're {n19}, right? Whew!{p}You had to go all the way to Africa.{p}Here, it's express mail.
+4191|(You got a letter! It's from Dan Kichi, of course!)
+4192|I go anywhere. See yaaa!
+4193|({n19} read the letter.){p}"{n19}, how are you? For tomorrow's sake, Number 4. It's the 'Two-Handed Slash'.{p}By throwing away your defense, you can do massive damage to all enemies.{p}Open your arms, lower your head, take careful aim, and slash!{p}...Slash!"
+4194|(You learned "Two-Handed Slash"!)
+4195|King: Whew... Whew... Even I, the king, can't beat this heat...{p}What should I do...?
+4196|King: What! A pyramid in the middle of the desert!?{p}Hmmm. What should I do...?
+4197|King: Oh, it's you! Well done!
+4198|Jimsy: Good work. Now Africa, too, will be saved...{p}But I've heard a strange rumor lately.
+4199|{n02}: ...A rumor?
+4200|Jimsy: Yes. They say the American Bless is going to join hands with the aliens...
+4201|{n04}: What did you say!?
+4202|{n01}: That's crazy!
+4203|King: I heard about it too.{p}But there's no way to find out...{p}Oh, that's right.{p}If you go far south from here, at the edge of Africa is a place called the Hope Hotel.{p}There's a shipbuilder there who used to serve me.{p}He'll make you what you need for your journey.{p}However... he's contrary, and that's a problem.{p}Thank you. I will never forget you.
+4204|Jimsy: {n19}, you and your friends are the true heroes!{p}Now with this...
+4205|This is terrible!
+4206|Outside... It's outside...!!
+4207|King: What!?
+4208|King: If you go far south from here, at the edge of Africa is a place called the Hope Hotel.{p}There's a shipbuilder there who used to serve me.{p}He'll make you what you need for your journey.{p}However... he's contrary, and that's a problem.{p}Thank you. I will never forget you.
+4209|King: Oh! It's you!! The sand stopped, so I was able to dig out a little treasure!{p}Please accept this, if you like!
+4210|(You got a Speed Seed!)
+4211|King: Keep up the good work!{p}I, the king, am rooting for you, too!
+4212|King: Oh... This is...
+4213|Princess Shahara: Rain...!
+4214|King: Now the land will be watered. You did so very well.{p}Come and visit again anytime!
+4215|Princess Shahara: I can't thank you enough, everyone.{p}It isn't much, but I've prepared something as thanks.{p}Please come and get it later!
+4216|Jimsy: I learned many things from you.{p}I've still got a long way to go as a sage.{p}I pray for the safety of your journey!
+4217|Princess Shahara: Travelers, are you strong?
+4218|Princess Shahara: Really?
+4219|Princess Shahara: Really, really?
+4220|Princess Shahara: I'm sorry to keep asking, but really?
+4221|Princess Shahara: Are you really stronger than anyone?
+4222|Princess Shahara: You wouldn't lie, would you? Is it really true?
+4223|Princess Shahara: ...{w30}I have a favor to ask!{p}Ever since the aliens came, many towns have been buried in unbelievable sandstorms.{p}I believe it's an alien attack, but now that my father, the king, has collapsed too, there's nothing we can do...
+4224|Princess Shahara: If you really are stronger than anyone, I want you to find the cause and stop these sandstorms.{p}Will you go for me?
+4225|Oh! Thank you so much.{p}If you stop the sandstorms, I'll be sure to reward you.{p}Please go and see Jimsy the sage.{p}He should be in the South Pyramid.
+4226|You made me say all that, and you won't go!?{p}...{w15}I'm going to cry.
+4227|...{w10}Now I feel like crying.
+4228|...{w10}How could you!?
+4229|...{w10}You're terrible.
+4230|...{w10}That's just mean.
+4231|Please don't get my hopes up!
+4232|Then it's no use...
+4233|Princess Shahara: First, please go and see Jimsy the sage, in the South Pyramid.{p}I'm counting on you.
+4234|Princess Shahara: Did you hear about the gigantic pyramid?
+4235|Princess Shahara: Many times more burning sand than ever before is blowing out of the Great Pyramid!{p}At this rate, not just Africa but the whole world will be buried in burning sand...{p}Please! Go to the Great Pyramid and stop the sandstorms!
+4236|Princess Shahara: They say a gigantic pyramid has appeared in the middle of the desert!
+4237|Princess Shahara: Thank you.{p}If I were a little bigger, I could've been your bride.{p}As thanks, I'll give you a Baobab Nut from a baobab tree.{p}I just love these nuts.
+4238|(You got a Baobab Nut!)
+4239|Princess Shahara: Take care, everyone.
+4240|Princess Shahara: Ah! It's you! Thanks to you, my father is well again, too!
+4241|This is the king's tent. ...But the king has collapsed from the heat.{p}The princess is acting in his place now.{p}Mind your manners.
+4242|I'm dizzy from this heat, too. But as long as the princess is doing her best, I won't collapse either!
+4243|Ah!!{p}It's you!?{p}How about it, won't you serve the king?
+4244|Jimsy: I'm glad you came back safely! Now! The king is waiting!
+4245|Jimsy: ...You may be true heroes. Your journey will begin soon.{p}Thank you! From the bottom of my heart, thank you.
+4246|It washes everything away, even the bad things and the painful things...{w30} Isn't rain wonderful!
+4247|This is the armor shop! The king's armor was made here, too.
+4248|This is the weapon shop! The king's weapons were made here, too.
+4249|...We can't do any business in this heat. Everyone's collapsed...
+4250|It's all over... Everything is...
+4251|Well, well... aren't you the happy one...
+4252|Huh? There's sand in your food?{p}I'm so sorry.
+4253|Whew, it's finally cooled down...
+4254|This is Kasbah Village, at the end of the Earth. Here I bloom in the Kasbah night...{p}...They call me the Woman of the Kasbah.
+4255|I'm thinking of going on a journey.{p}Somewhere, someone... is surely waiting for me!
+4256|Yesterday? I've forgotten something that long ago...{p}Tomorrow? I can't tell anything that far ahead...
+4257|My mind seems a lot clearer lately.
+4258|I think I've lost a little weight in this heat! Lucky me!
+4259|In this heat, I've got no appetite at all...{w30} ...Munch munch.
+4260|I haven't seen Master Jimsy these past few days...{p}I wonder what happened to him...
+4261|Master Jimsy was safe...{p}I'm so glad!
+4262|All the wells in this village have dried up...{p}The oasis water that Master Jimsy brings us is all we have to rely on now...
+4263|Now this village will finally go back to the way it was!
+4264|Welcome! The hot desert wears you out. Please have a good rest.{p}It's 850G a night. Will you be staying?
+4265|Sorry about the heat.
+4266|Almost everything got buried in the sand. This is all that's left... What would you like?
+4267|Don't push yourself in the desert. It's hot, so be careful. Now, where does it hurt?
+4268|Has the heat gone to your head? You don't seem to have enough money!
+4269|Mm. There doesn't seem to be anything wrong with you!

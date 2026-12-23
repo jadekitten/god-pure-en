@@ -1,0 +1,91 @@
+1|Hometown
+2|Rice Paddy Road
+3|Tsukubane Village
+4|Tsukubane Mountain
+5|Geo Tokyo
+6|Hometown
+7|Tsukubane Village
+8|Tsukubane Mountain
+9|Geo Tokyo
+10|Neo Kobe
+11|Myaa Town
+12|Neo Kobe
+13|Inuyama Zoo
+14|Kanmon Bridge
+15|Nagasaki
+16|Glover Mansion
+17|Shuri Castle
+18|Osore Village
+19|Izumo Shrine
+20|Mirage House
+21|Lake Biwa
+22|Sea of Japan Meteorite
+23|Seikan Tunnel
+24|Snow Village
+25|Cape Rebun
+26|Nagasaki Church
+27|Nagasaki Church
+28|Mama Island Coast
+29|Snowscape Hot Spring
+30|Tottori Sand Dunes
+31|Japan Field
+32|Drift Ice
+33|Northern Coast
+34|Vladivostok Station
+35|Pokin Cabin
+36|Honmaka
+37|Angkor Wat
+38|Pokin Cabin
+39|Trans-Siberian Railway
+40|Valley of Ice
+41|Moscow
+42|Shelter
+43|Euro Coast
+44|Free London
+45|Stonehenge
+46|Kasbah Village
+47|Great Pyramid
+48|West Pyramid
+49|South Pyramid
+50|Hope Hotel
+51|Cape Hope Coast
+52|Lemur Village
+53|Coral Town
+54|Lemur Shrine
+55|Cockpit
+56|Bali
+57|Landing Point
+58|NY Bridge
+59|NY Harlem
+60|Angel Theater
+61|Alaska Meteorite
+62|U.N. Building
+63|British Museum
+64|Amazon Bless
+65|Chichen Itza
+66|Nazca
+67|Lemur Coast
+68|U.N. Building
+69|Easter Island
+70|House of Salvation
+71|Ararat Temple
+72|Ayers Rock
+73|Lemuria
+74|Siberian Hot Spring
+75|Euro Tunnel
+76|Luna City
+77|Mothership
+78|Atlantis
+79|Mu Continent
+80|Bun Tent
+81|Hot-Air Balloon
+82|World Field
+83|Debug
+84|Kowloon Tower
+85|Equatorial Forest
+86|Ice Cave
+87|Oceania Meteorite
+88|Europe Meteorite
+89|Moai Island 1
+90|Moai Island 2
+91|Temple of Poseidon

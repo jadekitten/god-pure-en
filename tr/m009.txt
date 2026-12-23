@@ -1,0 +1,182 @@
+3220|{n04}: When my training is over, I will surely come back.{p}Be patient until then.
+3221|Chin: When will that be?
+3222|{n04}: Well, that I do not know.
+3223|Disciple: Master {n04}, please take this. It is the fruit of our training.
+3224|{n04}: Now, {n19}. Let us go.
+3225|{n01}: All right! Let's go back to the Honmaka Bless and report!
+3226|{n02}: {n01}, let's stop at Pokin Cabin on the way.{p}You want to see {n03}, don't you?
+3227|{n01}: D-Don't be silly. What are you talking about?
+3229|(You can hear a voice coming from somewhere...)
+3230|You who have broken my seal...{w30} Become one of the dead!!
+3231|You who have broken my seal...{w30} Lament your sins!
+3232|{n01}: This is...
+3233|{n02}: It's sucking the nutrition out of those people...
+3234|{n01}: Here it comes!
+3235|{n02}: It's no use... They've stopped breathing...
+3236|{n01}: So that flower was sucking nutrition out of humans?
+3237|{n02}: This flower is probably like a root of that gigantic flower...{p}The gigantic flower grows on the nutrition sucked up here...
+3238|{n01}: Then...
+3239|{n02}: But I don't think this is that gigantic flower's only source of nutrition.
+3240|{n02}: A plant that grows by feeding on humans...
+3241|You who have broken my seal...{w30} Fall into eternal darkness!
+3242|(There's no reaction...)
+3243|(You heard a door open somewhere...)
+3244|You who have broken my seal...{w30} Burn in the fires of hell!
+3245|......
+3246|DON'T DAWDLE! SUCK THEM DRY, EVERY LAST ONE!
+3247|YES, SIR!
+3248|WAHAHA! THAT'S IT! SUCK OUT THE LIVES OF THESE INSECTS!{p}THERE ARE PLENTY MORE WHERE THEY CAME FROM! WAHAHAHAHA!
+3249|{n02}: ...This seems to be the center. ...How cruel.
+3250|{n01}: {n19}! Let's go!
+3255|WHO ARE YOU!?
+3256|{n02}: ...We have to save them, quickly!
+3257|{n01}: {n19}! It's that flower!
+3258|(...You heard a voice in the distance, as if something was in pain...)
+3259|Thank you so very much!!!
+3260|You saved us. When I think of having my life sucked out by that flower...
+3261|We're going back to Honmaka!{p}Thank you so very, very much!!
+3262|{n01}: There's someone there!
+3263|{n02}: That's...!
+3264|{n02}: Are you all right!?
+3265|{n01}: Hang in there, old man!
+3266|({n19} gently touched his shoulder...)
+3267|{n01}: Wh-What was that just now!?
+3268|{n02}: The light of a Chakra...
+3269|Oh... I do not know who you are, but I am grateful...
+3270|{n01}: You're the master of those guys outside, right?
+3271|Indeed.{p}And you are...?
+3272|{n02}: We have the power of the Chakras, the same as you.
+3273|Oh... I am grateful...{p}And you are...?
+3274|So that is how it is...{p}Long ago, I went to Japan in search of "the truth" for my training.{p}There, by chance, I touched a God Stone...{p}I tried to use this power to punish the aliens...{p}...But just when I almost had them, they caught me off guard.{p}I still have a long way to go in my training...
+3275|{n02}: ...Then there's an alien in the back?
+3276|Yes.{p}It seems you have withered the gigantic flower and stopped the yellow powder.{p}But unless that alien is defeated, it will surely revive someday...{p}There is more than enough nutrition above ground, after all...
+3277|Everyone. The enemy is most likely an alien with tremendous power.{p}I cannot defeat it with my power alone...{p}Will you not fight with me!?
+3278|{n01}: Don't act like such a stranger! Of course we will!
+3279|{n02}: Defeating the aliens is our mission. Let's go together!
+3280|{n04}: ...I am grateful!
+3281|{n01}: All right! Let's go!!
+3282|I see... It cannot be helped.{p}This, too, is the mission of one who serves the Buddha. Then, excuse me!!
+3283|{n01}: Old man!
+3284|{n01}: {n19}! I'm going, too!{p}Sorry, but I can't just leave him alone!!
+3286|(It's a giant stone face...)
+3287|(It's a giant stone face...){p}(The right eye looks like a switch... Will you press it?)
+3293|{n01}: Wh... What is this...!?
+3294|{n02}: What happened!?
+3295|{n01}: Hey...! What happened to you!?
+3296|A-{w20}Aliens...{w40} *cough*
+3297|{n01}: What!?{w40}.{w40}.{w40}.{w40}{n03}!
+3298|{n01}: {w30}.{w30}.{w30}.{w40}{n03} is...{w40} {n03} is{w30}.{w30}.{w50}.dead{w20}.{w20}.{w20}.
+3299|{n02}: How awful...
+3300|{n04}: ...How cruel.
+3301|{n04}: Oh! It is you!
+3302|{n02}: You're safe...
+3303|...{w20}{n03} faced the aliens alone, to protect us...
+3304|At first, the aliens tried to capture {n03}...{p}But she fought back so fiercely, they burned the whole cabin down.{p}Even though she was wounded, {n03} used the last of her strength to let us escape...
+3305|The aliens that attacked the cabin flew away to the west...{p}When I told {n01} about it just now, he ran off like a madman...
+3306|Everyone! Please leave the rest to us.{p}It's dangerous to leave {n01} alone!
+3307|{n02}: You're right... {n19}, we have to go after {n01}.
+3308|{n01}: {n03}...
+3309|{n01}: ......
+3310|{n02}: ...{n01}?
+3311|{n01}: ...{w50}I'll never forgive them!!!!
+3312|{n02}: {n01}!
+3313|The others are safe, for now.{p}We were worried about {n03}, so we came back first...
+3314|With the cabin like this, we can't offer you a room, but you can at least rest in a tent.{p}Will you be staying?
+3315|Then will you at least read your diary?
+3316|We will never forget {n03}... Please be careful...
+3317|{n03} was... instead of me...{p}Instead of me...
+3318|At first, the aliens tried to capture {n03}...{p}But she fought back so fiercely, they burned the whole cabin down.{p}Even though she was wounded, {n03} used the last of her strength to let us escape...
+3319|......
+3320|({n03} is already cold...)
+3327|This is my room. Please don't come in without permission.
+3328|{n02}: I hope {n01} is all right...
+3329|{n04}: In any case, we must catch up with him first...
+3330|{n02}: {n19}, maybe you should go and take a look...
+3331|{n02}: {n19}, why don't you get some rest?
+3332|I see... But don't push yourself, okay?
+3333|{n02}: If only we could have traveled like this in more peaceful times...{p}No. I'm sorry. It's nothing...
+3334|{n02}: Oh, {n19}, are you going to rest now?
+3335|{n04}: In any case, we must catch up with him first...
+3336|{n04}: It is no use fretting.{p}Why not get some rest for today?
+3337|{n04}: If the train is running, it would not be strange for the aliens to attack.{p}We must be careful.
+3338|...{n19}.
+3339|{f2}...Oh... {n19}!
+3340|{f2}You mustn't... come here...
+3341|{f2}...Don't... come!
+3342|{f2}...{n19}!
+3343|{n19}...!{w30}
+3344|{n02}: {n19}... Wake up!
+3345|{n02}: This is terrible! The aliens...!
+3346|{n04}: Oh, {n19}! There's a UFO outside the window!!
+3347|{n04}: Wh-What is this...!?
+3348|{n02}: An attack!?
+3349|WAAAAH!!
+3350|EEEEEEK!!
+3351|My, my, are you still half asleep?{w20} You must have been too excited to sleep.{p}Come on, it's summer vacation!{w10} Summer vacation!{w40} SUM{w20}-MER{w20} VA{w20}-CA{w20}-TION!!{p}You're going to ride your bicycle to see Grandma in Hokkaido, aren't you?
+3353|{n02}: ...{w10}{n19},{w10} you were having a dream. You looked kind of sad.
+3354|{n02}: ...{n19}.{p}You know, when I was a child, I went on a trip to Tokyo with my mother and father.{p}On the way, we stopped by Tsukubane Mountain.{p}Both my mother and father are gone now...
+3355|{n02}: What was that sound!? ...{n19}, what could it be?
+3356|{n04}: Are you awake, {n19}?{p}I heard everything from {n02}. To think that an alien got in here...{p}I hope nothing happens...
+3357|{n02}: They say it'll take a while longer to get to Moscow.{p}Let's stay alert, even if it's just us.
+3358|Only authorized personnel may go beyond this point!
+3359|Will you write in your diary to remember the Trans-Siberian Railway by?
+3360|Please enjoy your train ride.
+3361|Zzz...
+3362|I wonder why I always want to cry when I ride a train.
+3363|I wonder why I always feel kind of sad when I ride a train.
+3364|Zzz... Zzz...
+3365|My life was all about waiting... It's like a dream, riding on a train.
+3366|We're finally there... Moscow, yay!
+3367|Moscow! Moscow!{p}...{w10}Soon, everything will work out...
+3368|To tell the truth, I've never been to Moscow.
+3369|...Mumble mumble... Natasha... I missed you...
+3370|I'm meeting a friend in Moscow. It's been three years. I'm really looking forward to it!
+3371|Mumble mumble...{w30} And then... um...
+3372|And so I took those swarming aliens and tossed them left and right, left and right...
+3373|Zzz... Wooow... Grandpa...
+3374|And then, and then what happened, Grandpa?
+3375|Zzz... Daddy...
+3376|Hey! It's you guys! So you got on, too!{p}Thanks to you, I can take my sister to see Daddy.{p}Thank you!
+3377|Big brother... Is it Moscow yet...?
+3378|Big brother! Is it Moscow yet?
+3379|I see... There's no bath...
+3380|...There's no bath...
+3381|...{w30}Huh? There's no bath on the Trans-Siberian Railway?
+3382|...Mumble mumble.
+3383|I wonder if Moscow is cold...
+3384|...Snore... Snore...
+3385|This is my first time on a train! ...It sure shakes a lot.
+3386|The back is a storeroom. Passengers are asked not to enter.{p}...Huh? Moscow? We arrive on the morning of the day after tomorrow. Why don't you get some rest for today?
+3387|We arrive in Moscow tomorrow morning.{p}Why don't you get some rest for today?
+3388|The Trans-Siberian Railway is the greatest railway in the world.
+3389|Batty: ...Mumble mumble...{p}Huh...? If it isn't {n19}... Hm? Oh... it's a dream...{p}...Mumble mumble...
+3390|Batty: ...Mumble mumble...{p}{n19}, just you wait... ...Mumble mumble...
+3391|I'm so lonely...{w30} I'm so lonely...
+3392|I'm glad you talked to me. It's too lonely being alone.{p}Traveling's best with two.
+3393|We're on our way to a hospital in Moscow.
+3394|You don't have enough money!
+3395|Puff-puff... Puff-puff... Oh, Doctor, you naughty man...{p}Not here on the train... Mumble mumble...
+3396|You can throw shame away when you're on a trip, right?
+3397|Tee hee, train rides are wonderful. They make me feel so bold.
+3398|...Zzz... How about a box lunch...? Mumble mumble...
+3399|Onboard sales, da! How about a souvenir to remember the Trans-Siberian Railway by, da?
+3400|Keh keh keh. You found me!
+3401|Keh keh keh.{p}Now that you've seen me, you'll have to die!
+3402|...Keh keh keh. It's too late! You're finished...!!
+3403|{n02}: {n19}, are you all right!?{p}I had a bad feeling...
+3404|{n02}: ...I see. An alien was...{p}I'm kind of worried...
+3405|{n02}: Anyway, let's go back...
+3406|Your lunch is ready. Hurry up and come down, {n19}!
+3407|I put in your favorites, {n19}: hamburger steak and octopus wieners.{p}And here's your spending money. Don't waste it, okay?{p}Just keep going north and you'll get to Hokkaido.{p}You're so curious, {n19}, but don't go wandering off.{p}.{w10}.{w10}.{w10}I'm worried.
+3408|But you're a strong boy, {n19}.{p}Don't go off with any strange men, though. Be careful.
+3409|Have a good trip. Be careful.{p}Go and see all sorts of things, {n19}.
+3410|...{n19}, {n19}.
+3411|Somehow, everyone's safe.{p}You can get outside from here, but it's full of monsters out there. Please be careful...
+3412|That was so scary! That really gave me a shock!
+3413|Whew! It's a miracle we survived!
+3414|Huh? This isn't Moscow?
+3415|Heh heh heh heh. Even a place like this is home once you live in it.
+3416|Whew... Anyway, I'm glad my grandchild's safe.
+3417|Screech! Boooom!{w30} ...{w20}That was amazing!
+3418|He seems to have hit his head hard when we fell.{p}He still hasn't come to...{p}If only we had something to use as smelling salts...
+3419|Oh! You have some vodka! Won't you let us have one?{p}This child needs it.

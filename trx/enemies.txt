@@ -1,0 +1,256 @@
+0|None
+1|Nippon Mouse
+2|Bloodsucking Leech
+3|Horned Helmet
+4|Oil Toad
+5|Red Tulip
+6|Smiley
+7|Orange Boy
+8|Eel Pie
+9|Many-Plumed Moth
+10|Luna Moth
+11|Golden Butterfly
+12|Bio-TV
+13|Pollinating Cedar
+14|Millennium Crane
+15|Lone Wolf
+16|Peacock Lion
+17|Scissors Alien
+18|Psycho Doll
+19|Child's Play
+20|Shisa
+21|Devilfish
+22|Mu Soldier
+23|Golden Eel
+24|Scorpion
+25|Mountain Witch
+26|Psycho Alien
+27|Red Alien
+28|Tundra Duster
+29|Green Smiley
+30|Kung Fu Panda
+31|Goblin
+32|Ribbito
+33|Metalpion
+34|Phoenix
+35|White Tulip
+36|Journey Ogre
+37|Swamp Crab
+38|Bird of Paradise
+39|Lilliput Mask
+40|Sandworm
+41|Stone Doll
+42|Stone Leader
+43|Red Smiley
+44|Mega-Alien
+45|1001-Year Crane
+46|Siberian Killer
+47|Ice Alien
+48|Burn'em Tree
+49|Plague Carrier
+50|Anisakis
+51|Yellow Tulip
+52|Tiger Bear
+53|Helltaurus
+54|Crystal Boy
+55|Golden Curse 2
+56|Sand Smiley
+57|Red Hat
+58|George III
+59|Hamlet's Father
+60|Legendary Knight
+61|Punk Alien
+62|Sexy Bolt
+63|Sea Bonze
+64|Rainbow Butterfly
+65|Dragon Bug
+66|King Chimera
+67|Black Hole
+68|Gamelan Mask
+69|Golden Curse
+70|Mummy
+71|Mer-dusa
+72|Damien
+73|Diamond Smiley
+74|Death Hands
+75|Lemming Parade
+76|Death Flamingo
+77|Baobabble
+78|Gold Mask
+79|Moa-moa
+80|Gold Leech
+81|Gypsy Panda
+82|King Smiley
+83|Sand Shark
+84|Doors
+85|RX-1
+86|13 Stairs
+87|Def-Sensor
+88|Satan Alien
+89|Dark Tulip
+90|Eskimo Panda
+91|Daydream Butterfly
+92|Clam Purse
+93|Orga Scud
+94|Lime Boy Jr.
+95|Ancient Bird
+96|Funky Bird
+97|Zombie Master
+98|Phantom
+99|Ghost Knight
+100|Mega-TV
+101|Blizzard Worm
+102|Bio-Alien
+103|Alien Fly
+104|T3 Smiley
+105|Bubonic Butterfly
+106|Scarab Beetle
+107|Queen Chimera
+108|Amazon Mask
+109|Stone Head of Death
+110|Guillotine Ring
+111|Moai
+112|Aurora Kiss
+113|Macbeth Knight
+114|Snow Smiley
+115|Man-Eater
+116|Dancing Piranha
+117|Orgalius
+118|Golden Whale
+119|Heavenly Knight
+120|Jellyfish Smiley
+121|Sand Alien
+122|Do-Do-Dodo
+123|Zakisonis
+124|Moon Bird
+125|Moon Bear
+126|Jurassic Fish
+127|High Priest Kiata
+128|Mu Block
+129|Heaven's Door
+130|Stairway to Heaven
+131|RX95-V
+132|Aqua Alien
+133|Alien Guard
+134|Psycho Master
+135|Archaeopteryx
+136|Daedalus
+137|Ra-Mu
+138|HAL Jr.
+139|RX-999W
+140|High Priest Kiata
+141|Dr. Z
+142|Fatimaria
+143|Yamata no Orochi
+144|Dak Solja
+145|Vishnu
+146|General Crewel
+147|King Tut
+148|High Priest Kiata
+149|Dak Solja
+150|Great Catastrophe
+151|Vartan X
+152|Queen Ra-Luva
+153|Lucifer
+154|King Smiley
+155|T-Rex
+156|Bat
+157|Batty
+158|Great Catastrophe
+159|Alien Knight
+160|White Bear
+161|High Priest
+162|Archbishop
+163|Poseidon
+164|Salamander
+165|Dagon
+166|Tomcat
+167|Lord Shiranui
+168|Gomorrah
+169|Belly Band Lizard
+170|Hanzo
+171|Digitizer
+172|Crimson King
+173|Mecha-Wolf
+174|Caligula
+175|Dr. Z
+176|Alien Seed
+177|Ariadne
+178|Cosmo-Virus
+179|Mother Virus
+180|Coral Smiley
+181|Ice Whale
+182|Lemurian Seed
+183|Boss Xiu
+184|Mammoh
+185|Azure Dragon King
+186|Red Dragon King
+187|Baby Smiley
+188|Green Baby
+189|Red Baby
+190|T7 Baby
+191|Snow Baby
+192|Man-Eating Barnacle
+193|Kraken
+194|Croco-Dundee
+195|Lizard Prince
+196|Cosmo Beetle
+197|Kiata's Guard
+198|Dr. Z
+199|UFO
+200|Vishnu
+201|Batty
+202|Batty
+203|Black Michael
+204|ROBOT-X
+205|Batty
+206|Batty
+207|Bless Troops
+208|Hatred
+209|Rafflesia
+210|Great Catastrophe
+211|General Crewel
+212|Batty
+213|Poseidon
+214|High Priest
+215|Fatimaria
+216|Michael
+217|Ghost Bat
+218|King Tut
+219|Batty
+220|God
+221|Anger
+222|Sadness
+223|Insecurity
+224|General Crewel
+225|Yamata no Orochi
+226|Yamata no Orochi
+227|Yamata no Orochi
+228|Yamata no Orochi
+229|Yamata no Orochi
+230|Yamata no Orochi
+231|Yamata no Orochi
+232|Ra-Mu
+233|Ra-Mu
+234|Ra-Mu
+235|Ra-Mu
+236|Ra-Mu
+237|Ra-Mu
+238|Ra-Mu
+239|Brat Boss
+240|Bless Troops
+241|Alien D
+242|Snow Woman
+243|Bless Troops
+244|Ghost Bat
+245|Batty
+246|Psycho Alien
+247|Bishop
+248|Boss Xiu
+249|Spider G
+250|General Crewel
+251|Killer Shark
+252|Michael
+253|Alien
+254|Alien Mother
+255|Gen's Mother

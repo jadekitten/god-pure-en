@@ -1,0 +1,202 @@
+4900|Girl: Huh?
+4901|Girl: I see... So you're...
+4902|Girl: Oh, excuse me. I'm Kiki, a friend of Lemur's.
+4903|Kiki: Lemur hardly ever shows himself to people, but...{p}he must have come out here after me when I came to work in this town.
+4904|Kiki: Lemur says you're one of his own kind.{p}Lemur is a mysterious monkey. In the village where I was born, he's worshipped as a messenger of the gods.
+4905|Kiki: And Lemur calls you his friend. You must have mysterious powers.
+4906|Kiki! Could that monkey be...!?
+4907|Kiki: Yes, Professor.{p}This is Lemur, the mysterious monkey I told you about.
+4908|Professor: Oh! To think I'd see the legendary lemur with my own eyes...
+4909|Professor: Don't be scared! I'm not scary at all! Now, just come over here a second...
+4910|Professor: Now, now, don't run away!
+4911|Professor: I said it's all right! I just want to examine you a little!
+4912|Professor: Wait, wait!
+4913|Professor: I said wait!
+4914|Professor: Pant, pant... Wheeze... This won't do...{w20} Hm?
+4915|Professor: Are you... by any chance... {n19}?
+4916|Professor: Nooo, that gleam in your eyes! You can't hide it from me!{p}You're {n19}, who was with Croiset!
+4917|Professor: Fancy meeting you here.{p}I'm Professor Midoriset, Croiset's second cousin.
+4918|Professor Midoriset: Don't be so surprised. I'm serious.{p}I'm here researching monkeys said to have mysterious powers.{p}Hm? I'd heard you had friends with you...{p}Did something happen?
+4919|Professor Midoriset: I see... You got separated from everyone.{p}I'm sorry, but I haven't heard of anyone seeing people like your friends...
+4920|Kiki: Um...
+4921|Kiki: Southwest of this town is Lemur Village, where I was born.{p}It's near the sea, so they may have washed up there.
+4922|Professor Midoriset: Mm. That's possible. How about it, will you go?
+4923|Professor Midoriset: Don't say that. You should go.{p}They're your precious friends, aren't they?
+4924|Professor Midoriset: Ask Kiki exactly where Lemur Village is.{p}It's a strange village, but with an introduction from her, they should let you in.
+4925|Lemur: Ook kyah kyah!
+4926|Kiki: It looks like Lemur wants to go home with you.{p}{n19}, please take good care of Lemur.
+4927|Kiki: But they're very wary of outsiders, so they may not let you into the village.{p}So please take this.
+4928|(You were given Kiki's Pendant!)
+4929|Kiki: I think one of the legends I heard from the Old Woman was about an ancient ship.
+4930|Kiki: What!? Mimi!? No, she hasn't come here...{p}Ohh! I hope she's all right...
+4931|Kiki: Please! Won't you look for Mimi?
+4932|Ohh! Thank you so much! I'm counting on you!
+4933|...I see. Of course.{p}I'm sorry for asking when you're so busy...
+4934|Kiki: Mimi... I hope she's all right...
+4935|Kiki: Mimi!? Ahh, you're safe! I'm so glad...{p}{n19}, everyone, thank you so much!{p}Mimi, go straight home to the village! Everyone's worried about you.
+4936|Mimi: Okay! I'm sorry I made you worry, Kiki.
+4937|Kiki: Thank you so much, everyone.{p}It isn't much, but please use this on your journey.
+4938|({n19} left {n12} behind...)
+4939|Kiki: Please be careful!
+4940|Kiki: I heard about Lemur... I'm sorry.{p}I can't say anything just yet...
+4941|Kiki: Lemur Village, where I was born, is along the coast south of here.
+4942|Kiki: If you show that pendant to my grandfather, I'm sure he'll help you.{p}Please say hello to everyone in the village for me.
+4943|Professor Midoriset: When I went to Lemur Village, they wouldn't let me in because I'm an outsider...{p}If you get in, take a good look around for me, too!{p}There are lots of legends in that area, about the lemurs with mysterious powers, the vehicles of the gods, and so on.{p}...I wish I could go, too.
+4944|Professor Midoriset: They say there's an ancient ship somewhere...
+4945|Professor Midoriset: Mm, welcome back.{p}Your journey will become even harder from now on.{p}But please do your best.{p}Your battle is our battle, too.{p}We're rooting for you from the bottom of our hearts!
+4946|What is the American Bless thinking...?
+4947|Have you heard this story?
+4948|If it's true, then this is terrible!
+4949|They say America's going to join hands with the aliens!!
+4950|Chief Koala: I'm the wild and animal Chief Koala.{p}And who are you?
+4951|Chief Koala: I see... You got separated from your friends. That must have been hard.{p}But no reports about them have reached me.{p}I'm sorry I can't help.
+4952|Chief Koala: Oh, that's right! The professor in the laboratory over there may know something.{p}Why not go and see him?
+4953|Chief Koala: What? You're going to Lemur Village? The aliens' UFOs have been flying around this area again lately.{p}Be very careful.
+4954|Chief Koala: This town was saved, thanks to you.{p}Thank you!
+4955|Please tell me what armor you need.{p}We'd really like to give it to you for free, but we need money, too, to rebuild Bless.{p}Please understand.
+4956|Please tell me what weapons you need.{p}We'd really like to give them to you for free, but we need money, too, to rebuild Bless.{p}Please understand.
+4957|"Report on the Lemurs"{p}"The special abilities held by only a very few of the lemurs are extremely similar in nature to Chakras and Psycho.{p}There is no sign that they have touched a God Stone. It is probably due to atavism."
+4961|{n04}: What in the world is this...?
+4962|{n01}: ...This is... the ancient ship...?
+4963|{n00}!
+4965|{n01}: What's this!?
+4966|{n04}: ...It seems to be what powers something. It is just like... a heart...
+4967|{n01}: But why is it in a place like this...?
+4968|Lemur: Ook kee keee!
+4969|{n04}: ...{w20}So there was an ancient civilization unknown to us here, too...{p}{n19}, let us go to that door.
+4970|{n01}: Lemur!
+4971|Lemur: Ook kee!
+4972|{n04}: Lemur! Wait!
+4973|{n01}: What's going on!?
+4974|{n04}: ...He broke the barrier, at the cost of his life...
+4975|{n01}: Whoooa!?{w60}
+4976|{n04}: {n01}!? ...Hm?{w60}
+4977|(It seems there's a powerful barrier here.)
+4978|(The barrier has been lifted.)
+4980|{n04}: It will take a little longer to reach the nearest town.{p}Please relax and take your time.
+4981|{n01}: We finally did it, didn't we!?
+4982|{n02}: Now there'll be peace... Our powers helped everyone!
+4983|{n04}: This ship was damaged in that explosion, too...{p}It will take a little longer to reach the nearest town.
+4984|{n02}: ...Huh?
+4985|{n04}: ...What is the matter, {n02}?
+4986|{n02}: Nothing... I just thought I heard someone's voice...
+4987|{n02}: Eeek!
+4988|{n04}: {n02}!
+4989|{n04}: Mmm!
+4990|{n01}: Wh... What the...!?
+4991|{n01}: What is it...!? What's this shaking?
+4992|{n02}: I can feel it... The power of a very strong prayer...{p}Look!
+4993|{n01}: ...{w20}Looks like we made it back to Earth all right.
+4994|{n04}: ...{w20}The aliens will keep on coming from the moon, will they not...?
+4995|{n01}: ...{w20}They killed {n03}...
+4996|{n02}: ...{w30}But if we'd pressed the switch...{p}I... I agree with {n19}'s decision.
+4997|{n04}: ...{w30}{n02}.{p}If we had not pressed the switch then, the aliens would have kept on coming to Earth.
+4998|{n01}: ...They killed {n03}...
+4999|{n02}: ...{w30}I know... but...
+5000|{n04}: ...{w30}{n19}.{p}For now, let us report to Chief McCartney in New York.
+5001|Linda: So this is the ancient ship...
+5002|{n04}: Now, Linda, please tell us where that secret base is.
+5003|Linda: Oh, yes. Then please look at this.
+5004|Linda: That's all.{p}I'll go with you as far as the secret base, "Amazon Bless".
+5005|{n02}: Are you sure? Won't your father worry?
+5006|Linda: It's all right.{p}I'm a member of Bless, too.{p}Now, everyone!{w20} Let's move out!!
+5007|{n01}: Hey, that's my line!!
+5010|{n04}: This seems... to be the control room.{p}...{n19}, let us go and see.
+5011|{n01}: Whoa... So this is the ancient ship...{p}But why did it need Lemur's life...?
+5012|{n04}: It was probably the guard system of the ancient civilization.{p}The ancient ship would not move unless someone was sacrificed...
+5013|{n01}: What!? ...I've never heard of such a thing.
+5014|{n04}: Our civilization has living sacrifices, too.
+5015|{n01}: Living sacrifices...
+5016|{n04}: Yes. And living sacrifices are offered to the gods.{p}...{w40}{n19}, let us set out, for Lemur's soul, too.
+5017|{n01}: ...{w30}Let's go, {n19}.{p}Let's find {n02} and go to America!
+5019|Professor Orangiset: Hmm, hmm... If I do this here...
+5020|{n02}: You understand it!?
+5021|Professor Orangiset: I once examined a UFO that had crashed in the desert.{p}It was badly damaged, but I still learned more or less how the system worked.{p}Of course, building one like it was quite impossible...
+5022|Professor Orangiset: To think that experience would be useful here... Oh!
+5023|{n04}: The Levistone is...
+5024|{n01}: ...It's shining!
+5025|Professor Orangiset: That should do it.{p}All right, everyone, take your seats!
+5026|Professor Orangiset: {n19}! Do you see a button marked ○ in the cockpit?
+5027|It's the orange ○ on the far right!{p}Do you see it?
+5028|Professor Orangiset: Take a good look at your hands!
+5029|Professor Orangiset: If you press that ○ button while you're on the ancient ship, you'll be able to fly freely through the sky!{p}It's the same when you want to land.{p}Press the ○ button while you're flying, and you can land.{p}Got it?
+5030|Professor Orangiset: But you can only land on flat ground, like grasslands and deserts, and on the sea.{p}You can't land in forests or mountains, so be careful.{p}That's all from me. Any questions?
+5031|Professor Orangiset: What do you want to know?
+5032|How to take off and land/Where we can land/Nothing
+5033|Professor Orangiset: If you press that ○ button while you're on the ancient ship, you'll be able to fly freely through the sky!{p}It's the same when you want to land.{p}Press the ○ button while you're flying, and you can land.{p}Is there anything else you want to know?
+5034|Professor Orangiset: When you're flying, you can only land on flat ground, like grasslands and deserts.{p}You can't land in forests or mountains, so be careful.{p}Is there anything else you want to know?
+5035|Professor Orangiset: Now we'll have to investigate the ruins of ancient civilizations all over the world.{p}{n19}, {n01}, {n02}, {n04}!{p}Fly through the sky, and investigate the ancient civilizations.{p}I'll look into it, too.{p}Now, I'm going back to Bless.{p}If anything happens, let's report to each other at the Bless in the UN Building.{p}...Good luck!
+5036|{n01}: All riiight! Let's gooo!
+5037|{n01}: Now, let's go, {n19}!
+5038|{n01}: What's the matter with you? {n19}! {n02}!{p}The three of us can do it! We'll be fine!{p}Aliens are a piece of cake!{p}Now, let's-a go!
+5039|{n02}: ...{n19},{w10} shall we go?
+5040|{n01}: ...{w15}Hey, what about me?
+5041|{n02}: ...Look!
+5042|{n04}: Now, let us hurry and defeat the aliens.{p}For me...{w30} love is waiting!{p}...{w20}Was that a bit too much?
+5043|{n01}: Old man,{w20}.{w20}.{w20}.{w20} that was corny!!
+5044|{n01}: Whew... That was close!
+5045|{n04}: Have we now destroyed all of the alien bases...?
+5046|My name is...{w40} Ra-Mu.{p}Once ruler of the Earth.{p}The god who defied God.{p}My name is...{w30} Ra-Mu.
+5047|{n02}: Look...!{w30} The sea...{w30} The sea is splitting!!
+5048|{n01}: Stop iiit!!
+5049|{n02}: ...How awful.
+5050|{n01}: Damn it! What is that thing!?
+5051|{n04}: Ra-Mu... Then that must be the legendary continent of Mu!
+5052|{n02}: The continent of Mu!?
+5053|{n04}: Ra-Mu is said to be the god who ruled the continent of Mu.
+5054|{n04}: If Ra-Mu is here, I think we can assume that is the continent of Mu.{p}Though it may be better to think of it as a gigantic weapon than as a continent...
+5055|{n02}: The continent of Mu...
+5056|{n01}: ......So that's the last enemy...
+5057|{n01}: All riiight! {n19}, let's go!{p}Mu is right in the middle of the Pacific. We should be able to charge in with the airship!
+5058|{n04}: {n19}, let us go!
+5059|{n01}: Now! Let's go!
+5060|{n02}: Wait...{w20} I can feel it...{w20} There's something below us...
+5061|{n01}: Below us...?{w30} That's the continent of ice.
+5062|{n04}: No...{w30} Could it be...{w40} the hollow Earth...?
+5063|{n01}: The hollow Earth!?
+5064|{n02}: Let's go see, {n19}.
+5065|{n04}: This is...!
+5066|{n02}: I feel some enormous power!
+5067|{n01}: We're being pulled in!
+5068|Captain Cackle: Hey, hey! You!{p}Did you come here knowing that this is Captain Cackle's island!?
+5069|Captain Cackle: Aaall the women on this island are mine! Now get lost!!
+5070|Pirate No. 1: C-Captaaain...
+5071|Captain Cackle: Huh?
+5072|Pirate No. 1: They're too much for us, Captain...
+5073|Pirate No. 2: Y-Yeah! Let's settle this peacefully...
+5074|Captain Cackle: You...{w30} IDIOTS!!!
+5075|Captain Cackle: How can you call yourselves pirates if you can't even protect your own family!?{p}Let's go, you cowards!
+5076|Captain Cackle: Take thaaat!!!
+5077|Captain Cackle: Ugeh!
+5078|Captain Cackle: Ngah!
+5079|Captain Cackle: Zugeh!
+5080|Captain Cackle: Aieeee...
+5081|Pirates No. 1 & 2: C-Captaaain! ...Damn iiit!!
+5082|Pirate No. 1: Eeek...
+5083|Pirate No. 2: Yikes...
+5084|High Priest Kiata: Now! No one's in our way anymore.{p}Human females! Come along quietly!
+5085|{n02}: Why are you doing this...!? I won't forgive you!
+5086|High Priest Kiata: What a strong-willed woman... But how long can you last!? Go!!
+5087|High Priest Kiata: Oho... That power! I like it!! I'll fight you myself!
+5088|Kitty: Mama {n02}!
+5089|{n02}: ......
+5090|{n01}: {n02}!!!
+5091|{n04}: {n02}! Are you all right!?
+5092|{n01}: Hang in there!
+5093|{n02}: Everyone... {n19}...?
+5094|{n01}: {n02}! Is your memory back!?
+5095|{n02}: I... What happened...?
+5096|High Priest Kiata: Tch... You people again!
+5097|{n01}: You! You'll pay for this!
+5098|High Priest Kiata: Curse youuu!!{p}I'll remember this!
+5099|Eek! What's the big idea!? You pervert!
+5100|You want to feed me? What!? How rude!
+5101|You... You look nice...{p}Maybe I'll have a drink, too.
+5102|Hey, hey, did you hear!?
+5103|Aww! I want to get married, tooo!!
+5104|The pirate captain's getting married! They say the bride's really, really pretty!{p}I'd love to see her!
+5105|Aww! Maybe I should have him marry me, tooo!
+5106|The pirate captain drove off the aliens!{p}So he wasn't just a dirty old man after all!
+5107|Huh? I'm not really cold...
+5108|You want me to shake hands...?
+5109|Um... are you all right?

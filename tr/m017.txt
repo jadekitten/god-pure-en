@@ -1,0 +1,206 @@
+5330|{n02}: I see... To defeat the aliens...
+5331|{n02}: Ever since I woke up here, I've been hearing a voice deep in my heart...{p}That I have to do something. That I have to go, quickly...
+5332|{n02}: ...I'm sorry. It doesn't feel real at all.{p}How could I have done such amazing things...?
+5333|{n02}: What... What is it!?
+5334|T-This is terrible! The aliens are attacking!{p}They're catching all the women! New guys! Get ready to fight!
+5335|{n02}: Aliens...? But why...?{w20} Ah!{w20} Kitty!
+5336|Captain Cackle: Hey! So you're the men who want to join us!
+5337|THE MEN!
+5338|Captain Cackle: Normally there'd be a tooough test, but...{p}you guys are in luck!! The fact is, I'm about to take a bride!
+5339|BRIDE! BRIDE! HOORAY!
+5340|Captain Cackle: So to celebrate, I've decided to let you join, just this once!!
+5341|HE DID! BE HAPPY!
+5342|Captain Cackle: Tonight we feast! You can take it easy till then!
+5343|{n04}: Could that bride be...?
+5344|{n01}: No...{w70} It can't be... right?
+5345|Pirate No. 6: This is the bride's room!{p}I'm standing guard so the bride doesn't run away...{w20} Ah!{w20} No!{w20} I mean, so no weirdos get near her!{p}No one goes in until the ceremony starts!
+5346|Pirate No. 6: Kitty's feeling down.{p}Won't you cheer her up?
+5347|Pirate No. 6: When Kitty's cheerful, everyone's cheerful.{p}She's like a little mom to us!
+5348|Captain Cackle: *hic!* ...Are you drinkiiing!?
+5349|Captain Cackle: Do your best! Brothers of the sea!
+5350|WEDDING! WEDDING! HOORAY!
+5351|BROTHERS! BROTHERS!
+5354|(This seems to be a place of rest. Will you rest?)
+5355|"WANTED!/Name: {n19}  Sex: Male/Crime: Mass murder of aliens/Reward: 1000000G"{p}"This person is a heinous villain who kills aliens indiscriminately.{p}If you see him, notify Bless headquarters immediately.
+5356|President M.K. Washington"
+5357|"WANTED!/Name: {n19}  Sex: Male"{p}"This person is our benefactor, who saved New York.{p}If you see him, please thank him./President M.K. Washington"
+5358|"WANTED!/Name: {n04}  Sex: Male/Crime: Inciting citizens/Reward: 1000000G"{p}"This person is a heinous villain who stirs up the public and disturbs the peace.{p}If you see him, notify Bless headquarters immediately.
+5359|"WANTED!/Name: {n04}  Sex: Male"{p}"This person is our benefactor, who saved New York.{p}If you see him, please thank him./President M.K. Washington"
+5360|"WANTED!/Name: {n01}  Sex: Male/Crime: Desertion, terrorism/Reward: 1000000G"{p}"This person is a heinous villain who left Bless without permission and is engaged in terrorism.{p}If you see him, notify Bless headquarters immediately.
+5361|"WANTED!/Name: {n01}  Sex: Male"{p}"This person is our benefactor, who saved New York.{p}If you see him, please thank him./President M.K. Washington"
+5362|"WANTED!/Name: {n02}  Sex: Female/Crime: Illegal healing, fraud/Reward: 1000000G"{p}"This person is a heinous villain who pretended to be a psychic and took money from the poor in the name of healing.{p}If you see her, notify Bless headquarters immediately.
+5363|"WANTED!/Name: {n02}  Sex: Female"{p}"This person is our benefactor, who saved New York.{p}If you see her, please thank her./President M.K. Washington"
+5364|{n01}: What the heck!?
+5365|{n02}: There's one for each of us...{w30} What does this mean?
+5366|{n04}: Heinous villains...?
+5367|New York is off limits until the signing ceremony with the aliens is over!{p}Leave at once!
+5368|Oh! You have a pass! All right, you may go through.
+5369|This is terrible... What's going to happen now...?
+5370|Hey, you folks! Need something?
+5371|Hmm-hmmm...
+5372|"*whisper whisper* ...(...Did you maybe come to ask me to get you into New York...?)
+5373|Hmm-hmm! I knew it! I figured it was something like that!
+5374|(...So, what'll you give me?)
+5375|!/?/Quit
+5376|Tch! You're just wasting my time!
+5377|(Tch! This is why I hate bumpkins...{p}I'm risking my life here! You must have something to give me!)
+5378|Oops! Excuse me. Forget I said that.
+5379|You can't go to New York till the signing ceremony's over!{p}...Not the normal way.
+5380|...By the way, you're not those people on the wanted posters over there, are you?
+5381|...Oh, come on!{p}You look a little like them, but you shouldn't joke about that!{p}They say the Chief of Bless and the President are searching for them like mad!
+5382|...Yeah, I guess not.{p}1000000G apiece... You don't run into people like that so easily...
+5383|Damn... Those aliens!
+5384|Hey! I've heard about you! Do your best, okay!?
+5385|(I'm risking my life here. I don't need any junk!)
+5386|What? Money?{p}You idiot! You can't count on money in times like these!{p}Bring me something, you know, sparkly and pretty, and I'll think about it!{p}...Oops. I was too loud.
+5387|Hm? Is that...{p}Oh! Isn't that an amazing gem!? All right! It's a deal for that!{p}How about it?
+5388|(You handed over the Amazing Gem!)
+5389|All right, then I'll give you this!
+5390|(You got a Forged Pass!)
+5391|With that, you can get through the gate.{p}...By the way, you're not those people on the wanted posters over there, are you?
+5392|Hmph! Then come back later!
+5393|Please! Let me in!
+5394|They told me I'd be safe for sure if I came to America...{p}I came all this way, and I can't get in!
+5395|It's not like we're those criminals over there!{p}Why won't they let us in!?{p}...{w30}Hm? Haven't I seen you people somewhere...?
+5396|Please... I'll pay you as much as you want!
+5397|They won't let anyone in until the signing ceremony is over...{p}And after we came all this way...
+5398|So the peace treaty with the aliens was true...{p}But if it means they won't attack us anymore...
+5399|It's the rules, so I can't let you in, but I can at least let you rest.{p}It's 1500G a night. Would you like to stay?
+5400|You don't have the money, do you?
+5401|Then will you write in your diary?
+5402|"WARNING!{p}Until the signing ceremony for the peace treaty is over, outsiders are forbidden to enter America.{p}This is to keep out dangerous persons plotting to disrupt the ceremony.{p}Those who do not obey will be severely punished./President M.K. Washington"
+5403|"WARNING!{p}Aliens are forbidden to enter America.{p}President M.K. Washington"
+5405|{n01}: Tch! What a mess!
+5406|{n02}: I hope Linda's all right...
+5407|{n04}: ...I am worried too, but for their sakes as well, we had better get away from here quickly.
+5408|{n01}: ...{n19}!
+5409|{n01}: ...{n19}.{p}I know how you feel, but right now, escaping comes first!
+5410|By order of Vice-Chief McCartney, entry beyond this point is forbidden.{p}Please leave.
+5411|Are you {n19}?
+5412|Linda told me about you. You may pass.{p}...But if we let people like you in, won't the Vice-Chief's position get even worse...?{p}No, please forget I said that.
+5413|Then please leave.
+5414|If we let people like you in, won't the Vice-Chief's position get even worse...?{p}No, please forget I said that.
+5415|By order of Chief Lennon, this Bless has been closed!{p}Get out of here!
+5416|Oh! It's you! The Vice-Chief is waiting for you!
+5417|Oh! It's you!{p}Bless headquarters has moved to the UN Building.{p}Everyone's waiting for you there!
+5418|"Welcome, aliens!!"
+5419|"Get out, aliens!!"
+5420|"We love UFOs!!"
+5421|"We will fight!!"
+5422|"The aliens are our friends!/A circle of friendship across the universe!"
+5423|"The aliens are the enemy!/Let's beat them to a pulp!!"
+5424|So new immigrants are coming to this continent.{p}Will we be treated like the native people were long ago?{p}{w30}...But I guess that's the history of this continent.
+5425|...Yes.{p}That's the history of this continent.
+5426|What's going to happen to this continent now...?
+5427|This is New York!{p}It's a town where cultures and races from all over the world gather.{p}So I'm sure we'll get along with the aliens, too!
+5428|This is New York!{p}...It'll be a great town again!
+5429|This is New York!{p}...We've rebuilt this much!
+5430|I'm thinking about what kind of business to do with the aliens.
+5431|I hear almost all the members left at Harlem Bless were arrested in last night's incident.{p}Now all we have to do is wait for the signing ceremony!
+5432|Aliens are...{w30} liars.
+5433|Souvenirs of Harlem! Won't you buy some?
+5434|No matter what happens, hustle, hustle!{p}Won't you buy something?
+5435|When the aliens come, I guess there'll be another new fashion craze...{p}*sigh*
+5436|There was a huge commotion last night!{p}They say those wanted criminals showed up! How scary!
+5437|Did you see that UFO in the sky!? It's a good thing we didn't fight!
+5438|I knew it... I had a feeling it would turn out like this.
+5439|It's like a dream to be able to shop like this again!
+5440|Hey! Buy me thiiis!
+5441|So those criminals got away in the end, right?{p}They might still be around here!
+5442|...Michael... So dreamy!
+5443|So we were... tricked...
+5444|This one, and this one... Ah! And this one, too!
+5445|Hmmm...{w30} There are some awful people out there...{p}Look at that face! That's a criminal, all right!
+5446|Whew! What a commotion!{p}Did you see those criminals' faces?
+5447|I'm so jealous!
+5448|How vicious!{w20} How heinous!{p}...{w30}That must be how it feels...
+5449|Damn! I want to go see it, tooo!
+5451|Hmmm...{w30} There are some amazing people out there...{p}Look at that face! That's a hero!
+5452|Welcome to New York!{p}Any time now! Any time now, we'll be happy!{p}Huh? Well, there's going to be peace!
+5453|Why did we ever think we could believe the aliens...?
+5454|Welcome to New York!{p}Any time now! Any time now, this town will be back on its feet!
+5455|The aliens are our friends, right?
+5456|The aliens are our friends, but people aren't friends with each other?
+5457|Yaaay! Yaaay! The signing ceremony's starting!
+5458|Mommy! Mommyyy!
+5459|Get really, reeeally strong and beat up those aliens!
+5460|{n01}: We can't stay here. What do we do?
+5461|{n04}: Let us leave the town for now.{p}We had better not come back until things cool down.
+5462|{n02}: {n01}! You're from this country, aren't you?{p}Isn't there another town around here?
+5463|{n02}: {n01}?
+5464|{n01}: No, it's nothing...{p}The aliens hit this area pretty hard, too...{p}I think there was a town with a big theater somewhere out west...
+5465|{n02}: A theater?
+5466|{n04}: Let us go there for now.
+5467|Linda: Are you {n19} and the others?
+5468|Come to the Bless in Harlem later.{p}I'll tell the guard about you.
+5469|I see...
+5470|It's got nothing to do with us! Go away!
+5471|We don't let dangerous persons stay here.{p}Please leave.
+5472|Eeek! Save meee!
+5473|You can go outside from here, but the monsters in America are strong, so be careful!{p}Once the peace treaty's signed, you won't have to worry about that anymore, though!
+5474|Damn... Those aliens! Look what they did to my town!
+5475|Oh! It's you! Do your best, for the sake of the world!
+5476|Go straight north on this street and you'll come to the UN Building!{p}But everyone's on edge before the signing ceremony, so you'd better not go there.
+5477|Go straight north on this street and you'll come to the UN Building!{p}The signing ceremony's about to start!
+5478|I hear the UN Building... is a terrible mess!{p}Honestly, the aliens come up with such awful things!
+5479|So you're the ones who saved this town!{p}Thank you so much!
+5480|Now real peace will come to the world, won't it?
+5481|I hear that last night, Professor Orangiset of Harlem Bless was arrested by the Elite Guard!{p}They say the professor was hiding the criminals!
+5482|The signing ceremony's about to start! Aww, I want to go see it!
+5483|Real peace... Is there no such thing anywhere...?
+5484|{n19}, please do your best!{p}Our future is in your hands.
+5485|After all they've done to us, he still believes the aliens. The Chief's too nice for his own good, or something...
+5486|Only the guests invited by the Chief can see the parade.{p}That's no fun.
+5487|Heh! I knew it!
+5488|I'll fight to the end!
+5489|Peace is good. But the way the Chief's doing it is a little pushy...{p}Oh, it's just an old man talking to himself...
+5490|So it's finally starting... I hope nothing happens...
+5491|So it was only a fleeting dream after all...
+5492|Peace is like a dream.{p}Just as you only notice you were dreaming after you wake up,{p}you only know those days were peaceful after the peace is gone...
+5493|Did you know? The Vice-Chief of Bless was arrested!{p}They say he went against the Chief!
+5494|Did you know? Professor Orangiset was arrested!{p}They say the professor went against the Chief!
+5495|They say the aliens' representative is really, really cool!{p}My big sister said so!
+5496|They say the Chief was an alien in disguise! Wow!
+5497|Are you the real ones?
+5498|Linda: ......
+5499|Priest: Now, everyone!{p}Let's get ready to give a warm welcome to our new friends, sent to us by God!
+5500|We won't allow the alien invasion!!
+5501|The aliens are our new friends!
+5502|The aliens are our true enemy!
+5503|We will win!
+5504|We can't forgive the aliens!!
+5505|Weee will fiiight!
+5506|Ah!? It's you! Please do your best!!
+5507|We will fight to the end!
+5508|To think I can still be fooled at my age... However old we get, life is sad...
+5509|My blood's boiling, too!
+5510|The aliens are our friends!
+5511|Somebody, please beat the aliens!!
+5512|All together now!
+5513|I beg you. Please beat the aliens.
+5514|Come on! You people fight, too!!
+5515|I'll never, eeever forgive the aliens!
+5516|I'll fight, too!
+5517|What should we do from now on...?
+5518|Everyone's finally woken up!
+5519|Did you hear about the Vice-Chief?
+5520|The Vice-Chief never went against the Chief.{p}He only gave his opinion on the peace treaty.{p}To think it would come to this...
+5521|Vice-Chief McCartney sensed danger in America's hasty policy,{p}so he went to see Chief Lennon, who's in command at the UN Building, to advise him.{p}And he hasn't come back since...{p}And now this Bless building is half sealed off, too.{p}I don't know what's going on anymore...
+5522|I'm so glad the Vice-Chief and the professor are safe!{p}Captain Linda must be relieved, too.{p}Huh? Why? Because Captain Linda is the Vice-Chief's only daughter. Didn't you know?
+5523|Most of the members were arrested along with the Vice-Chief.{p}We can't do anything too bold, either...
+5524|Ah!? {n19}! Everyone!{p}The Vice-Chief and Professor Orangiset are waiting for you upstairs.
+5525|{n19}! Everyone!{p}The Vice-Chief... no, the new Chief, and Professor Orangiset have moved to the UN Building.
+5526|Professor Orangiset: Oh! It's you!
+5527|Vice-Chief McCartney: Oh! So you're {n19} and friends!
+5528|Vice-Chief McCartney: Oh! {n19}, everyone!{p}You really made it...
+5529|Professor Orangiset: Well done, {n19}. ...What...? The aliens...{p}say Earth is their home!? ...That's crazy... I can't believe it.
+5530|{n02}: ...But if there are "God Stones" in the ancient ruins...
+5531|{n04}: Could it be... that the "God Stones" belonged to the aliens...?
+5532|{n01}: It can't be!? ...Are you saying that if we touch the "God Stones", we'll turn into aliens?
+5533|{n04}: ...Is that what enlightenment is?
+5534|Professor Orangiset: No, I don't know.{p}But if there are "God Stones" in the ancient ruins...
+5535|{n02}: What is it?
+5536|Professor Orangiset: Mm. Southwest of New York...
+5537|Vice-Chief!
+5538|This is terrible! Vice-Chief!{p}We were investigating on Professor Orangiset's orders when a gigantic UFO appeared at Chichen Itza!
+5539|Vice-Chief McCartney: What!? Professor, could this be...!?

@@ -1,0 +1,430 @@
+1500|Welcome! This is Nagasaki, the town of castella cake and the harbor. Are you happy?{p}Ah!?{w20} What are you doing here!? Get out!!
+1501|Get out!!
+1502|This town is safe, because it's protected by Fatimaism.
+1503|Give me back my papa!!
+1504|Lady Fatimaria has a very mysterious power.
+1505|Wh... What are you doing here now!!?
+1506|...Mama...
+1507|Thank you so much!
+1508|I can't give you a reward, but I'll teach you this song my mama taught me!
+1509|({n02} learned Lullaby!)
+1510|Was it you who defeated Fatimaria?{p}Thanks to you, I could see this child again.{p}Thank you so very, very much.
+1511|Thank you!
+1512|...Miss, I know who you are.{p}And now I know that you were being controlled by the aliens, too.{p}But...
+1513|Mama?
+1514|No... It's nothing.
+1515|Would you please leave us be for now...?{p}This child's father is never coming back...
+1516|I'm going to be strong and live on with this child.{p}Please do your best, too.
+1517|This town's become a hard place to live... It used to be a fine town, famous for its harbor and castella cake...
+1518|I wonder if this town will change a little now...
+1519|The founder, Lady Fatimaria, who lives at the head temple, is a very beautiful person.
+1520|Ah!? You... Because of you, I lost my house and my family!!{p}Get out of this town, now!!
+1521|Ahh, Lady Fatimaria... How I long to see you once more.
+1522|Ah!? ...You... I can't believe you dared to come back to this town. You've got some nerve.
+1523|(It's locked...)
+1524|({n19} used the Warehouse Key!)
+1525|...Somehow, I'm going to rebuild this house.{p}And for that, it's business, business!
+1526|Thank you very much!
+1527|We won't give up! We'll rebuild this house... no, this whole town!{p}And for that, it's business, business!
+1528|Thank you, come again!
+1529|...A traveler? How unusual.{p}This is Nagasaki, a peaceful town protected by Lady Fatimaria.{p}I could let you stay upstairs, if you like.{p}It's 400G a night. Will you be staying?
+1530|Then please go on upstairs.
+1531|You don't have enough money!
+1532|Please, go on upstairs.{p}You're free to stay as you like.
+1533|...A traveler? How unusual.{p}This is Nagasaki.{p}I could let you stay upstairs, if you like.{p}It's 400G a night. Will you be staying?
+1534|Then will you sneak in some diary writing?
+1535|Come again!
+1536|Did you see the boy in the burned ruins on the left?
+1537|Poor thing...{p}Both his parents were against Fatimaism, so their house was burned down...{p}They say his father died, and his mother was taken away to Ryukyu... I wonder what became of her.
+1538|It's not just there.{p}There are burned ruins all over town, right?{p}Those are the houses of people who opposed Fatimaism...{p}It's become a hard place to live...
+1539|Whew... Now this town will finally be a decent place to live!{p}It's wonderful to be able to say what you want!
+1540|Hey! Don't say anything you shouldn't!
+1541|If you've got no business here, go home!
+1542|Oh ho ho ho. We are devout believers in Fatimaism.
+1543|W-W-W-What!? Who are you!!?
+1544|C-C-C-Could it be... you heard... that just now?
+1545|!! Waaah, I'm sorry! Everything I said was a lie!
+1546|!! LIAAAR! You must have heard it!!
+1547|Please don't tell the Fatimaism people...{w10} I'll give you this, so forgive me...
+1548|(You got a Rare Book!)
+1549|Please... keep it a secret.
+1550|We don't have to be scared anymore.
+1551|Everyone in town who spoke ill of Fatimaism was taken away somewhere...
+1552|Thank you! Now we can live in peace!
+1553|When I'm at home, I have to listen to both my wife and my mother complain, so I escaped out here.
+1554|I'm so glad my wife and my mother get along now.
+1555|My mother-in-law is such a problem.{p}No matter how much I preach the wonders of Fatimaism, she just won't listen.
+1556|I'm making my mother-in-law's favorite, sweet rice cakes. Ah, busy, busy!
+1557|My son's wife is just awful.{p}She's obsessed with that Fatimaism. She even donated my secret savings to them.{p}She hardly does any housework, and she can't cook...{p}That Fatimaism has to be a fraud.
+1558|My son's wife is such a good girl. She's so very kind, even to an old granny like me...
+1559|Hmm, this place is full of rare things, but nothing that'll fetch much money.{p}All right, I'll give you this.
+1560|That flute is rare too, but it won't fetch any money. I wonder what it was used for.
+1561|Mr. Glover's Dolphin Flute is rare, but the Mohawk is even rarer.{p}Give it back someday, okay?
+1562|I'm a warehouse keeper, but this isn't a puzzle game. These crates don't move.
+1565|This is Mr. Glover's mansion.{p}Mr. Glover is a generous man, so he has opened his mansion to people who fled from Nagasaki.
+1566|This is Mr. Glover's mansion.{p}Mr. Glover is a generous man, so he has opened his mansion to people from all over the world.{p}Ah!?{p}...{w30}...{w30}I see. So that's how it is.{p}...{w15}...{w15}Please leave!
+1567|Please leave!!
+1568|I heard from Mr. Glover.{p}The lady with you was being controlled by the aliens...{p}But...{p}...I'm truly sorry.{p}Please give us a little more time...
+1569|Mr. Glover is a cautious man. To escape both Fatimaism and the aliens,{p}he lives in this mansion, away from the towns.
+1570|Mr. Glover is a cautious man. Even with Fatimaism gone, he lives in this mansion, away from the towns.
+1571|Mr. Glover is a careful man, so he won't see anyone without a letter of introduction.{p}Please come back another time.
+1572|Mr. Glover is a careful man, so... Ah! That's from Chief Akashi! I understand. Please check the picture on the wall to the left.
+1573|Please check the picture on the wall to the left.
+1574|That's Mr. Glover for you!{p}Fatimaism really was suspicious, just as he always said!{p}Ah!?{p}Th... That girl... It can't be...{w30} What is the meaning of this!!?
+1575|Th... That girl... It can't be...{w30} What is the meaning of this!!?
+1576|I know.{p}It's wrong to hate that woman...{p}But...{w20} still...
+1577|Mr. Glover is a very famous man, so he even knows Chief Akashi of Neo Kobe Bless.
+1578|Mr. Glover is a very famous man, so he even knows the people who defeated Fatimaria. Ah!?{p}......
+1579|......
+1580|I truly admire what you are doing.{p}I think it will still take time, but someday... surely...
+1581|Mr. Glover collects rare things from all over the world.{p}He has a fine eye, so it's hard work.
+1582|Oh, the lady with you... She looks like someone...{p}Is it just my imagination?
+1583|You do the best you can with what you can do now!{p}That's about all us humans can do!{p}You hang in there!
+1584|My boyfriend was a devout believer in Fatimaism.{p}But one day he was taken to Shuri Castle, and he's never come back.{p}So I pray like this for his return.
+1585|Fatimaism is gone, but he still hasn't come back. But I'm sure he'll be back tomorrow.{p}Ah!?{p}...No, it can't be...
+1586|No...... No...
+1587|...You were a victim too, weren't you? ...But{w30} ...still...
+1588|......{w60}!!{p}......I'm sorry. I may be a doctor, but I'm no saint.
+1589|Now, where does it hurt?
+1590|When it comes to the injured, there's no good or bad...{p}Does it hurt anywhere?
+1591|You don't have enough money. I can't heal you with this.
+1592|(A wonderful picture is hanging here.)
+1593|(There's a button behind the picture.){p}(Will you press it?)
+1594|(A secret staircase appeared!)
+1595|Have you been to Nagasaki, to the south?
+1596|It was a terrible place, wasn't it?{p}Those who are baptized at the church there are sent to Ryukyu...{p}and not one has ever come back.{p}That girl's boyfriend is probably...
+1597|It's a terrible place...{p}Most of the people here are people who fled from Nagasaki.{p}You'd best not go there...
+1598|The hard part's still to come.{p}Maybe I'll go back to town and help rebuild, too...
+1599|They say the town is slowly turning back into the nice place it used to be.{p}I guess it's because Fatimaism is gone...
+1600|This is all I managed to bring from Nagasaki.{p}I've got all kinds of specialties. Want to buy some?
+1601|How about some imported weapons?
+1602|Welcome!{p}Thanks to Mr. Glover, business is good!
+1603|Mr. Glover is a kind man, so he offers rooms to travelers.{p}It's 400G a night. Will you be staying?
+1604|Then will you sneak a look at your diary?
+1605|Come again!
+1607|Glover: What! Who are you!?{p}...Hm? Hmmm? What's that book!? Oh! That's a rare book!
+1608|All right, give me that book! Give it to me, I say! If you do, I might even lend you my ship!
+1609|(You gave him the Rare Book!)
+1610|Glover: Wait there a moment!
+1611|Glover: Follow me!
+1612|Hmph! Then I'll never, EVER let you on my ship!!
+1613|Glover: Oh, it's you!!{p}I see, so Fatimaism was a tool of the aliens. Just as I suspected!{p}Hm...? The woman behind you...
+1614|Glover: ...I've seen that face. Could it be, from Fatimaism...{p}You people! What is the meaning of this!?{p}So many people suffered because of this woman!
+1615|Glover: ...What? She was being controlled by the aliens?{p}...{w30}I see...
+1616|{n02}: ...Thank you, {n19}. I'll tell him the rest myself.
+1617|{n02}: Even though I was being controlled by the aliens,{p}I did something that can never be undone...{p}To atone for that, I want to use my power to defeat the aliens...{p}After that, please judge me.
+1618|{n01}: What are you saying!? You're a victim too!{p}It's the aliens who are to blame!
+1619|Glover: Now, wait. I understand.
+1620|Glover: {n02}, was it?{p}Your face is well known around here. You'd better not walk around too much.{p}{n19}, I'll lend you my ship. Why don't you set out right away?{p}You may use the ship as you like, of course.
+1621|{n02}: Mr. Glover... Thank you so much.
+1622|Glover: There's no need to thank me.{p}I just don't want to see any more people grieve.{p}When you're ready, go to Captain Nemo.{p}And you'd better not wander around outside dressed like that...{p}Take these with you.
+1623|(You got a Ribbon!)
+1624|(You got a One-Piece Dress!)
+1625|(You got Red Shoes!)
+1626|Glover: It will be a hard journey... but do your best.
+1627|Glover: Hm? Oh, it's you! Don't wreck my ship!!
+1628|Glover: When you're ready, go to Captain Nemo.{p}It will be a hard journey... but do your best.
+1629|A day will come when everyone understands.{p}Believe that, and do your best.
+1630|Glover: Oh, it's you! Well, is your journey going smoothly?
+1631|Hm? Oh, that "Magatama" you have! It's so rare!{p}Won't you give it to me? I'll reward you!
+1632|Good, good.{p}Thank you.
+1633|(You gave him the Magatama!)
+1634|Glover: Then I'll give you this in return!
+1635|(You got the Rare Gun!)
+1636|I see... What a shame...
+1637|Oh, it's you. Are you well?{p}{n02}, everyone here is sure to understand someday.{p}Believe that, and do your best.
+1638|Oh, that's right. I found this in my collection.{p}I have no need for it, so put it to use on your journey.
+1639|Oh, and I have a favor to ask of you, since you're traveling all over the world.{p}If you find anything rare, please bring it to me.{p}I'll be sure to reward you!
+1640|Hm? Oh, that "Royal Crest" you have! It's so rare!{p}Won't you give it to me? I'll reward you!
+1641|(You gave him the Royal Crest!)
+1642|Hm? Oh, that "Giant Diamond" you have! It's so rare!{p}Won't you give it to me? I'll reward you!
+1643|(You gave him the Giant Diamond!)
+1644|(You got the Rare Weapon!)
+1645|There can't be many things as rare as this.{p}I'm grateful!
+1646|Glover: What do you want!? I won't give you any money.{p}I'll have nothing to do with donations.{p}...Pay, lose, shrink... I HATE those words!{p}What? You're from Bless? What on earth do you want!?
+1647|Ask about Nagasaki/Ask about the aliens/Ask about Fatimaism/Never mind
+1648|Ask about Nagasaki/Ask about the aliens/Ask about Fatimaism/Ask about the ship/Never mind
+1649|Hmph! Then go home!
+1650|That place is rotten!{p}Anyone who isn't in Fatimaism isn't treated as a human being!{p}It used to be a nice town to live in...
+1651|The aliens around here attack with special powers more than brute force.{p}I think there must be a base somewhere...
+1652|The center of Fatimaism seems to be in Ryukyu, in the southern sea, but no one has ever gone there and come back...{p}They say the founder, called Fatimaria, is there.{p}Fatimaria uses a mysterious power to perform one miracle after another and gather believers...
+1653|A ship!?{p}It's true, I do have a ship...{p}But no, no! I can't lend it for free!{p}...Well, if you bring me something that satisfies me, that's another story!
+1654|Glover: What, I got my hopes up for nothing!
+1655|Glover: Good, good, you may board my rare ship!! I'll let Captain Nemo know!!
+1656|Glover: They say there's a rare village in Aomori, up in Tohoku.{p}Someone with a rare power seems to live there. I've always wanted to meet them, but I'm a rich and busy man...{p}A pauper like you, {n19}, might be able to. Wahaha!
+1657|Captain Nemo: We've arrived, ahoy! If you want to go again, let me know, ahoy!
+1658|Captain Nemo: Now, go report to Mr. Glover, ahoy!!
+1659|Captain Nemo: Ahoy! Are you going to Ryukyu?
+1660|Captain Nemo: If you're going, let me know, ahoy!
+1661|Captain Nemo: Ahoy! It's you!{p}I heard everything from Mr. Glover, ahoy!
+1662|The ship's engine is small, so we can't go too far, ahoy!{p}And we can only land where there's a beach, so keep that in mind, ahoy!{p}Got it?
+1663|Then you can board from the entrance there, ahoy!
+1664|{n01}: All right! Let's go and report to Chief Akashi first!!
+1665|Captain Nemo: Is your journey fun?
+1666|Glover: This is my pride and joy, the "SS Glover"!{p}Captain Nemo here will steer it for you!{p}Come back once you've beaten Fatimaism!
+1667|Captain Nemo: I'm Captain Nemo, ahoy! What? To Ryukyu...?{p}Hmm, hmm. Leave it to me! Come on, all aboard!!
+1668|Captain Nemo: We've arrived, ahoy! When you want to go back, let me know, ahoy!
+1670|The Ceremony of Blessing by Lady Fatimaria will begin soon.{p}Believers, please come inside.
+1671|Please hurry. The ceremony will begin shortly.
+1672|I can't let anyone in who isn't a believer. Leave at once!
+1673|...We are preparing for mass...{p}...Please wait a little longer.
+1674|Soon, I'll get to meet Lady Fatimaria!
+1675|Ahh! Lady Fatimaria!!
+1676|...What... happened...?
+1677|I've always walked the dark side of life.{p}But that's because my heart was unclean.{p}Starting today, I'll be "reborn".{p}I'm going to have a pure heart...
+1678|How I've longed for this moment!
+1679|......Lady Fatimaria...{w20} Why...?
+1680|The ceremony will begin soon.{p}You came to this island to be baptized too, didn't you?{p}Hello.
+1681|I donated 500G, so they could've let me sit closer to the front...
+1682|......
+1683|Soon we'll get to meet Lady Fatimaria!{p}Let's be very, very happy together.
+1684|They say the ones in the upper rows have already met Lady Fatimaria several times and been granted her great power.{p}Now that you mention it, there's something different about them...
+1685|...All I wanted...{w30} was to be happy...
+1686|It seems there's still some time until the ceremony...{p}It's only a shabby tent, but will you stay the night?
+1687|Then will you at least write in your diary?
+1688|Now, pray to Lady Fatimaria with us...
+1691|{n01}: Hey, you're telling me to back out after we've come this far?
+1692|"Lady Fatimaria has arriiived!"
+1693|Oh... Lady Fatimaria...{w50}
+1694|Please, grant us your power...{w50}
+1695|Lady Fatimaria...{w50}
+1696|{n01}: Looks like it's started... All right! This way!
+1697|{n01}: Let's climb up here!!
+1698|Captain Nemo: Are you going back to Glover Mansion?
+1699|Captain Nemo: Then all aboard, ahoy!
+1700|Captain Nemo: If you want to go back, let me know, ahoy!
+1701|Captain Nemo: What! You defeated Fatimaria!?{p}I've taken the wounded to town for you, ahoy!{p}Now! Let's go and tell Mr. Glover, ahoy!!
+1702|{n01}: Shh!! It's starting!!
+1703|Archbishop: Now, Lady Fatimaria. Grant your power to our new brethren!
+1704|Archbishop: Now! Lady Fatimaria!
+1705|Fatimaria: ......
+1706|Oh... It's as if my heart is being cleansed...
+1707|How pleasant...
+1708|My head... feels fuzzy...{w20} ......{w20} ......{w30}!!
+1709|??? ...What? M-My body...
+1710|Ugh... My head, my head hurts...
+1711|S-Somebody... help...
+1712|Archbishop: Keh keh keh keh! We welcome you, new brethren!{p}Now you will never be attacked by monsters!{p}For YOU will become the monsters!
+1713|{n01}: Those...! I knew it! They were in with the aliens all along!
+1714|Bishop: Hm...!! Who's there!!?
+1715|{n01}: Damn!! They've spotted us!
+1716|Archbishop: What are you doing!!? Seize them!!!
+1717|Archbishop: Now that you've seen it, it can't be helped...{p}Everyone, what shall we do with these heathens?
+1718|Kill... Kill...
+1719|Archbishop: Lady Fatimaria! Your oracle!
+1720|Archbishop: Lady Fatimaria!!
+1721|Fatimaria: K...{w30} Kill them!!
+1722|{n01}: Don't mess with us!!
+1723|{n01}: Wh-What was that...!!?
+1724|Fatimaria: ...Oh... Ohhh...
+1725|Archbishop: Hm! This is bad!
+1726|Archbishop: You, get back!!
+1727|Archbishop: They're dangerous! Kill them!
+1728|Archbishop: Curse you!!!
+1729|Bishop: ......
+1730|......
+1731|Archbishop: This church is Shuri Castle, the headquarters of Fatimaism.{p}Only the chosen are permitted to enter.{p}Are you a believer in Fatimaism?
+1732|Archbishop: If you lie, we can tell right away.{p}Now, show these people out!
+1733|Archbishop: This is a holy place for believers in Fatimaism.{p}Those with no business here must leave!
+1734|Bishop: If you still doubt us, please feel free to search every corner.
+1735|...It can't be...
+1736|Bishop: Our founder, Lady Fatimaria, is at prayer right now.{p}You may not see her.
+1737|Bishop: Fatimaism, a tool of the aliens?{p}How dare you!
+1738|...Lady Fatimaria... Why...?
+1739|Bishop: We only pray for people's happiness.{p}Huh? You mean the donations?{p}It can't be helped. We need them to support the group.
+1740|...What... happened...?
+1741|(This seems to be a place of rest in Shuri Castle.{p}Will you rest?)
+1742|(Then will you look at your diary?)
+1743|Believer: Lady Fatimaria has... a terrible power...
+1744|Believer: Be careful... Lady Fatimaria is... not alone...
+1745|Believer: Lady Fatimaria's room... is back here...
+1746|Fatimaria: Oh... run away, hurry...{w30} Please... I beg you...
+1747|{n01}: So you're the founder!?
+1748|Fatimaria: I... I don't want any more victims.{w60} ...Now, run while you can!
+1749|{n01}: Don't mess with us!
+1750|{n01}: {n19},{w10} let's fight!
+1751|Fatimaria: I see...{w60} Perhaps you can...
+1752|{n01}: This is...{w60} a human...
+1753|{n01}: Wh-What!?
+1754|Fatimaria: How dare you defeat my darling little double!{p}...But I'll make you regret it!!
+1755|{n01}: ...What!? M... My head...!!
+1756|...Stop it!
+1757|Don't hurt these people anymore!
+1758|Fatimaria: Oho... It seems you've escaped my mind control...{p}But your role is over now!{p}You can die together!
+1759|{n01}: Are you all right!?
+1760|...Please. Defeat...{w30} Fatimaria...
+1761|({n19}'s party's HP was restored!)
+1762|Fatimaria: Clever little tricks!{p}If you'd only obeyed me like good children, you could have lived as slaves!{p}I'll kill you, just as you wish!
+1763|Fatimaria: Don't think you've won... You are destined{w5}.{w5}.{w5}. to perish{w5}.{w5}.{w5}. in the end{w5}.{w10}.{w10}.
+1764|{n01}: {n19}!{w40} This girl's still breathing!
+1765|{n01}: Hang in there!{w40} What's going on?{w40} Who are you?
+1766|I...{w40} ...{w40}I was being controlled by that alien,{w20} and made to be the founder.
+1767|{n01}: I see...
+1768|But{w30} because of me,{w30} so many people...{w30}{p}...I{w30} don't know what to do...
+1769|{n01}: It's not your fault...
+1770|But...
+1771|({n19} gently touched her shoulder...)
+1772|What was that...?
+1773|{n01}: .{w15}.{w15}.{w15}It can't be.
+1774|Could it be that you have the same power as I do...?{p}And they resonated...
+1775|{n01}: ...Yeah, probably.{p}Have you ever touched a God Stone?
+1776|God Stone... Do you mean the idol of Tsukubane Mountain?{p}I went there once, when I was still little...
+1777|{n01}: I knew it!{p}{n19}, there was someone else with the same power as us!
+1778|{n01}: So, what'll you do now?{p}If you like, won't you join us on our journey to defeat the aliens?
+1779|I...
+1780|{n01}: ...I see.{w30} I won't force you.{p}All right, {n19}! Let's report to the Chief first!
+1781|Wait!
+1782|Please let me join you on your journey.{p}I think fighting the aliens is how I can atone...
+1783|{n01}: Yeah, I'm fine with it, but...{p}{n19}, what do you say?
+1784|{n01}: Okay! From today, you're one of us!
+1785|{n01}: {n19}, let her join us!{p}You shouldn't make a girl cry, baby!!
+1786|({n02} joined your party!)
+1788|...Grandma Gibo, who always protected the village with her mysterious power, was unluckily away at the time.{p}There was nothing we could do...
+1789|Just as the village was about to fall to the monster,{p}Grandma Gibo's granddaughter went up against it all alone...{p}But she was hopelessly outnumbered.{p}The monster captured her...
+1791|Mailman: Maaail! You've got maaail!{p}Pant, pant, pant... You must be {n19}. Here you are.
+1792|(It's a letter from Erika!)
+1793|Mailman: See yaaa!
+1794|({n19} read the letter...)
+1795|"Dear {n19} and everyone,{p}Hello. This is Erika. You saved me at Izumo Shrine.{p}The repairs to my home, the Mirage House, are finally finished, so I'd like to invite you all.{p}Please do come. - Erika"
+1796|(You got the Hotel Invitation!)
+1797|Village Chief: Oh, everyone.{p}The inn is ready for you. Please, this way!
+1798|This here's Osore Village. Somethin' awful's happened.
+1799|This here's Osore Village...{w16} {n03}!
+1800|This here's Osore Village... There's been so many strange earthquakes lately, I'm scared.
+1801|Eeek! Not agaaain!
+1802|This here's Osore Village... Welcome back.
+1803|It's terrible! It's terrible!{p}A little while ago, a horrible monster came, took a sacrifice, and flew off to the southwest!{p}Yep, yep.
+1804|I hear you beat the monster. My, oh my, ain't that somethin'!
+1805|Did ya know?
+1806|Grandma Gibo's never wrong!
+1807|Grandma Gibo says the recent earthquakes have somethin' to do with the aliens.
+1808|Welcome back! Are ya beatin' them aliens?
+1809|The truth is{w10}.{w10}.{w20}. Grandma Gibo's granddaughter was taken as a sacrifice to the dragon monster!
+1810|Ah, {n03}!{w10} You came back! I'm so glad, so glad.
+1811|There was another big earthquake today.{p}I'm scared.
+1812|Welcome back. So, how's your journey?
+1813|My, it was to save us all, but I feel so sorry for that girl...
+1814|...{n03}! I'm so glad, so glad!{p}I see, so that monster was Yamata no Orochi...
+1815|Long ago, I trained to be a spirit medium too...{p}Though I was never a match for Grandma Gibo.
+1816|Welcome back! Are the aliens strong?
+1817|Grandma Gibo's a real spirit medium!{p}She's got crazy power, uh-huh{w5}.{w5}.{w5}.!{w12} Ah, {n03}! Come play with me again!
+1818|{w5}.{w5}.{w5}.Welcome back!
+1819|I'll beat all them aliens!{w30} ...Hiyah!
+1820|Grandma Gibo's a real spirit medium! She's got crazy power!
+1821|The truth is, I'm the cutest one here, so I was supposed to be the sacrifice.{p}But that girl said,{w8} "No, I'M the cutest one!"{w14} and became the sacrifice herself...
+1822|{n03},{w8} I'm glad you're safe.{w16}.{w10}.{w10}.{w20}But listen.{w8} The cutest one here is ME!
+1823|Hello. I'm the cutest girl here.
+1824|"The Sacred Waterfall of Osore Village"/Authorized personnel only
+1826|Village Chief: Oh,{w8} travelers.{w8}{p}If you have the power, please save that girl.
+1827|Village Chief: The monster came from Izumo Shrine, down the coast to the southwest...
+1828|Village Chief: Oh,{w8} travelers.{w8}{p}If you have the power, please save that girl.{p}The monster should be at Izumo Shrine, far down the coast to the southwest...
+1829|Village Chief: Oh! If it ain't {n03}! You came back safely!{p}Now, hurry to Grandma Gibo!
+1830|Village Chief: Oh, everyone. Please do your best.
+1831|Village Chief: Oh, {n03}, everyone.{p}Grandma Gibo suddenly came down from the waterfall.{p}She's waiting for you at home.
+1832|Ever since my daughter was taken as a sacrifice to the monster,{p}Grandma has been praying without any sleep.{p}No matter how much I call to her, she won't answer... What should I do...?
+1833|{n03}!{w30} I'm so glad! I'm so glad!{p}{n19}, everyone, thank you so much. Now,{w2} {n03},{w8} go and tell Grandma.
+1834|Grandma has started training again... She says she must drive away the dark clouds.{p}I have no idea what she means.{p}But she's not one to listen if I try to stop her.{p}I'll just watch over her so she doesn't ruin her health.
+1835|{n03}, you'd go even if I tried to stop you, wouldn't you...?{p}{n19}, everyone,{w4} please take care of {n03}.
+1836|{n03}, everyone, welcome back.{p}{n03}, Grandma is waiting for you at home.{p}Everyone, please go along with her.
+1837|.{w30}.{w30}.{w30}I see.{p}I thought it might be so...{p}Grandma has been shut up in her room and won't come out, so I had a feeling...
+1838|Grandma Gibo: Ah yes, I almost forgot.{p}{n19}...
+1839|Grandma Gibo: {n19}, your mother... is alive.
+1840|Grandma Gibo: That is all I know...
+1841|Grandma Gibo: Take care on your journey.
+1843|{n03}: Grandma!
+1844|Grandma Gibo: Hmm, so you've finally come back...
+1845|Grandma Gibo: I knew you'd come back safely...{p}and that you'd meet them, too... Ugh.
+1846|{n03}: Grandma!?
+1847|Welcome to Osore Village. It's 500G a night.{p}So, are ya stayin'?
+1848|Ya don't have enough money!
+1849|Then will ya sneak a look at your diary?
+1850|Make yourselves at home.
+1851|Any bad patients here!?{w50} ...So, what d'ya need?
+1852|Ya ain't got enough coins!
+1853|How about some souvenirs of Osore Village?
+1854|I'm a traveling merchant, myaa. I came all the way here from Myaa Town, myaa.{p}Will you buy something, myaa?
+1855|I run the armor shop. Buy somethin', won't ya?
+1856|Ah! It's you!{p}I'm the apprentice medium you saved under Izumo Shrine.{p}You really saved me!{p}It's not much of a thank-you, but please take this!
+1857|I'll keep training here, and someday I'll be a great medium like Grandma Gibo!
+1858|{n03}: Are you okay, Grandma?
+1859|Grandma Gibo: Mm... I'm just a little tired. Don't worry, I'm fine.
+1860|Grandma Gibo: {n19}, {n01}, and {n02}, was it?{p}I'm glad you came back safely.{p}And thank you for saving {n03}.
+1861|{n02}: You said earlier that you knew everything...
+1862|Grandma Gibo: While training as a medium, I climbed Tsukubane Mountain. Thanks to that,{p}I have a mysterious power that ordinary people don't.{p}I somehow knew that you would meet and come back safely.
+1863|{n02}: Precognition...
+1864|Grandma Gibo: Yes. But even that is nothing next to your power...{p}Your powers are still immature, but in time they'll grow so vast that I could never hope to match them...
+1865|{n01}: Can't you use your precognition to tell what's going to happen?
+1866|Grandma Gibo: ...I see nothing.{p}It's as if a gigantic dark cloud were hanging over everything. I can no longer see a thing...{p}The fate of the world is no longer something the likes of me can foresee.{p}Chaos,{w30} madness,{w30} destruction...{w30} All kinds of disasters will cover the Earth.
+1867|{n02}: How terrible...
+1868|Grandma Gibo: ...But if there is a single ray of light, it's you.{p}I could see that you would meet and face this dark cloud together. That much I know.{p}And the key to it is the "God Stones"...
+1869|{n01}: The "God Stones"!
+1870|{n02}: What in the world are they...?
+1871|Grandma Gibo: Who placed them, and for what purpose... We know nothing at all.{p}Only that since ancient times, they've been worshipped as stones in which the power of a god dwells...{p}But no one with power like yours has ever appeared before.{p}You were chosen by those stones...
+1872|Grandma Gibo: ...{w20}{n03}.{p}I know you want to go on the journey with them.
+1873|{n03}: Grandma{w10}.{w5}.{w5}.{p}Wh-What are you talking about!?
+1874|Grandma Gibo: I know. I won't stop you.{p}{n03}, if you train, you'll gain even stronger abilities too.
+1875|{n03}: Leave it to me, Grandma!{p}I'm gonna get super strong!
+1876|{n02}: Um{w5}.{w5}.{w5}.
+1877|Grandma Gibo: {n02}{w5}.{w5}.{w5}. Let me answer your question, too.{p}It seems the aliens have the power to give form to human fears.{p}That's why Yamata no Orochi, an imaginary creature, appeared.
+1878|{n01}: ...{w20}Then...
+1879|Grandma Gibo: Yes.{w10} Human fears...{w10} no, whatever the human mind imagines becomes real.{p}In all sorts of places, ghosts and monsters imagined by humans will appear.
+1880|{n01}: No way!
+1881|Grandma Gibo: {n19}...{w20} Let me tell you one thing, too.{p}...{w30}The meteorite in the Sea of Japan.{w10} Someday, that meteorite will bring a terrible disaster...{p}That's all I know. Do you understand?
+1882|Grandma Gibo: Good, good.{w15} Continue your journey. Be careful, now.
+1883|Grandma Gibo: The meteorite in the Sea of Japan.{p}Someday, that meteorite will bring a terrible disaster...{p}You must prevent it.
+1884|Grandma Gibo: Now, it's late. You should rest in this village tonight...
+1885|{n02}: Is this...?
+1886|{n01}: {n19}... Isn't this the same thing that was in the shrine at Tsukubane...?
+1887|{n02}: Then this village really does have something to do with the God Stones...?
+1888|(It's a fragment of a God Stone...){p}(But it seems to have lost its power...)
+1889|Grandma Gibo: .{w5}.{w5}.{w5}.{w5}.
+1890|Grandma Gibo: Something bad is about to happen...{p}Be careful, now.
+1891|Grandma Gibo: ............
+1892|Grandma Gibo: Be careful, now.
+1893|{n03}: I'm home, Grandma!
+1894|Grandma Gibo: Mm...{w20} Well done, {n03}, {n19}.
+1895|Grandma Gibo: Thanks to your efforts, the dark cloud over the world has cleared, if only a little.{p}Now, I called you here to show you where you should go next.{p}And that is...
+1896|{n02}: The continent...{w30} isn't it?
+1897|Grandma Gibo: Oho. So you could see it too...
+1898|{n02}: No... I just had a faint feeling.
+1899|Grandma Gibo: I see... But I can see nothing beyond that point, either.{p}What will happen when you cross the sea to the continent, I cannot tell at all.
+1900|{n03}: It'll be fine, Grandma!{p}We'll wipe out those monsters and aliens in no time!
+1901|Grandma Gibo: Ho ho ho. {n03} is so lively.{w30} ...{w30}Well, {n19}? It'll be a long journey.{p}Will you still go?
+1902|Grandma Gibo: ...{w30}I see. It'll be a hard journey, but do your best.
+1903|Grandma Gibo: ...{w30}Perhaps you'd be happier that way...
+1904|{n01}: {n19}, let's go.{p}We made it this far.{p}I'm sure we'll be fine from here on, too!
+1905|{n03}: Yeah. We'll be fine wherever we go! You've got ME with you!{p}{n19} is coming with me! There, it's decided!
+1906|Grandma Gibo: {n03}...
+1907|{n03}: Huh...? I...
+1908|{n03}: These guys would be hopeless without me along.
+1909|Grandma Gibo: It'll be a painful journey.{p}Even I don't know what awaits you.
+1910|Grandma Gibo: ...{w30}I see. If that's what you want, I won't stop you.
+1911|Grandma Gibo: To reach the continent, you should head for Snow Village in the north.{p}...That said, the waves off the northern coast are rough, and a ship can't easily get close.{p}Follow me.
+1912|Grandma Gibo: From here, there's a secret way to the undersea tunnel.{p}Go through the tunnel and you should come out in Hokkaido.
+1913|{n02}: Huh...?
+1914|Grandma Gibo: KIYAAAH!!
+1915|Grandma Gibo: When you're ready, you may go...
+1916|{n03}: Grandma...
+1917|Grandma Gibo: Be careful.
+1918|Ah!!
+1919|{n01}: What's that!!?
+1920|{n02}: That's... Yamata no Orochi!!
+1921|Here it comes!
+1922|Serves you right!
+1923|{n02}: Are you all right?
+1924|Well, I probably could've managed on my own, too.{p}Anyway, thanks for helping.
+1925|{n01}: Tch,{w60} I shouldn't have bothered!
+1926|{n02}: {n01}!{p}...By the way... what in the world is that power of yours...?
+1927|{n01}: That's right! You've got the same power as us!!{p}Where'd you get that power?
+1928|Hey, watch who you're calling "you"!{p}I've got a name too, you know!{p}My name is...
+1929|{n03}: My name's {n03}.{p}I got this power by training with Grandma.{p}We've gone all over Japan since I was little.
+1930|{n02}: ...Then you've been to Tsukubane Mountain, too...
+1931|{n03}: Yeah. ...Oh, I get it. You touched the idol there too, huh?
+1932|{n02}: Yes.
+1933|{n03}: It's just like Grandma said!{p}...By the way, did you know there's an idol in this shrine too, like the one on Tsukubane Mountain?
+1934|{n01}: What!?
+1935|{n02}: Is that true!?
+1936|{n03}: I heard there's a path leading deep underground...
+1937|{n01}: All right! {n19}, let's check it out!
+1938|{n01}: Now you're talking!{p}Come on! Let's go!
+1939|{n01}: We've come this far, and now you say that!?{p}It might help us defeat the aliens!

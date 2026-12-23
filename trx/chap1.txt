@@ -1,0 +1,149 @@
+1|Setting Off
+2|Tsukubane Village
+3|10 Years Later
+4|To Tsukubane Mountain
+5|Tsukubane Tomb
+6|Professor Croiset...
+7|Dan Kichi
+8|Neo Kobe
+9|Neo Kobe Bless
+10|Inuyama Zoo
+11|Dr. Z Defeated
+12|Back to Myaa Town
+13|To Kyushu
+14|Kanmon Bridge
+15|A Friend...
+16|Nagasaki
+17|Mr. Glover
+18|Shuri Castle
+19|A New Friend
+20|The Ship Sails
+21|My Hometown
+22|Osore Village
+23|The Stolen Girl
+24|Izumo Shrine
+25|Back to Osore Village
+26|Night at the Mirage Hotel
+27|Emergency Call
+28|The Lake Biwa Story
+29|Sea of Japan Meteorite
+30|To the Continent
+31|Grandma Gibo's Story
+32|Michael...
+33|Drift Ice
+34|On the Continent
+35|Vladivostok Station
+36|Engagement
+37|Party at Pokin Cabin
+38|Honmaka
+39|Vishnu
+40|One More Friend
+41|Back to Honmaka
+42|Boss Xiu
+43|{n03}...
+44|Back to Vladivostok
+45|The Trans-Siberian Railway
+46|Farewell, Trans-Siberian
+47|Moscow Station
+48|The Russian Shelter
+49|Vanya
+50|The Sneaky Geezer
+51|Varenkof
+52|The Escape Duct
+53|Free Paris, Free London
+54|{n01}!
+55|Crewel
+56|The Dolphin Flute
+57|Euro Coast
+58|Kasbah Village
+59|The Great Pyramid
+60|Not Worth Writing
+61|Back to Kasbah Village
+62|Hope Hotel
+63|Lemur Coast
+64|In Coral Town
+65|{n04}!
+66|The Ancient Ship
+67|{n01} Again!
+68|Lemur...
+69|{n02}!
+70|New York
+71|Angel Land
+72|The Audition
+73|To New York
+74|The Parade
+75|The Signing, Part 1
+76|The Signing, Part 2
+77|The Mothership
+78|Amazon Bless
+79|The Great Catastrophe
+80|The Heavenly Stone
+81|Easter Island
+82|The Holy Crest
+83|Lemuria
+84|Ararat Temple
+85|Fahren
+86|The Stone of Truth...
+87|The President and the Stone
+88|House of Salvation
+89|{n02}'s Past
+90|The Ideal Manifesto
+91|The Stone of Truth Is Ours!
+92|Nazca
+93|Luna City
+94|Lucifer
+95|The Bermuda Sea
+96|{n16}
+97|Poseidon
+98|The Mu Continent
+99|"God" Defeated
+101|It's summer vacation! Summer vacation!/I'm riding my bike all the way to Granny's place in Hokkaido!/It's my first trip on my own! I'm nervous! I'm so excited!!/I love summer vacation the best!/{n16}, I'm on my way!
+102|I pedaled north, on and on. The bike's running great!/I'm not lonely at all on my own. No way!/I got to a place way up north called Tsukubane Village. I'm going to rest here tonight.
+103|...What's happened? It's been ten years.../...I can't believe it./I'd lost my memory for ten years./For ten years I've been living without being me!/I wonder how {n16} is doing.../{n16}! {n16}!/Right now I'm in a place called Bless.
+104|There's no time to be surprised. The world has been taken over by aliens./On the orders of Professor Croiset of Bless, I'm going to investigate the tomb on Tsukubane Mountain./Ah, Tsukubane Mountain! I wonder how that Brat Boss is doing.../How are you doing, {n16}?
+105|I entered the Tsukubane tomb. That's right! It's where I found that strange glowing stone ten years ago!/I touched the glowing stone. What in the world happened? What was that blinding light!?/My head hurts a little./Something is trying to change inside my mind...
+106|Those bastards! The aliens didn't only mess up the world, now they've even attacked the Bless base, mankind's final hope!?//Professor Croiset... The professor, who must have known about my ten lost years.../He told me to go to Neo Kobe. That there are people there with the same abilities as me.../That I should awaken the Psycho power asleep in my brain and defeat the aliens...
+107|On my way west I got locked up in Myaa Town. There I met a strange old man./Dan Kichi. He's a master of the sword, it seems. Together we slipped out of the dungeon./West, the professor told me at the end... I'll head for Neo Kobe!/Where are these people with the same abilities as me?
+108|I arrived in Neo Kobe. Is there really someone here with the same abilities as me...?/Neo Kobe seems like a very peaceful town. Where could Bless possibly be?/Anyway, that strange watermelon patch and telephone bother me...
+109|The Neo Kobe Bless base was underground, of all places!/But I wonder what happened to the Attack Team that left for Inuyama Zoo, north of Myaa Town.../And what about the person with the same abilities as me? Could they be at Inuyama Zoo?/Professor Croiset! Please protect me.
+110|I headed for Inuyama Zoo with Dan Kichi. He's all fired up./It's my first battle! ...I'm a little nervous./If I die here, will my journey come to an end...?/The Attack Team at Inuyama Zoo had been almost completely wiped out!
+111|We joined forces and defeated Dr. Z!/So this is what fighting is like.../However, he said "I could have beaten him on my own!" and went back to Neo Kobe./Should I go back to Neo Kobe? But I'm worried about Myaa Town, too.
+112|When I entered Myaa Town, I was suddenly a hero./Mayor Myaa was acting strange, too./But what am I supposed to do about Princess Myaa!?/I'm in trouble! Really big trouble!/{n16}, I'm in trouble here.
+113|I went back to Neo Kobe. It turns out there's someone with the same abilities as me in Kyushu, too!/{n16}, it looks like my journey still has a long way to go./Professor Croiset's daughter, Closet, is cheering me on, too./{n16}, please protect me.
+114|I made a friend!!/{n16}, I've made a friend. His name is {n01}./He's a little rough, but deep-down he seems like a good guy./From now on I'll be traveling with him!
+115|How many people are there in this world with abilities like mine?/What will I do if there are lots of them, like in that famous game?/And are there other strange glowing stones?/What will change inside me when I touch one...?
+116|I arrived in Nagasaki./Fatimaism has captured the hearts of the people here.../Whatever the religion, it's all right so long as it brings people peace./But something about this Fatimaism bothers me...
+117|The headquarters of Fatimaism is apparently in Ryukyu!/...Ryukyu! We'll need a ship to get there./They say a man called Mr. Glover has one./Hmm. The journey goes on!
+118|The founder, Fatimaria, was a woman being manipulated by the aliens./We defeated the real Fatimaria and saved her. Her name is {n02}./She has the same abilities as {n01} and me!
+119|I made another new friend. It's {n02}!/...Somehow, I feel she hides a sadness deep in her heart that she never shows anyone./But of course, she's a wonderful person./{n02}! {n01}!/{n16}, I'm not alone anymore! I'm not alone anymore!!
+120|We returned to the Glover Mansion, and Mr. Glover is giving us his ship./Now we can go anywhere by sea! The sea! The sea! The sea!/First, let's report to Chief Akashi in Neo Kobe!
+121|I don't believe it. {n16} is alive./Even if there's no trace left of the town where I was born, {n16} is alive somewhere./{n16}! You're alive, aren't you!?/...I've lost my home./...Where should I go now?
+122|We arrived at a place called Osore Village. It reminds me of Granny in Hokkaido./But Granny must be gone now. After walking all over, I finally understood that.../But Granny lives on in my heart. The same as {n16}./Isn't that right, {n16}?
+123|Something terrible had happened in Osore Village!/A girl was taken off to the west as a sacrifice to a monster./Could it be the aliens...!?
+124|We arrived at Izumo Shrine. The one who took the girl was an alien controlling a monster called Yamata no Orochi./But if it has eight heads, there are only seven forks between them, so shouldn't it be called "Nanamata" no Orochi...?/...This is no time to be writing things like that./I touched the second "God Stone". How many of them are there in all?/My head hurts...
+125|We took {n03} back to Osore Village. Grandma Gibo was truly happy./{n03} says she could have beaten it by herself. She and {n01} are both so selfish!/According to Grandma Gibo, the aliens have the power to materialize legends. Our minds imagine Yamata no Orochi, and the aliens can turn that thought into a real monster./She also foretold that "the meteorite in the Sea of Japan will bring disaster..."/The Sea of Japan Meteorite!
+126|We stayed at the Mirage Hotel./There are four of us now. We'll be traveling together from here on./{n16}, please watch over me./...As for what happened that night at the Mirage Hotel, I'll keep that tucked away in my heart.
+127|It isn't just Japan? That's right. Aliens are attacking the whole world, too. I'd forgotten something so obvious./How far will my journey go? No, if life itself is a journey, maybe there is no end./But there's no time to think about it. There was an earthquake. The owner says there have been a lot of them lately./Closet in Neo Kobe is calling us. We have to go back and see her!
+128|We returned to the Neo Kobe Bless./Closet and Chief Akashi say there have been a lot of strange earthquakes lately./We'll head for the survey team at Lake Biwa. Mt. Fuji is acting strange, too./...What's going to happen now?
+129|We defeated Dak Solja. The Sea of Japan Meteorite was the aliens' forward base!/In his last moment, Dak Solja cried out the name "Crewel". Who could that be...?/{n03} says Grandma Gibo is calling. Let's head for Osore Shrine!
+130|Grandma Gibo told us to cross to the continent./That's right. The battle has only just begun./For now, let's head north. Ten years ago my journey began by heading north. Now it begins once again./We'll go through the Seikan Tunnel to Hokkaido!
+131|{n03} will be setting off with us, too./When we parted, Grandma Gibo told me: "Your mother is alive."/...I... I'm so excited I can't write any more./Can I really believe it...?
+132|Who was that guy we met in the Seikan Tunnel?/He called himself Michael. He seems a little different from those hateful aliens./...He was strong.
+133|To cross to the continent, we just have to ride the drift ice!/There's supposed to be some at Cape Rebun./Will we finally make it to the continent...?
+134|The continent at last! We've come all the way to the continent!/What could be waiting for us...?/But whatever it is, we'll be fine. I have strong friends with me!
+135|We arrived at Vladivostok Station. Where will the railway from here take us?/I'm so excited. What will happen now? What's waiting for us!?/{n16}, please protect us!!
+136|{n16}, a baby's going to be born! {n01} and {n03}'s baby!/...Come to think of it, that explains the heart I saw at the Mirage Hotel./While {n02} and I were shaking with worry over the future of the world, {n01} was shaking the bed./...He's got some nerve!!
+137|Thank goodness. I'm so glad!/After seeing nothing but people dying, seeing someone about to be born makes me want to keep on living./{n16}, will the time come when I have a child, too?/{n16}, how did you feel when you gave birth to me?/{n01} seems too excited to sleep...
+138|We arrived in Honmaka. It was an outrageous town covered in yellow powder./There we met a man called Professor Shroiset. He's Professor Croiset's twin brother. ...What a surprise!/The yellow powder comes from Angkor Wat to the south. And they say Angkor Wat has a legend about a strange stone./It couldn't be...
+139|We defeated Vishnu at Angkor Wat. He was a tough one./Then I touched the third God Stone. My head hurts a little again.../{n16}, what's going to happen to me?/{n01} wants to see {n03}. We should hurry back to Pokin Cabin./But first, we have to go to the Honmaka Bless.
+140|{n16}, I got to know a strange old man. His name is {n04}, and he's a monk in training./He says he's traveling the world in search of "the truth"./"The truth"... {n16}, is there really such a thing in this world?/And if there is, what in the world is it...?
+141|We returned to Honmaka. The yellow powder is gone, but the way people here think hasn't changed./I wonder why.
+142|Was this really the right thing to do?/Well, at the least, the way people here think should start to change now./Boss Xiu.../I hope Coran lives on and stays well./Now, let's go back to Pokin Cabin. {n03} is waiting.
+143|What should I write? Why does reality torment us so much?/Why do I have to confirm the pain of reality all over again by writing it in a diary?/{n03} died. {n01} ran off./...We followed {n01} toward Vladivostok Station./...I can't write any more today.
+144|We returned to Vladivostok Station. Someone who looked like {n01} took a trolley along the Trans-Siberian Railway and headed west./West... Beyond the plains of ice lies Moscow.
+145|We finally boarded the Trans-Siberian Railway. Memories come back one after another./Trains feel somehow sad. Maybe it's because the clank-clank of the cars reminds me of a heartbeat.../Night turned to dawn on the train. I wonder how {n01} is doing./{n16}, how are you doing right now?/...Are you alive?
+146|The train was attacked! Damn it! Those aliens!/Someday, when the world is at peace, let's take a leisurely ride on the Trans-Siberian Railway./Farewell, Trans-Siberian Railway./What lies on the other side of sadness? On the other side of sadness is an icy plain...
+147|We finally reached Moscow Station./How can this be? This isn't our destination either!?/Where did all the people go...?
+148|We arrived at the Russian Shelter. Michael destroyed the escape duct system!/Who is Michael? What is he after?/We need to find someone to repair the system.../It seems {n01} headed for Europe. {n01}, don't you die on us!
+149|They say someone called Vanya might be able to repair the shelter's system./Where could he be? Maybe Vanya isn't even his name./We have to hurry...
+150|The Sneaky Geezer and Vanya seem to have some kind of history./So maybe the Sneaky Geezer is the one who can open the door to Vanya's heart./{n01}, wait for us. We're coming.

@@ -1,0 +1,357 @@
+700|I've heard about you too. Sounds like you're doing great!
+701|The other side of this passage is the city district.{p}Well,{w30} that wasn't the plan at first, but before we knew it, civilians started moving in...
+702|We'll defend this area to the death!{p}...{w30}From the civilians...
+703|Oh, everyone! You must be tired!{p}...And of course, so am I.
+704|I know. We're done for, aren't we?{p}Ahh, what a short life it was...
+705|Chief Akashi: Every trooper who can fight has already been sent out... What do we do...?
+706|Chief Akashi: I hear there are people in Kyushu who use Psycho like you.{p}Be careful on your way.
+707|Chief Akashi: I heard about the incident at Kanmon Bridge... It seems something sinister is happening in Kyushu...{p}{n01}, will you infiltrate Kyushu and investigate?{p}And {n19}, if you can, would you lend {n01} your strength?{p}I'm counting on you.
+708|Chief Akashi: Lately, believers of Fatimaism have been pouring in from Kyushu.{p}For some reason, they seem able to travel without being attacked by monsters or aliens.{p}{n01}, will you infiltrate Kyushu and investigate?{p}And {n19}, if you can, would you lend {n01} your strength?{p}I'm counting on you.
+709|Chief Akashi: Oh! Welcome back!{p}I heard about Fatimaism. Well done!{p}By the way... couldn't you borrow a ship from Mr. Glover?{p}If you're continuing your journey, you'll need a ship...
+710|Chief Akashi: We've almost entirely lost contact with the north. Be careful.{p}Also, note that you can't get there by land.{p}...Good luck.
+711|Chief Akashi: What! Yamata no Orochi!? If a horde of monsters like that attacked us...{p}You're our only hope! We're counting on you!
+712|Chief Akashi: The survey team is south of Lake Biwa. We're counting on you.{p}...Be careful.
+713|Chief Akashi: I heard about the cave that appeared at the bottom of Lake Biwa.{p}I'm sorry to always give you such hard missions...{p}But you're the only ones we can rely on now...{p}...Be careful.
+714|Chief Akashi: Oh! Everyone! I'm glad you came!{p}Having you here raises the troopers' morale.{p}Please make yourselves at home.
+715|Chief Akashi: I hear there are people in Kyushu who use Psycho like you.{p}Be careful on your way.
+716|Chief Akashi: I am Akashi, Chief of Neo Kobe Bless.{w20} Hm?{w20} And you are?
+717|Chief Akashi: What! Professor Croiset...!{p}...{w30}I see.{w20} I was worried, since we'd lost contact...
+718|Chief Akashi: Rather than perish here, we've gone out for one last battle.{p}If the Attack Team should lose...
+719|Chief Akashi: ...No, we have him.{p}We will never lose!
+720|Chief Akashi: Thank you for coming so far. We don't have much, but please make yourself...
+721|"SOS! SOS!"
+722|Chief Akashi: What is it!? What's going on!?
+723|Radio Operator: It's an emergency transmission from the Attack Team at Inuyama Zoo!
+724|"...Thi{w20}s{w5} is{w30} the...{w20}ack Team...{w40} ali{w20}ens{w30}... wiped us out...{w20}...{w30} send help..."
+725|Radio Operator: ...{w20}It's no good! We've lost contact!!
+726|Chief Akashi: This can't be...!{p}But every trooper who can fight has already been sent out... What do we do...?
+727|The Attack Team has just left for Inuyama Zoo, northeast of Myaa Town.
+728|What on earth happened!?
+729|Welcome back. I'm glad you're safe.
+730|{n01}! {n19}!{p}We'll do our best too!
+731|There's no Bless in the north...{p}In fact, we have no way of knowing what's become of the north.{p}...Please be careful!
+732|There's no telling how strong the alien army is.{p}Please be careful!
+733|It seems the monsters at Inuyama Zoo are the animals that used to be kept there.{p}So I'm sure they must be weak against fire.
+734|What should we do...?
+735|I see. So the animals really were altered.{p}But there are some monsters that alteration alone can't explain.
+736|I wonder if there's anyone else who can use psycho power like {n01}.
+737|I think the real battle starts now.{p}Everyone, please be careful!
+738|{n01}! {n19}! Welcome back!
+739|The Attack Team is the elite unit of Neo Kobe Bless.{p}I'm sure they'll bring good news!
+740|It can't be...{w30} The Captain...!
+741|Thank you so much!
+742|Lately, there are more Fatimaism believers on the surface in Neo Kobe.{p}And the number of monsters seems to be growing along with them...
+743|Lately there have been reports of many strange earthquakes.{p}I hope it's nothing...
+744|Oh! Everyone! Good work out there!{p}Leave this city to us!
+745|Do you know the captain of the Attack Team?
+746|With his mysterious power, he can take out aliens in one shot!
+747|He's a man with a mysterious power.{p}He's our star of hope!
+748|But the Captain was with them... It can't be...
+749|Oh! {n19}!! Thank you so much!!
+750|The aliens still don't seem to have found Neo Kobe Bless...{p}Will they find us first, or will we find their headquarters? That will decide the battle!
+751|Leave Japan to us here at Neo Kobe Bless!
+752|Inuyama Zoo is a zoo northeast of Myaa Town.{p}It's become the front-line base for the monsters and aliens in this area.
+753|When peace comes, we'll turn Inuyama Zoo back into a real zoo. Look forward to it!
+754|Almost no information comes in from Kyushu, so we know next to nothing about Fatimaism.{p}All we know is that their head temple seems to be in Ryukyu, beyond Kyushu.
+755|Because of the meteorite, you can no longer walk to the north.{p}...If you had a ship, you might be able to go by sea...
+756|Aliens don't just rely on science. Some of them are skilled at using mental powers.{p}Please be very careful!
+757|The aliens' jamming signals make it nearly impossible to communicate with the Attack Team...{p}Not that they're allowed to contact us except in emergencies.
+758|That transmission came through the only emergency line left in Neo Kobe.{p}Its use was forbidden, since it could give away our location...
+759|The aliens at Inuyama Zoo are gone, but the number of monsters hasn't dropped at all...{p}Maybe there's a bigger base somewhere...
+760|The aliens must have a large-scale base somewhere!{p}But we have no idea where...
+761|We'll do our best for peace, too.
+762|If this operation succeeds, we should be able to clear out the aliens in this area.{p}...But...{w20} no,{w25} it's nothing.
+763|I knew it... The Captain couldn't do it alone...
+764|Oh! I heard about you.{p}All I can say is, amazing!
+765|Word of your exploits has reached us here! All I can say is, amazing!
+769|Captain: ...That concludes my report.
+770|Chief Akashi: Thank you for your hard work...
+771|Chief Akashi: Hm, you're...
+772|Chief Akashi: {n19}, wasn't it? I heard everything from the Captain. Thank you for your hard work.{p}The aliens were manipulating animal genes to turn them into monsters.{p}I shudder just to think what kind of monsters they'll make next.
+773|Chief Akashi: {n19}, won't you live in Neo Kobe and protect this city with us?
+774|I see! Thank you!{p}Join forces with the Captain and protect this city.{p}...{w20}What's wrong? You said "yes", but now you regret it?{p}I know, you want to try all kinds of answers.{p}But doing that will get you into big trouble!{p}I understand. Be careful out there.{p}Shikoku Island and Kyushu are both full of aliens.
+775|I see. I understand.{p}Shikoku Island and Kyushu are still full of aliens.
+776|But we've also heard that there are people in Kyushu who use Psycho like you.{p}Be careful out there.
+777|Captain: Thanks. You're really something.{p}I wish you luck. Take care.{p}...Huh?{w30} Go on a journey together to defeat the aliens?{p}Sorry, but I prefer to be alone.{p}See you.{w10} Good luck.
+778|Professor Closet: So you're {n19}. Nice to meet you.
+779|Professor Closet: I'm Closet, Professor Croiset's daughter. I often heard about you from my father.{p}There's something I want to talk to you about, so come to my room later.
+780|Professor Closet: Well then, Chief, please excuse me.
+781|Chief Akashi: Oh, {n19}, {n01}, welcome back.
+782|Chief Akashi: ...What? Mr. Glover of Kyushu?{p}I know him well.{p}To tell the truth, he's the one who's been leaking us information on Kyushu.{p}...You want to see him? I understand. Take this with you.
+783|(You got the letter of introduction!)
+784|Chief Akashi: Show him that and you should be able to meet Mr. Glover...{p}But... no, the rest is up to you. Do your best!
+785|Chief Akashi: Welcome back, {n19}, {n01}!{p}...I see. So Fatimaism really was the aliens'...! Well done.
+786|Professor Closet: Good work, everyone.{p}You must be {n02}. Mr. Glover told us about you.{p}Did you touch a God Stone, too?
+787|{n02}: Yes. When I was little...
+788|Professor Closet: We have data on {n19} and {n01},{p}but there's a lot we don't know about you.{p}If you don't mind, would you let me examine you...?
+789|{n02}: Examine...?
+790|Professor Closet: Don't worry. I'm only taking data. I'm not ready yet, so some other time.{p}By the way, we have some new information.
+791|Professor Closet: It seems there's a village up north where someone with mysterious powers lives...{p}I don't know the details, but it may have something to do with you.{p}Would you look into it?
+792|{n01}: Understood.
+793|Professor Closet: Well then, Chief, please excuse me.
+794|Chief Akashi: Thank you for coming, everyone!{p}Oh, there are four of you now?{w10} Your journey seems to be going well.{p}I called you here for one reason. Do you know about the frequent earthquakes lately?
+795|Hm. That makes things simple.
+796|The truth is, there have been many unexplained earthquakes all over Japan lately.{p}You must have felt two or three of them yourselves.
+797|Chief Akashi: According to Professor Closet's research, the epicenter seems to be near Lake Biwa.
+798|{n02}: Lake Biwa?
+799|Chief Akashi: Yes. Lake Biwa is a huge lake east of Neo Kobe.{p}A survey team is investigating nearby, and I'd like you to join them.{p}Will you do it?
+800|{n01}: What are you talking about!? If we don't do it, who will!?{p}You're in, right, {n19}?
+801|{n01}: Now you're talking!
+802|{n01}: You contrary little...!
+803|{n02}: Let's do it, {n19}. We can't just leave it alone.
+804|{n03}: Yeah! C'mon, it'll be fiiine!{p}I can protect at least one {n19}!
+805|{n01}: That's right! I'm in!
+806|{n01}: Leave it to us, Chief!
+807|Chief Akashi: Good. Thank you, everyone.{p}Now, the survey team's location is...
+808|Chief Akashi: Do you understand?{p}I've already contacted the leader of the survey team.{p}Set out as soon as you're ready.
+809|Professor Closet: Excuse me a moment.
+810|Professor Closet: {n19}, everyone.{p}Before you leave, I'd like to take your data, so please help me.{p}I'll be waiting in the laboratory, so stop by later.{p}Now, please excuse me.
+811|Captain: Good luck.
+812|I'm sorry, but the Attack Team took all the good weapons.
+813|I'm sorry, but considering what's ahead, we can't give you any weapons.
+814|Instead, please take this. I bought it with my own pocket money.
+815|Welcome to the Bless armor shop.
+816|"Bless Vending Machine/ Win and get one free!"
+817|Psycho Drink...300G/Power Drink...50G/Miss You...300G/Quit
+818|(You put in the money!)
+819|(You got a Psycho Drink!)
+820|(You win! Here's one more!)
+821|(But you already have 99 Psycho Drinks!)
+822|(You left the Psycho Drink behind...)
+823|(You lose! Too bad!)
+824|(You don't have enough money!)
+825|(You got a Power Drink!)
+826|(But you already have 99 Power Drinks!)
+827|(You left the Power Drink behind...)
+828|(You got a Miss You!)
+829|(But you already have 99 Miss Yous!)
+830|(You left the Miss You behind...)
+831|Professor Closet: I'll continue my research here. Good luck.
+832|Professor Closet: Oh! Welcome back!{p}I heard you defeated Fatimaism!{p}...Was my information any help?
+833|Professor Closet: Oh, {n19}.{p}According to my research, there's a village in the Tohoku area where someone with mysterious powers lives.{p}You can't get there by land, so try going by sea.{p}...Be careful.
+834|Professor Closet: Oh, {n19}. You have a new companion?{p}I see. I'll take her data too.{p}...But could you wait a little longer?{p}It's taking me some time to prepare...
+835|Professor Closet: I'll continue my research here. ...Be careful.
+836|Professor Closet: {n19}! Good work!{p}I believe the place that's sending energy into Mt. Fuji is the aliens' base.{p}I don't know exactly where it is, but it must be connected somehow to the epicenter, Lake Biwa!{p}Please, {n19}! Find that place and stop the flow of energy!{p}...I'm counting on you.
+837|Professor Closet: {n19}! Everyone!{p}Please make yourselves at home.
+838|Professor Closet: {n19}! Everyone!{p}It's been a while.{p}...I heard about {n03}.{p}I'll continue my research so that her death won't be in vain!
+839|Also, I found out something important about Chakras!{p}I think you already know there are seven God Stones in all.{p}If you touch every one of them, it seems you'll be able to use a hidden power like never before.
+840|But there's a condition. It only works when you connect two Chakras whose command level is 7.
+841|I don't know which combinations create which powers.{p}Ask my assistant over there for the details.
+842|{n19}, everyone!{p}All I can do is cheer for you from here, but good luck!
+843|Professor Closet: That's right. Use this on your journey!
+844|(You got a Spirit Seed!)
+845|Professor Closet: I'm glad you came, {n19}.{p}I heard about my father...
+846|My father often told me about you.{p}He must have thought of you as his own son...
+847|You have my father's notes, don't you?{p}It has an emergency communication system built in.{p}Though it's receive-only, for secrecy.{p}Could I borrow it for a moment?
+848|(You handed over Croiset's Notes!)
+849|Professor Closet: You do this... and this...{p}In a real emergency, I can contact you with this.{p}...There, that's it.
+850|Professor Closet: If something happens, I'll contact you through this system.{p}This is the signal.
+851|Professor Closet: Well, good luck.{p}I'll stay here and carry on my father's research.{p}There's still so much we don't know about your abilities.{p}...{w30}Be careful.
+852|(You got Croiset's Notes!)
+853|Professor Closet: Oh, {n19}. Good work.{p}We have information on Fatimaism. Would you like to hear it?
+854|What do you want to know?
+855|The believers/The founder/The head temple/Quit
+856|To become a believer of Fatimaism, you have to be baptized.{p}Those who become believers travel all over Japan to spread Fatimaism.{p}Strangely, once they join, aliens and monsters never attack them.{p}The believers say it's "thanks to the founder's power", but...{p}they may have some kind of deal with the aliens.
+857|Is there anything else you'd like to hear?
+858|We know very little about the founder of Fatimaism...{p}Only that she's a woman named Fatimaria,{p}and that she has a special power no ordinary human has.{p}She never takes a step outside the head temple, so even believers rarely get to meet her.{p}We've sent people to investigate, but so far not one has come back...{p}There must be some big secret.
+859|We don't know exactly where the head temple of Fatimaism is...{p}We only know that it seems to be in Ryukyu, off the south of Kyushu.{p}Believers are said to be baptized there by the founder.{p}We have no information at all on what's inside.{p}{n19}... be careful.
+860|I see...{p}I'll continue my research here. Good luck.
+861|Professor Closet is the daughter of the famous Professor Croiset.{p}She's been studying the Captain's mysterious power for years, to find a way to fight the aliens.
+862|Professor Closet has gone to see the Chief!{p}Why don't you go there?
+863|Professor Closet may not look it, but she's a real slave driver...{p}But when she asks you with that smile, you just can't say no...
+864|Hey! It's you guys!{p}Professor Closet said to come to the Chief's office.
+865|If we can unravel your abilities, they're sure to be our trump card!{p}That's what the professor and I believe, so we're giving it our all.
+866|Would you like an explanation of the new Chakra power, "Combined Chakras"?
+867|To use the power of "Combined Chakras", you need two or more Chakras with a command level of 7.{p}If the two Chakras you've connected are both at command level 7, the "Combined Chakra" power is triggered automatically.{p}In other words, unlike ordinary Chakra commands, this power is triggered just by connecting them.{p}The effect differs depending on the combination of Chakras you connect.{p}We don't know which combination triggers which power.{p}I think it's best to try them out.{p}Well, good luck!
+868|I see. Well, good luck!
+875|Professor Closet: Oh, {n19}!
+876|Professor Closet: I'm glad you came.{p}I have data on {n19} and {n01}, but none on the ladies, do I?{p}Let me examine you a little while I have the chance.{p}Now, come this way!
+877|Professor Closet: {n19}, you boys wait over there.{p}Assistant No. 1, take care of the rest.
+878|Assistant No. 1: Yes, Professor.
+879|Assistant No. 1: Please don't go any further.
+880|{n01}: Oh well...{w20} Guess we'll wait.
+881|{n03}: Whaaat!!?{w60} Take off our clothes!!?
+882|{n01}: ......
+883|{n02}: Eek!{w30} ...{n03}!{w30} That tickles!!
+884|Professor Closet: ...You both have such lovely skin...{w30} Oh, to be young again.
+885|{n03}: Eeek!!{w30} Professor, you're so naughty!
+886|{n02}: Is this...{w30} really an examination...?
+887|{n01}: ......{w30}I want to see.{w60} Ah!{w20} What did I just say!?
+888|Professor Closet: Sorry to keep you waiting! We're done!
+889|Professor Closet: Now I have all the data.{p}Thank you for your help. I'll let you know if I find anything!
+890|Professor Closet: Well, good luck, everyone.{p}I'll continue my research here.{p}By the way, the shops in the city district should have the latest weapons and armor.{p}You'd better get equipped before you go to Lake Biwa.
+891|{n03}: Okay, to Lake Biwa! Let's gooo!
+892|"Investigation Report 035"{p}The "God Stone Project" has long been a concern, but we have finally found a person who reacts to a "God Stone".{p}Together with "A", under the care of Professor Croiset in Tsukubane, this makes two.{p}We will refer to him as "B" for now.
+893|"Investigation Report 036"{p}Since touching the "God Stone", "B" has shown remarkable growth.{p}We have already succeeded in developing a special ability with a certain degree of offensive power.{p}This could become an effective means of fighting the aliens.
+894|"Investigation Report 037"{p}No one other than "A" and "B" has been found to react.{p}There seems to be some necessary condition, but we have no leads. The investigation continues.
+895|"Investigation Report 038"{p}There is no useful information on "A", the reactor in Tsukubane.{p}According to Professor Croiset, he is suffering from memory loss.{p}This is thought to be suppressing the activation of his ability.
+896|"Investigation Report 039"{p}We have learned that "B" needs an energy substance with a special power in order to grow. We have named it "Cosmo Stone".{p}By absorbing the energy of Cosmo Stones, the ability of "B" is increasing rapidly.{p}Aliens have many Cosmo Stones in their bodies, but the reason is unknown. Investigation needed.
+897|"Investigation Report 040"{p}There seem to be seven kinds of ability in all that can be gained by touching a "God Stone".{p}According to Professor Croiset's theory, they closely resemble the mystical power known in Eastern spiritual science as "Chakra".{p}From now on, we will call these abilities "Chakras".
+898|"Investigation Report 041"{p}The growth of "B" has recently begun to stagnate.{p}This is a first since touching the "God Stone".{p}To encourage further growth, we must consider our next step.
+899|"Investigation Report 042"{p}According to Professor Croiset in Tsukubane, touching a "God Stone" can develop no more than 10% of the brain at one time.{p}Growth will probably be accelerated by touching another "God Stone".{p}In addition to our research on abilities, we must continue to search for "God Stones".
+900|"Investigation Report 043"{p}The founder of "Fatimaism", which is spreading from Ryukyu, is said to perform miracles.{p}We sent an investigation team, but have not heard from them.
+901|"Investigation Report 044"{p}We have obtained information about a village in the Tohoku region where someone with mysterious powers lives. Investigation is under way.
+902|"Investigation Report 045"{p}Report from the "God Stone" search team.{p}No information on "God Stones" in the Kanto and Tohoku areas.{p}Only the Hokkaido and San'in areas remain. The search continues.
+903|"Investigation Report 046"{p}Since "B", no other Bless trooper has shown a reaction.{p}The operations room warns that for the Attack Team's top-secret operation, planned for three months from now, to succeed,{p}at least two or three reactors are needed.{p}We are now testing mainly non-combatants, but no one has reacted.{p}This morning, we sent the last personnel to Professor Croiset in Tsukubane.{p}To deliver our data so far to the professor, "B" accompanied them.{p}They are due back in two months.
+904|I hear the Bless in Geo Tokyo was wiped out, so Neo Kobe Bless is now the headquarters for all Japan.{p}Have you been to Neo Kobe Bless HQ?
+905|It was pretty shabby, wasn't it?
+906|It's pretty shabby.
+907|For such a shabby Bless, they've done well.
+908|Do you think this city is safe?
+909|I hear there's an amazing psychic at Neo Kobe Bless.
+910|Did you know?
+911|Oh, never mind...
+912|I hear there's an amazing person who wiped out the aliens at Inuyama Zoo.
+913|I knew it...
+914|I hear someone named {n19} is fighting the aliens.
+915|Hey, have you tried the beef?
+916|Hey, have you tried the wafers?
+917|{n19},{w20} have you tried the specialties of all the different regions?
+918|Don't you think {n01}, the leader of the Attack Team, is a hunk?
+919|I hear {n19}, who saved {n01}, is a hunk too.
+920|Oh, {n01}, {n19}.{p}I made some buns just for you two.
+921|I hope peace comes soon, so I can take my time making buns.
+922|He won't even hold my hand.{p}{w30}...Even nurses want to fall in love.
+923|I-I only felt a little sick...{w30} That's all it was...
+924|Ahh...{w40} He's gone.{p}I didn't do anything. Why?
+925|I feel like I was waiting for someone.{p}But who am I waiting for?
+926|The Chief is in a meeting in the operations room.
+927|The Chief is waiting.
+928|The Chief is waiting in the operations room.
+929|Please be careful.{w10} It's crawling with monsters and aliens out there.
+930|Monsters and aliens keep swarming in. But we'll never let them into the city.
+931|...{w10}My little brother was killed by monsters.
+932|I can't die until I avenge my brother!
+933|.{w30}.{w30}.{w50}Hnngh!{w25} ...It's no good.{w20}{p}No matter how hard I strain, no psycho power comes out!{p}By the way, do you think the world will be at peace if someone beats the monster at Inuyama Zoo?
+934|I strained so hard to get psycho power out that I lost all my hair.{p}*sigh*...{w30}{p}By the way, I have a feeling you'll bring love and peace back to this world.{p}{w30}Huh?{w20} That's the plan?{p}{n19}, you're so young.
+935|As long as we have {n01}, we can take out the aliens in one shot!
+936|We beat the aliens, but we lost many of our friends, too.
+937|We'll avenge our friends, for sure!
+938|{n19}.{w30} The Chief and {n01} are waiting.{p}Please go in.
+939|{n19}! {n01}! Please go in!
+940|You don't have enough money!
+941|"You too can be a Bless trooper!!"/ - Hang in there, Neo Kobe -
+942|Look at this! We finally broke through!!
+943|Work's done, so let's go have a drink!
+945|{n19}! Dan Kichi was looking for you, myaa.{p}He's in the dojo to the right, myaa!
+946|Where are you going, myaa!? The mayor is waiting, myaa!
+947|(To all aliens: Thank you for fighting hard every day, myaa.{p}Have some of this Eel Pie and do your best, myaa. - Mayor Myaa)
+948|(Princess Myaa and {n19}: Congratulations on your engagement, myaa!!{p}Be happy forever and ever, myaa!!)
+949|(To all aliens: There is no Bless here, myaa.{w30} There seems to be one next door in Neo Kobe, myaa.{p}Have some of this Eel Pie and do your best, myaa. - Mayor Myaa)
+950|(BREAKING NEWS{p}Princess Myaa, whom every citizen adores, is finally engaged, myaa!!{p}We're so jealous of the lucky man, {n19}, myaa!!)
+951|(To all aliens: Eel Pie is the specialty of Myaa Town, myaa.{p}It's so delicious, you'll go to heaven, myaa.{p}Be sure to eat this Eel Pie, myaa. - Mayor Myaa)
+952|(BREAKING NEWS{p}The mayor's only daughter is engaged, myaa!!{p}The lucky man is {n19}, who defeated the aliens at Inuyama Zoo, myaa.{p}What a happy day, myaa!!)
+953|(There's an Eel Pie under the sign.{w30} Will you try it?)
+954|(You ate the Eel Pie!)
+955|(...{w20}You feel{w25} kind of{w30} sleepy{w40}.{w40}.{w45}.{w30}){w60}
+956|(You left it alone...)
+957|(There's an Eel Pie...)
+958|This here's the entrance to Myaa Town.
+959|Well, if this ain't a suspicious one.
+960|Who are you?
+961|I'm not suspicious./Who are YOU!?/That's what I'd like to know!!/Leave me alone!
+962|He's an outsider.
+963|Grab him!
+964|Ah! It's you! How did you escape, myaa!?
+965|What, myaa!? You beat the aliens at Inuyama Zoo!?
+966|It feels a little late, myaa, but I'll tell Mayor Myaa right away!
+967|I'll tell Mayor Myaa right away, myaa!
+968|Thank you so much, myaa! It's a shame about Princess Myaa, but I'll swallow my tears and give up, myaa.{p}Be happy, myaa!
+969|It's been shaking a lot lately, and it turns out it was earthquakes, myaa!{p}I was sure it was the mayor's snoring, myaa!
+970|I hear a lot about you lately, myaa!{p}We're so proud, myaa!
+971|Mmm! You're great!!{w20} You should live in Myaa Town, myaa!
+972|Have you heard about the earthquakes, myaa?
+973|They're scarier than my wife, myaa...
+974|They say there are lots of strange earthquakes lately, myaa.
+975|Yes! It feels exactly like this, myaa!
+976|This is the statue of {n19}, who beat that Dr. Z, myaa.{p}It looks just like me, myaa.
+977|{n19} is just so-so, myaa.{p}My boyfriend is much more handsome, myaa.
+978|He became an honorary citizen... and even won the princess...{p}As a man, there's no life more enviable, myaa!
+979|This is Myaa Town! The most wonderful town in the world, myaa!
+980|If the way of Myaa spreads across the world, we'll take out the aliens in one shot, myaa!!
+981|Heh. I knew you'd come back, myaa!{p}...{w30}Huh? You're still on your journey?{p}What are you dawdling for, myaa!?
+982|Ahh! They say the lovely Princess Myaa is engaged to some nobody, myaa!{p}I won't stand for it, myaa!
+983|It's you! The nobody who's engaged to Princess Myaa!{p}I'm so jealoooous!!
+984|The mayor said that if aliens came he'd beat them with a pachinko ball,{w10} but I was worried, myaa.
+985|Oh, if it isn't the son-in-law, myaa!?{p}Life is a bed of roses, myaa!!
+986|I hope peace comes soon so I can play pachinko, myaa.
+987|Three cheers for the honorary citizen! Three cheers for {n19}! Three cheers for Mayor Myaa!
+988|Three cheers for {n19}! Three cheers for Mayor Myaa!
+989|Myaa,{w8} myaa!{w60} ...In Myaa Town, even the dogs bark "myaa, myaa", myaa.
+990|I-I wasn't doin' nothin', no sir.{p}{w30}...Ah!? Oh no! Please keep this a secret.
+991|Everyone's waiting, myaa!
+992|But first, I'd like you to go and get Dan Kichi, myaa.{p}He's in the gym on the right, myaa!
+993|Dan Kichi already went on ahead, myaa!
+994|I'll never forget you, myaa.
+995|By the way, Dan Kichi said he wants you to come to the dojo, myaa!{p}The dojo's right there on the right, myaa!
+996|Hurry, myaa!
+997|Thank you very much, myaa!!
+998|Welcome home!{p}Son-in-law!!
+1000|Dan Kichi: Oh, I've been waiting for you.{p}I knew you'd do something big someday.
+1001|Hey, kid, why don't you aim to be world champion with me?{p}You've got talent. If I train you, you're sure to be a first-class swordsman.{p}No, I'll make you one.
+1002|How about it...?
+1003|I see! Then your journey ends here! Is that all right?
+1004|Good! Quit playing games and start training with the sword! Now, turn off the power.{p}{w60}...What's wrong? You're continuing your journey after all?
+1005|...{w10}I see. So you're continuing your journey after all...
+1006|Then turn off the power, now! Let the training begin!
+1007|...Don't force yourself. ...I can tell you're going to continue your journey.{p}When it comes to yes or no, you'd better be clear.
+1008|...{w10}I see. So you're continuing your journey after all...
+1009|{w10}...{w20}I see. So you're continuing your journey after all...
+1010|{w10}...{w20}I see. So you have to continue your journey...
+1011|...What a shame. Such a shame.{p}With training, there'd be no limit to how strong you could get... Give it a little try.
+1012|Dan Kichi: No, not like that.{p}Loosen your grip, relax your shoulders, and gouge it in...
+1013|Slash!
+1014|Now slash... just like that...
+1015|That's it! I knew I had an eye for talent.
+1016|({n19} learned Smash Hit!)
+1017|What a shame. Such a shame. ...{w18}A journey, eh?{p}If only I were a little younger...{p}Farewell, {n19}. Take care of yourself.{p}Which way...{w20} is tomorrow for me and {n19}!!?
+1018|Dan Kichi: {n19}! If it isn't {n19}! How have you been!?{p}So you've finally decided to come back!
+1019|All right! Time to train! Turn off the power and let's get started!{p}Now, turn off the power!{w30}.{w30}.{w30}.{w40} What's wrong? Why won't you turn it off!?{p}{w40}.{w15}.{w15}.{w20}So you just got my hopes up.{w30}.{w30}.{w30}.{w40} I know.
+1020|{w30}.{w30}.{w30}.{w40}I see. You just came to see my face. It's fine, it's fine. I'm still happy.
+1021|Dan Kichi: Good, this is thanks for not forgetting me.{p}You can have this.
+1022|(You got a Gym Towel!)
+1023|Dan Kichi: Throw this and you're sure to escape from battle.{p}Sometimes, running away is fine training too.{p}Oh, but it won't work in boss battles.{p}You mustn't run from those.{p}Become a fine swordsman.{p}Which way is tomorrow for me and {n19}{w20}.{w20}.{w20}.{w20}!!?
+1024|Dan Kichi: Good, this is thanks for not forgetting me.{p}I'll teach you this.
+1025|Dan Kichi: All right, here goes.{p}For tomorrow's sake, Number 6.{p}It's the "2X Counter Slash".{p}It's an even more powerful version of the X Counter Slash!{p}...You'll find this useful!{p}Keep your arms tight, take careful aim...{p}and slash like you're ramming it in!{p}Slash!
+1026|({n19} learned 2X Counter Slash!)
+1027|Dan Kichi: By the way, {n19}...{p}You got any booze?
+1028|Dan Kichi: Oh! {n19}! Are you doing well?{p}By the way, you got any booze?
+1029|Dan Kichi: {n19}, finish your journey soon and come back here.
+1030|{w15}.{w15}.{w15}.{w15}By the way, {n19}, you got any booze?{p}No wine or whiskey, though. They don't suit my taste. No local sake, either!
+1031|What! Isn't that the legendary Myaa Wine!? Gimme! Gimme! Gimme! It's mine!
+1032|(Dan Kichi took {n19}'s Myaa Wine!)
+1033|Dan Kichi: All right! I'll give you this in return!
+1034|(You got Sunglasses!)
+1035|Dan Kichi: Equip these and your attack will go up!{p}For me and {n19}{w20}.{w20}.{w20}.{w20} tomorrow is, hic!
+1036|Dan Kichi: If you run out, I'll give you another!! It's a towel with my scent on it! Wahaha!{p}For me and {n19}{w20}.{w20}.{w20}.{w20} tomorrow is, hic!
+1037|Welcome to the Pachi-Pachi Casino, myaa. Please take your time and enjoy yourself, myaa.
+1038|Welcome! This is the HAPPY9 exchange counter, myaa. Want to play HAPPY9, myaa?
+1039|Welcome! Are you happy, myaa?{p}Play HAPPY9 and you'll be happy too, myaa!{p}Want to hear the rules, myaa?
+1040|It's 100G per game, myaa! Want to play, myaa?
+1041|Let's Happy!
+1042|You don't have enough money, myaa!
+1043|Please come again, myaa!!
+1044|A HAPPY9 card has nine spots you can scratch, myaa!{p}Out of those nine, you can only scratch three!{p}When you scratch one, there's a number from 1 to 4, myaa.{p}The combination of numbers decides your prize, myaa!{p}Ask next door for the exact combinations, myaa!{p}Also, if you find a bomb instead of a number, the game is over then and there, myaa!{p}It's sad, but those are the rules, myaa!
+1045|Wow! Too bad, myaa!
+1046|Aiyaa! Too bad, myaa!
+1047|Congratulations, myaa! Here! This is for you!
+1048|(You got a Strength Seed!)
+1049|(You got an Eel Pie!)
+1050|(You got a Rare Wig!)
+1051|(You got a Rice Cake!)
+1052|(You got Natural Salt!)
+1053|(You got a Turbo Drink!)
+1054|Want to play again, myaa? It's 100G per game, myaa.
+1055|Don't let your luck get away! Try again, myaa!! It's 100G per game, myaa.
+1056|Shall I tell you the HAPPY9 prizes, myaa?
+1057|111...Spirit Seed/222...Strength Seed/333...Eel Pie/444...Rare Wig/11?...Rice Cake/22?...Natural Salt/33?...Turbo Drink/44?...Power Drink
+1058|Come again, myaa!
+1059|Did you know, myaa?
+1060|Our son-in-law is a lucky man, myaa!{w15} Now Myaa Town is in safe hands, myaa!
+1061|They say the splendid Princess Myaa is engaged, myaa!!{p}What a happy thing, myaa!
+1062|Ah! It's you!{p}I'm the one you saved under Izumo Shrine, myaa!{p}Please take this as thanks, myaa!
+1063|To think I'm alive and can eat miso cutlets again...{p}I'm so moved, myaa!
+1066|Welcome! This is Restaurant de Japan's Best, myaa!{p}All we serve is "fried shrimp" and "miso cutlets", myaa.
+1067|Ah! If it isn't the honorary citizen, myaa! I made a special miso cutlet just for you, myaa!{p}Please eat it before you go, myaa!
+1068|Wait a moment, myaa!
+1069|What are you doing, myaa!? Don't let him get away, myaa!

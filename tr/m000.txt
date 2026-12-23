@@ -1,0 +1,136 @@
+7|What should I do...?
+9|Are you going?
+10|...Debug, go!
+12|It's a test! Think hard!
+14|Oh no, you can't cancel!{p}Choose one more time!
+15|My, what a dummy.
+16|Standing on your head, dummy?
+17|What's that?
+18|Heh heh heh!
+19|{n19}!{w30} Your lunch!!
+20|What!? {n19}, you're riding to Hokkaido alone on your bike!?{w20} That's totally unbelievable!{p}...{w30}Oh yeah, somebody at school was looking for you!
+21|Hey, {n19}! You left this at school yesterday!
+22|(You got the Plastic Bat!)
+23|I'm sure you already know this, but don't forget to equip it! Press the △ button and choose Equip.
+24|Have you equipped it? Press the △ button and choose Equip.
+25|A trip all by yourself!?{w10} Take me along!
+26|...{w40}Actually, never mind.{w15} But for a souvenir, I'd like some Shiroi Koibito cookies.
+27|...{w40}I bet you'll come home crying in no time!{w10} ...{w15}You'd better bring me Shiroi Koibito cookies!
+28|Policeman: Oh, hello, {n19}!
+29|Policeman: Your friend was looking for you at school! Why don't you go and see?
+30|A trip alone?{w20} It'll be a long journey.{w20} You might stay up all night, or skip school or work.{p}Are you really sure?
+31|I hope it's a wonderful trip.{w30} Don't worry. I'm sure it will be.
+32|Yeah, true.{w20} Killing time is one thing, but you can't go killing your whole life.{p}Still...{w15} "killing your life" has a pretty nice ring to it, you know.
+33|Policeman: Oh, hello, {n19}! Your friend was looking for you at school! Why don't you go and see?
+34|Hey, you there!
+35|You're traveling alone, aren't you? Let me tell you my story. You'll learn something.
+36|When I went on a journey alone, it was raining.{w10} I hate the rain.{w30} It gets you wet.{p}Do you like rain?{w30} I see, I see.{p}I don't like green peppers.{w30} But you have to eat your green peppers.{p}Well? Isn't my story interesting?
+37|Good boy, good boy. I'll tell you more.
+38|I'll tell you my story anytime.
+39|The road's closed for construction.{p}Huh, Hokkaido? This road goes to the city.
+40|This road leads to the city.
+41|Hokkaido is to the north. That's up.
+42|Oh, if it isn't little {n19}. I'm sure you know this already, but to get off your bike, press the × button.
+43|A trip by yourself? How admirable.{p}My kid does nothing but study, even though it's summer vacation.
+44|Listen up, woof! When you get tired on your journey, rest at an inn or hotel, woof.{p}And if you write in your diary while you're there, it's woof-derful!
+45|This way is south, woof!
+46|What do you call a cow with no legs? Ground beef!{p}{w10}.{w10}.{w10}.{w10}I know. It's not funny.{p}But since I can't go on a journey, this is how I kill time.
+47|({n19} found some change!)
+48|Oh, welcome, {n19}. So you're going on a trip all alone! Good for you.{p}All right, here's a manju bun as a reward!
+49|(You got a Store Bun!)
+50|Eat it and you'll feel better.
+51|We're remodeling right now. By the time you get back from your trip, the shop will look amazing.{p}A trip alone...{w10} Good for you. Good for you.
+52|{n16}: Be strong, {n19}. Go and see all sorts of things.
+53|{n16}: Oh, {n19}. What's wrong? Did something happen?
+54|Any problem can be solved if you try hard enough.{p}{n16} can't go on helping you forever, so do your best on your own!
+55|I see. Good for you. {n16} will always be watching over you.{p}So do your best on your own!
+56|And come home safely, and tell me all about your trip.
+57|Oh... What pretty flowers. What are they for?
+58|Give the flowers/Never mind
+59|I see...
+60|Really!? Thank you so much!
+61|(You gave her the pretty flowers!)
+63|{n19}!
+64|Have a good trip. Take care, {n19}.{p}Go and see all sorts of things.
+65|And take this with you!
+66|(You got the letter to Grandma!)
+67|Say hello to Grandma for me! Now, off you go!
+69|{n16}: {n19}!
+70|{n16}: This way is east!{p}Oh, {n16} is so worried. {n19}, can't you tell north from east?{p}...{n19},{w30} could it be that you're...{w40} an idiot?{w40} ...Hee hee.
+71|{n16}: I told you, not that way! East is right, north is up!{p}{n19}, are you thinking I'm a nag?
+72|...I see. But {n16} is just so worried.
+73|That's right. {n16} is just so worried about you, {n19}.
+74|Mama/Mother/Mommy/Ma/Mom/Momma/Mummy/Mum/Maw/Mam/Mumsy/M'lady
+75|Mama
+76|Mother
+77|Mommy
+78|Ma
+79|Mom
+80|Momma
+81|Mummy
+82|Mum
+83|Maw
+84|Mam
+85|Mumsy
+86|M'lady
+87|Now, it's time to set out. Here's your lunch.
+88|I packed your favorites, a hamburger and octopus wieners, {n19}.{p}And here's your allowance. Don't waste it!
+89|(You got a boxed lunch!)
+90|(You got 1000G!)
+91|To get to Hokkaido, just head north.{p}You're so curious, {n19}, but no detours!{p}.{w10}.{w10}.{w10}I'm so worried.
+92|(Please choose what to call your mother.)
+93|What's wrong? Are you lonely? Were you always such a weak boy, {n19}?
+94|I'll be fine, {n16}!
+95|This is a present from {n16}. It's a diary!{p}{n19}, write down the things you see and do on your trip.
+96|(You got the diary!)
+97|{n16} is still worried. Are you really going?
+98|...I see. {n19}, you're a strong boy.{p}But don't go off with any strange men. Take care of yourself.
+99|Oh, you're not going? But you were looking forward to it so much.{p}{n16} is relieved, but a little sad too. Are you really not going?
+100|I see.{p}Then go do your homework!!{p}{n16} is really sad. Goodbye.
+101|(Found {n12}!)
+102|(You got {n12}!)
+103|(But {n19} already has 99 of {n12}!)
+104|({n19} left {n12} behind...)
+105|(Found some hidden savings!)
+106|(You got 150G!)
+107|"GOD2" - Coming soon!
+108|Wake up.
+109|It's morning! Come on, get up, get up!
+110|Come on, it's time.
+111|My, my, are you still half asleep?{w20} You must have been too excited to sleep well.{p}Come on, it's summer vacation!{w10} Summer vacation!{w40} S{w20}U{w20}M{w20}M{w20}E{w20}R!{w30} Summer vacation!!{p}You're riding your bike to visit Grandma in Hokkaido, aren't you?
+113|Oh, you haven't written your name on this bag and hat.{p}They have name tags, so write your name on them properly.
+114|Your lunch is ready. Hurry and come downstairs, {n19}!
+115|(July, 1999)
+116|(Found the "summer vacation homework"!)
+117|(.{w20}.{w20}.{w20}You decided you never saw it.)
+118|My husband's only pleasure is yelling at children who come in without a word.{p}He used to be an elementary school principal, so he can't break the habit.
+119|When you enter a house, call out properly.{p}Then you're welcome to come in.{p}...But there's nothing much here, so you don't have to search the place.
+121|Thief!
+122|Oh, it's just {n19}. You can't just walk in!{p}Huh? It's not like this in other games?{p}Well, other games are just rude.
+123|Someone once said that no bird can fly higher than the imagination.{p}So by watching this game screen, I'm walking all over the world.{w20}..{w20} Just kidding.
+124|Papa's always playing games.{w18} That's mine, you know.{p}By the way, {n19}, when you play a game, do you read strategy guides and game magazines first?
+125|Hmm. But it's no fun if you already know what's going to happen.
+126|Wow, good for you, {n19}.
+127|Oh! What pretty flowers! Could they be for me?
+128|Yay! Thank you so much!
+129|I knew it, {n19}! You do have a crush on me!
+130|Hmph!
+131|You're great for talking to a cat, but I'm great for answering.{p}Travel with that spirit, meow.
+132|What!? To Hokkaido, all alone!! That's right, {n19}, you're in third grade now.{p}Do your best! When you get back, tell your teacher lots and lots of stories.
+133|Lucky you. I want to go on a journey too.{p}My life is so ordinary.
+134|Are you doing your summer homework?{p}I'm keeping a sunflower journal.{w50} I hope they grow even bigger.
+135|If you get poisoned or KO'd, come to a hospital.{p}Huh? "Instead of a church"? You can't heal injuries at a church, can you?
+136|Oh, hey there, little boy. Want to have some fun with me?
+137|It's too soon for you. You naughty boy.
+138|Aww, you coward. Come back when you're a grown-up.
+139|In towns and villages without a hospital, try the inn. Sometimes doctors and nurses are staying there.
+140|Hm? What pretty flowers you have. Could they be a get-well gift for me?
+141|Really!? Thank you so much!
+142|This old man is touched!
+143|I see...
+144|"Fundamentals of Modern Medicine"
+145|(...Hm? There's something stuck inside.)
+146|(Found 200G!)
+147|Ahem!
+148|No, no, it's fine. Take it with you.{p}You can pay me back when you're rich and famous. Wahaha!
+149|(You got 200G!)

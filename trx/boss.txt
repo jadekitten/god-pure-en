@@ -1,0 +1,123 @@
+0|It's the Brat Boss!{p}{f2}Brat Boss: You ready for this!?{p}
+1|Brat Boss: Ugh! {w30}You win.{p}
+2|Ghost Bat: I am the Great King of Terror!{p}Prepare yourselves!{p}
+3|Ghost Bat: Tch! {w30}Curse you~{p}
+4|Batty: Hm? This attack.{w30}.{w30}.{w30} I remember it!/...Ah! It's you! I'd never forget your face!{p}To defeat you, I had myself remodeled with the power of the aliens.{p}Reborn, my name is now.../Batty!{p}What do you think? Nice name, huh?{p}
+5|{f2}Batty: You're actually a pretty good guy./But I'm still going to kill you!!{p}
+6|{f2}Batty: I knew it, you're a jerk./I'm going to kill you!!{p}
+7|Professor Croiset: {n19}.{w30}.{w30}.{w30}{w80}/Your Psycho.{w30}.{w30}.{w30} Use your Psycho power!{p}
+8|Dak Solja: You should be grateful!!{p}The great Dak Solja himself is going to send you to the next world!!{p}
+9|{f2}Dak Solja: I-{w30}Impossible.{w30}.{w30}.{w30}{p}{f2}
+10|Michael: You must not go any further.{p}
+11|Michael: You should listen to a warning when you get one.{p}
+12|Batty: Heh, heh, heh. Can you tell?{p}If it's too bright, all I have to do is wear sunglasses!{p}Pretty cool, huh?{p}I call myself Bat Dandy!{p}I'm not even going to ask what you think of the name, {n19}!{p}{f2}Prepare yourselves!{p}
+13|{f2}Prepare yourselves!{w60}
+14|{f2}Batty: It's {w30}too dark, I can't see.{w30}.{w30}.{w30}{p}
+15|Michael: You must not go any further.{p}Turn back. If you don't, you will die.{p}Turn back!{p}
+16|-
+17|{n01}: You're the one who killed {n03}!{p}{f2}Crewel: Whatever do you mean?{p}{f2}{n01}: Don't play dumb! You're the one who attacked Pokin Cabin!{p}{f2}Crewel: Ah, that tiny little cabin?/What about it?{p}{f2}{n01}: You killed {n03}.{w30}.{w30}.{w30}/You killed {n03}!{p}{f2}Crewel: Sorry, I don't remember. You see.../I just love killing humans.{p}{f2}{n01}: Damn you!/You killed {n03}!{p}
+18|{n01}: This is for {n03}!{p}
+19|{n01}: Damn it!{p}
+20|{n01}: You bastard!{p}
+21|{n02}: {n01}!{p}{f2}Crewel: Well now, it's your turn next.{p}
+22|{f2}/ (The Prayer Mirror shattered!){p}
+23|{f2}Crewel: Wh-Who's there!!{p}
+24|Batty: How's this!{p}Now it's not too bright and not too dark!{p}I'm a genius!{p}Don't you think so?
+25|{f2}Batty: Of course!{p}Umbrellas were cheap at a bargain sale.{p}I call myself Umbrella Bat!{p}Now, come on!{p}
+26|{f2}Batty: You are sooo annoying.{p}Umbrellas were cheap at a bargain sale.{p}I call myself Umbrella Bat!{p}Now, come on!{p}
+27|{w88}Batty: T-{w60}Too bright!/{w184}{w208}.{w30}.{w30}.{w30}Forget this one, too!{w184}
+28|Batty: I've been waiting for you.{p}I'm not an idiot, you know.{p}If I'm weak against light, all I have to do is wait underground.{p}I'm not some comic relief character.{p}I'm a serious, authentic monster.{p}Behold! This body that shines with golden light!/I call myself.{w30}.{w30}.{w30}{w30} Bat Gold!{p}Here I come!{p}
+29|{f2}Batty: Huh?/{w30}.{w30}.{w30}.{w30}I get it!/I was... weak!{p}When did you all get so strong!?{p}{n19}, I miss the days on Tsukubane Mountain!{p}It's not fair!{p}{w20}.{w20}.{w20}.{w30}I'll remember this!{w60}
+30|{f2}{n01}: This time, I'll avenge.{w30}.{w30}./I'll avenge {n03}!!!{p}
+31|{f2}Crewel: ...D-Damn you.{p}This is the end! Die!{p}
+32|Michael: Why won't you understand!?{p}This is your last chance! Go back!{p}
+33|{n03}: What's with this guy!? Our weapons don't hit him at all!{p}
+34|{f2}{n01}: Wh-{w30}What is that!!!{p}{f2}{n02}: .{w30}.{w30}.A UFO!?{p}
+35|{f2}{n03}: !!!!!!!{p}
+36|-
+37|Batty: ...I wasn't sleeping.{p}I've been waiting for you.{p}Did you miss me, since I haven't shown up in so long?
+38|{f2}Batty: ...Thank you.{p}
+39|{f2}Batty: ...Dummy. Dummy, dummy, dummy!{p}
+40|{f2}Batty: ...I've been working part-time to save up money so the Great Catastrophe would remodel me.{p}Want to know what kind of job it was?
+41|{f2}Batty: I was a department store mannequin.{p}And I let you walk right by me.{p}
+42|{f2}Batty: ...Why are you always like that?{p}Just say yes for once!{p}
+43|{f2}Batty: Anyway, I've been reborn!{p}I call myself.../"Bat Special Turbo"!{p}Well...?/Pretty cool, huh?
+44|{f2}Batty: Good, you're being honest.{p}
+45|{f2}Batty: I'll never ask you again!{p}
+46|Batty: Behold the reborn Batty!{p}3.{w30}.{w30}2.{w30}.{w30}1.../"Bat Special Turbo", switch on!{w30}/
+47|Batty: I'll remember thiiiiis!!{p}
+48|{f2}Michael: Wait.{p}I want you to hear me out.{p}{f2}{n01}: Shut up! It's your fault New York got wrecked!{p}{f2}Michael: I'm sorry about New York.{p}
+49|{f2}Batty: Hey, I was here first.{p}Move it! They can't see my face!{p}{f2}Michael: What happened to New York wasn't what I wanted.{p}
+50|{f2}Batty: Hey, old man.{w30}.{w30}.{w30}{w90}/You're stealing the scene.{w60}/I told you, I was first.{w60}/Move it!{w90}
+51|{f2}Michael: {n19}, please wait just a little longer.{p}I will persuade Ra-Luva. Wait until then.{p}{f2}{n01}: Quit talking nonsense!{p}
+52|{f2}Batty: I said move, old man.{w30}/Phew. {w30}Phew. This machine's heavy.{w30}.{w30}.{w30}{w180}/
+53|{f2}Michael: {n19}, this isn't an opponent you can beat.{p}
+54|{f2}Batty: Hey! Are you making fun of me!?{w100}/Why are you hiding little old me!?{w144}/
+55|{f2}Michael: {n19}, I don't want any of you to die.{p}
+56|{f2}Batty: I'm the star here.{w60}/A big enough star that a Batty side story and Batty's Great Adventure might be coming out soon!{w184}/
+57|{f2}Michael: So stop this pointless fighting, {n19}.{p}{f2}{n01}: Give me a break! We won't know if it's pointless until we try!{p}
+58|{f2}Batty: I said move.{w30}/They can't see me, old man!{w214}/
+59|{f2}{n02}: Hey, won't you fight alongside us?{p}{f2}{n01}: {n02}!{w30}/What are you saying!?{p}
+60|{f2}Batty: Phew. {w30}Phew.{w60}/This machine's really heavy...{w90}/I made it myself, so I can't complain.{w30}.{w30}.{w30}{w230}/
+61|{f2}Michael: ...I can't fight alongside you.{p}Half of the blood in my veins is alien.{p}{f2}{n04}: What...?{p}{f2}Michael: Stop this pointless fighting./You can't possibly win.{p}
+62|{f2}Batty: Hey!{w30}/I'm having a hard time over here!{w214}/
+63|{f2}{n01}: Don't tell us what to do!{p}{f2}Michael: So nothing I say will change your minds...{p}{f2}{n01}: Shut up!{p}
+64|{f2}Batty: Phew. {w30}Phew. {w30}Phew.{w90}/I-It's no good.{w90}/I c-can't hold on.{w30}.{w30}.{w30}{w170}/
+65|{f2}Michael: Do as you please...{p}
+66|{f2}Batty: F-Finally, he's out of the wa...{w50}/
+67|{f2}{n01}: You bastard!!{p}
+68|Batty: ...What did little old me ever do to you...?/H-How cruel.{w30}.{w30}.{w30}{p}
+69|Batty: {w30}.{w30}.{w30}.{w30}What did little old me ever do to you.{w30}.{w30}.{w30}?{p}H-{w30}How cruel.{w30}.{w30}.{w30}{p}
+70|Batty: Surprised!?{p}King Tut remodeled me!/I call myself...{p}"Bat Mecha Type"!{p}If I do say so myself, I'm crazy strong!/So strong I break the game balance!{p}{f2}Batty: Your journey ends here, {n19}!{p}{f2}Prepare yourselves!{p}
+71|Batty: T-{w30}Too heavy, can't move.{w30}.{w30}.{w30}{p}
+72|/(You got the "Strange Stone"!){p}{f2}
+73|Lucifer: {w20}.{w20}.{w20}.My name is Lucifer.{p}Who dares to disturb the peace of Luna City...?{p}{f2}{n02}: Wait!{p}You escaped from Earth and came here, didn't you!?{p}{f2}Lucifer: ...That is so.{p}We are the Native Earth.{p}I am our very memory, handed down from the distant past.{p}I remember that day clearly...{p}{f2}{n02}: Then why are you fighting us!?{p}Why not just live on Earth together!?{p}{f2}{n01}: {n02}!{p}{f2}{n04}: M-My word...{p}{f2}Lucifer: That beautiful blue planet belongs to us.{p}Not to lower creatures such as you.{p}{f2}{n01}: What did you say!?{p}{f2}{n02}: Why do we have to fight!?{p}{f2}Lucifer: You are not even our enemies.{p}You are mere trash clinging to the Earth.{p}Trash that does nothing but foul it.{p}Our goal is to defeat the God who banished us.{p}{f2}{n04}: God!?{p}{f2}Lucifer: We have no time to waste on trash.{p}Now, you will return that beautiful blue planet to us.{p}{f2}{n02}: Wait!{p}
+74|{f2}Lucifer: ...It can't be.{w20}.{w20}.{w20}{p}{f2}
+75|{f2}Michael: Die! Die, {n19}!!{p}
+76|{f2}{n02}: Wait!/Weren't you trying to connect humans and aliens!?{p}{f2}Michael: I'm through with that!/Listen, {n19}!{p}The one you killed in Atlantis was my mother!{p}The Native Earth abducted her, and I was the first child she bore!{p}{f2}{n02}: ...No!{p}{f2}Michael: They remade my mother to give birth to alien soldiers.{p}But to me, she was the only mother I had!{p}{f2}Michael: {n19}!/I will never forgive you...!{p}{f2}{n02}: What are you saying!?{p}That woman was {n19}'s mother!{p}{f2}Michael: What...!?{p}{f2}{n01}: What did you say!?{p}{f2}{n04}: My, {w20}my word!?{p}{f2}{n02}: She was {n19}'s mother!{p}{f2}Michael: That's a lie!{p}{f2}{n02}: It's not a lie!{p}She really was {n19}'s mother!{p}{f2}Michael: ...Then why did you kill her!?{p}Why did you kill your own mother!?{p}{f2}{n02}: .{w30}.{w30}.Because that's what his mother wanted.{p}{f2}Michael: .{w30}.{w30}.Lies!{p}Lies! {w20}Lies!{p}{f2}{n02}: ...It's not a lie.{p}{f2}Michael: Lies!{p}
+77|{n02}: {n19}!/We're getting nowhere like this!{p}Look, that thing is spawning the Crystal Boys one after another!{p}
+78|{n02}: {n19}, something's... wrong!{p}What's going on...?{p}
+79|{n04}: ...Oh.{w30}.{w30}./...Are you God.{w30}.{w30}.?/Are you truly God...?{p}{f2}{n04}, you need not suffer any longer. Your journey is over.{p}{f2}{n04}: ...Oh, God.{w30}.{w30}.{p}{f2}{n01}, my sincere congratulations.{p}You have done so very well.{p}Now, there is nothing more you need to do.{p}Open your heart and become one with me.{p}{f2}{n01}: Huh?{p}{f2}Open your heart. And accept me.{p}{f2}{n02}: What will happen if we accept you?{p}{f2}The perfect life will be born./Now, open your hearts.{p}{f2}What is wrong?/Be at ease, open your hearts and accept me.{p}{f2}{n04}: God./I accept you.{p}.{w30}.{w30}.Oh, Fahren! At last, I will know the truth.{p}
+80|{f2}.{w30}.{w30}.{n04}.{p}Erase the image of the woman Fahren from your mind.{p}That image is so strong that you cannot become one with me.{p}{f2}{n04}: Erase her image?{p}{f2}Forget her.{p}To be reborn, you must cast everything aside.{p}{f2}{n04}: .{w30}.{w30}.God.{p}I cannot forget Fahren.{p}{f2}Forget her.{p}{f2}{n04}: I cannot.{p}{f2}Forget her.{p}{f2}{n04}: I cannot.{p}{f2}Forget her!{p}{f2}{n04}: .{w30}.{w30}.Oh, God.{p}.{w30}.{w30}.I understand.{p}I will forget Fahren.{p}{f2}Now, rejoice that you can be reborn.{p}
+81|/(Your party's anger has vanished){p}
+82|I've been waiting for you...{p}{f2}{n01}: Who are you!?{p}{f2}I am you.{p}I am the negative you.{p}Your "anger" is me.{p}{f2}{n04}: What did you say!?{p}{f2}I was born of your minds. I am you yourselves.{p}The anger inside you gave birth to me.{p}
+83|{f2}Rage! Rage!{p}
+84|{f2}Ha, ha, ha... Rage! Rage!{p}The more you rage, the greater I grow.{p}The more you hurt me, the greater I grow!{p}And then I will become a new god!{p}
+85|{f2}You could never heal others!{p}
+86|-
+87|/(Your party's sadness has vanished){p}
+88|I am your "sadness", {n19}.{p}Grieve! Grieve!{p}And make me a god!{p}
+89|That's it, that's it!{p}Take up all your weapons and run wild!{p}
+90|The more you hurt me, the greater I grow!{p}
+91|Grieve!{p}
+92|/(Your party's insecurity has vanished){p}
+93|I am your "insecurity", {n19}.{p}I am the very insecurity that dwells in your hearts!{p}
+94|That's it, that's it!{p}Take up all your weapons and run wild!{p}And keep on feeding your insecurity!{p}
+95|Protect yourselves with all your armor!{p}The more you protect yourselves, the stronger your insecurity grows!{p}And make me a god!{p}
+96|You're cowards who can't even let go of your weapons!{p}
+97|You're cowards who can't do a thing unless you're covered in armor!{p}
+98|You're cowards who can't even let go of your weapons!{p}
+99|You're cowards who can't do a thing unless you're covered in armor!{p}
+100|Batty: Heh, heh, heh./I'm so happy I've been getting more appearances lately.{p}Anyway, little old me has a present for you guys!{p}
+101|Batty: It's called the "Batty Sword", the ultimate weapon that little old me made with love!{p}It's way better than that talisman from before!{p}I don't want to see {n19} lose!{p}The one who defeats {n19} will be little old me!{p}{f2}/(You got the Batty Sword!){p}{f2}Poseidon: Out of my way!{p}
+102|Waaah~!/Don't you guys forget about me~!{p}
+103|Michael: Ra-Mu, please stop this fight!{p}{f2}Ra-Mu: Oh.{w30}.{w30}.{w30}? Someone dares to give orders to me, a god...?{p}Michael, I will pretend I didn't hear that.{p}Now, stand aside!{p}{f2}Michael: Ra-Mu.{w30}.{w30}.{w30}{p}{f2}Ra-Mu: Move!{p}{f2}Michael: Ra-Mu, please stop this fight!{p}{f2}Ra-Mu: You dare give orders to a god!{p}You fool!{p}{f2}Michael: Ra-Mu, you mustn't fight the humans!{p}{f2}Ra-Mu: Silence!{p}{f2}Michael: Ra-Mu, I offer you my life.{p}Please, stop this fight!{p}{f2}Ra-Mu: Those who give orders to a god shall die!{p}{f2}Michael: Ra-Mu, I offer you my life.{p}
+104|{f2}Michael: .{w30}.{w30}.{p}{f2}{n19}: !{p}
+105|{f2}/(Ra-Mu's barrier shattered){p}
+106|{n01}: Oh!{p}If it isn't {n19}!{p}It's been so long.{w30}.{w30}.{w30}{p}This is no time to be saying things like that!{f1}
+107|Batty: T-Rex, sir, it's all yours!{p}Please beat {n19}'s party to a pulp!{p}
+108|Batty: ...T-Rex, sir.../But I'm on your side.{w30}.{w30}.{w30}{p}
+109|Fatimaria: ...Th-Thank you...{p}
+110|Batty: Surprised? I remodeled myself.{p}You can do anything if you put your mind to it!{p}I call myself/Bat Special Great WX!{p}Huh?{w30} How did I know you'd come here?{p}Heh. Just a hunch, a hunch.{p}You hadn't been to this island yet, {n19}.{p}So I sat here and waited.{p}Now prepare yourselves! I won't lose this time!{f1}
+111|A Bless trooper appeared!/
+112|(You knocked out the Bless trooper!){p}
+113|Bless troopers appeared!/
+114|(You knocked out the Bless troopers!){p}
+115|Bless Trooper A: Fire!!!{p}
+116|{f2}{n02}: Wait!!{p}{f2}{n01}: We don't want to fight!{p}{f2}{n04}: Stop this!{p}
+117|{f2}Linda: Stop it!!{p}{f2}{n01}: ...!?{p}
+118|-
+119|{f2}...I've missed you...{p}{f2}{n19}: {n16}!{p}{f2}I've missed you.{w20}.{w20}.{p}{n19}, I've wanted to see you so very much...{p}{f2}{n19}: {n16}!{w90}/{n16}!{p}{f2}The aliens abducted me and turned me into this.{p}They said I had a "great power"...{p}{n19}, have you inherited your {n16}'s power, too?{p}.{w20}.{w20}.{n19}!{p}{f2}{n19}: {n16}!{w90}/{n16}!{p}{f2}{n19}...{p}You've grown up so well.{p}{n19}!{p}I'm so happy./I'm truly so happy.{p}{f2}{n19}: {n16}!{p}{f2}{n19}, it's too late for my body...{p}{f2}{n19}: {n16}!{p}{f2}{n19}, kill me.{p}If you kill me, no more aliens will be born.{p}Your {n16}.{w20}.{w20}.{w20}/You must kill me.{p}{f2}{n19}: .{w20}.{w20}.{p}{f2}I'm truly happy I got to see you.{w20}.{w20}.{p}Now, kill your {n16}!{p}
+120|{f2}Your {n16} loves you very much, {n19}...{p}Goodbye.{w20}.{w20}.{p}
+121|{f2}{n02}: You are not God!{p}{f2}You simply decided to call something you yourselves created "God".{p}I created both the aliens and the humans.{p}But the aliens refused to give me a body.{p}{f2}{n04}: What did you say!?{p}{f2}I am a mental life-form.{p}I am a perfect mind, but I have no flesh.{p}Now, for the first time in this universe, a perfect life will be born!{p}{f2}{n01}: Don't mess with us!{p}{f2}Your purpose is to grow, to evolve, and to give me a body.{p}It was for that that I placed the "God Stones".{p}{f2}{n04}: What did you say!?{p}{f2}It was also I who used Cosmo Stones in the bodies of the aliens.{p}You have grown splendidly.{p}Now, open your hearts.{p}{f2}{n01}: Don't mess with us!{p}{f2}.{w30}.{w30}.Foolish creatures.{p}Then I will have you lose consciousness.{p}Before you know it, you will have become a new life-form!!{p}
+122|Impossible.{w30}.{w30}.{w30}{p}.{w30}.{w30}.{w30}Y-You are...{p}

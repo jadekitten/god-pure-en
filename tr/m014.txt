@@ -1,0 +1,207 @@
+4690|I believe the Old Woman is taking care of him.
+4691|Um, he's hearing lots of old stories that the Old Woman knows!{p}He said this is training, too!{p}{w30}...What's training?
+4692|Village Chief: ...So there you have it. The Old Woman lives on top of the ruins in the back. She knows more than anyone in this village.{p}You should go and see her.
+4693|Village Chief: Oh, that's right!
+4694|Village Chief: After you've been to see the Old Woman, come back here again.{p}Today we're having a feast to celebrate Lord Lemur's return!
+4695|Village Chief: The Old Woman lives on top of the ruins in the back. She knows more than anyone in this village.{p}You should go and see her.
+4696|Village Chief: Oh! It's you!{p}Thank you! Thank you so very much!
+4697|Village Chief: I heard about Lord Lemur. As the Old Woman says, he may have fulfilled his mission...{p}But for us, it's such a sad thing...
+4698|Village Chief: Oh, you're back! Did you see Mimi anywhere!?{p}You know, Kiki's little sister, who was next to me!
+4699|Kiki's Mother: She said she was going to help her sister and ran off. It's morning, and she still hasn't come back...
+4700|Village Chief: Please! Won't you go and look for Mimi?{p}She must be lost and scared by now...
+4701|Mimi: My sister has a really dangerous job.{p}I'm worried, and I really want to go see her, but there are lots of aliens outside...
+4702|I'm scared... Kiki...
+4703|Mimi: Thank you, everybody!
+4704|Mimi: Lord Lemur... *sniff*
+4705|Who are you?
+4706|Kiki's Mother: Ah! It's you!
+4707|Kiki's Mother: Good grief... Both sisters are such tomboys.{p}I'm sorry for all the trouble.
+4708|Kiki's Mother: How am I going to tell Kiki...?{p}She and Lord Lemur were such good friends...
+4709|My daughter Kiki is a kind girl, and she's very good friends with Lord Lemur, too.{p}Lord Lemur must have met you on his way to see my daughter.
+4710|What could have happened...? For Lord Lemur to get so excited...
+4711|Oh, welcome.
+4712|I see, I see...
+4713|{n04}: Hmm, hmm.
+4714|{n04}: So, in other words, it is like this.{p}According to the legend of this village, this continent was once connected to "Paradise"...{p}And the many legends, and the monkeys with mysterious powers, all came from that "Paradise"...
+4715|Old Woman: That's right. I don't know what "Paradise" means...{p}But when I hear about the mysterious powers you and your friends have, I can't help feeling that there's some connection...{p}I'll look into it a little more, too...
+4716|{n04}: I am much obliged.{p}I, too, must find my friends quickly and...{w30} Hm?
+4717|{n04}: You are safe! Where is {n02}!? Where is {n01}!?{p}...I was lying alone on the shore, too, when they saved me.{p}...At any rate, I am glad we are both safe.
+4718|Lemur: Ook kyah kyah kyah!
+4719|{n04}: Oh? This monkey is...
+4720|Old Woman: Oh! If it isn't Lord Lemur!
+4721|Old Woman: To think that Lord Lemur would show himself...!
+4722|{n04}: Do you know this monkey?
+4723|Old Woman: That monkey is the monkey of monkeys, the leader of the lemurs and our guardian god.{p}The King of Monkeys, Lord Lemur!
+4724|{n04}: The King of Monkeys...
+4725|Lemur: Ook kyah kyaaah!
+4726|Old Woman: To be allowed to travel with Lord Lemur... You must have mysterious powers, too...
+4727|Old Woman: Lord Lemur is our guardian god. Take care not to be rude to him.
+4728|{n04}: I am pleased to meet you, Lemur.
+4729|({n04} rejoined your party!)
+4730|Old Woman: Lord Lemur has mysterious powers.{p}He's used them to save us many times.{p}To us, he's the same as a god. Please be good to him.
+4731|Old Woman: Oh... Lord Lemur. Welcome back.{p}The monkeys quieted down, so I knew the trouble was over.{p}An ancient ship...? Hmm, I've heard of that.{p}All right. I'll look into it.{p}By the way... it seems the Village Chief was looking for you.
+4732|Old Woman: Oh... Lord Lemur. Welcome back.{p}An ancient ship...? I believe it has something to do with the shrine in the back of this village...
+4733|{n04}: The shrine? But the door there is...
+4734|Old Woman: Take this with you.
+4735|(You got the Lemur Crest!)
+4736|Old Woman: That should open the door of the shrine.{p}I'll look into the ancient ship a little more.
+4737|Old Woman: That crest should open the door of the shrine.{p}I'll look into the ancient ship a little more.
+4738|Old Woman: Oh... Lord Lemur...
+4739|Old Woman: Oh... Lord Lemur knew.{p}He knew that to protect this village, and the world, he had to give you the ancient ship...{p}So please, I beg you. Ride the ancient ship across the sea and fight.{p}In Lord Lemur's place!
+4740|Oh, that's right. You there, monk.{p}With this skill handed down in our village, please keep protecting Lord Lemur's soul...
+4741|({n04} learned "Seal"!){w98}
+4742|Old Woman: What! So there were ruins of an ancient civilization after all...{p}The shrine... yes...{p}It's said that an ancient ship is enshrined there...
+4743|{n04}: An ancient ship!! I knew it!!
+4744|Old Woman: ...But... the ancient ship...
+4745|{n01}: What is it?
+4746|Old Woman: ...The ancient ship...
+4747|{n04}: What is the matter?
+4748|Old Woman: ...{w40}The ancient ship...{w40} It's said that it moves{w40} by the life of Lord Lemur...
+4749|{n01}: What!? What's that supposed to mean!?
+4750|Old Woman: It's an old saying. When this village is truly in danger, Lord Lemur will offer up his soul...
+4751|{n01}: It moves with a soul? That's a lie!
+4752|Old Woman: It's no lie. That is the old legend of this village.
+4753|{n04}: ...{w40}{n19}. What shall we do?
+4754|{n01}: {n04}! What do you mean!?
+4755|{n04}: ...Oh, I do not want to say this, either, but...{p}...{w30}we have to go to America.{p}{w40}...I believe {n02} would say the same.
+4756|{n01}: ...{w15}{n19}, what'll we do!?
+4757|{n04}: {n19}. ...{w15}Will you make the ancient ship move?
+4758|{n01}: Then! Lemur will...
+4759|{n04}: ...Then what will we do?
+4760|{n01}: Ah!
+4761|If something's wrong with you, I'll heal it.
+4762|Oh, you don't have enough money.
+4763|"Guests who bring Lord Lemur with them may stay at a special price.{p}It's normally 10000G, but for you, it's 300G."
+4764|It's a great joy for us to have someone brought here by Lord Lemur stay with us.
+4765|The 300G for your stay will be used for Lord Lemur.{p}Will you be staying?
+4766|...No, ...it's still{p}300G to stay.{p}Will you be staying?
+4767|You don't even have 300G...?
+4768|Then will you look at your diary?
+4769|Please come anytime.
+4770|How about a souvenir of this village, protected by Lord Lemur?
+4771|How about a souvenir of this village, protected by the soul of Lord Lemur?
+4773|Lemur: Kee kee keee!
+4774|High Priest Kiata: Hahahaha! Foolish humans!{p}If only you'd handed over your women quietly!
+4775|High Priest Kiata: Go!!
+4776|Women: "Eeeek!!"
+4777|Chief Koala: Stop iiit!!!
+4778|High Priest Kiata: Silence!!
+4779|High Priest Kiata: You there! Don't kill the women!
+4780|Eeek! Help me!
+4781|Thank you so much. I'll be sure to repay you later...
+4782|Thank you so much. You saved me!
+4783|Thank you.{p}Here, this is for you.
+4784|What did the aliens want...?
+4785|Alien Soldier: Gi-gi-gi-gi! Out of the way!!
+4786|(Will you save the woman?)
+4787|Alien Soldier: Don't get in my way!!!
+4788|Thank you so much. If you hadn't come...
+4789|Thank you so much. I'll never forget this as long as I live...
+4790|It's wonderful to be alive!
+4791|I'm saaaved! Thank you! Smooch!
+4792|Ah! It's you! Thank you for before.{p}Here, this is for you!
+4793|Thank you so very much!
+4794|Th-Thank you! You saved me...!!
+4795|You saved me. It's not much, but...
+4796|Will this town be peaceful now...?
+4797|This is Coral Town. ...{w30}Well, almost all of it's buried in the sand, though!
+4798|Vacation!{p}Forget it all and go wild on a southern island! Vacation!{p}That's the way to go!
+4799|I can't even relax on my vacation... *sigh*
+4800|In the middle of Australia there's a big rock called Ayers Rock.
+4801|I saw it!{p}That great big UFO came flying from Ayers Rock!
+4802|I've decided.{p}I'm going to get strong, just like you.
+4803|Shhh! They'll find me!{p}Go away!
+4804|Whew! That was a surprise!
+4805|Huh? You found me? It's an empty house, so I can make it mine, can't I?{p}I always dreamed of having a house of my own in a resort!
+4806|Chief Koala: ...I'm all right.{p}Hurry, help everyone else...!
+4807|I never thought... they'd attack again...
+4808|It was a long time ago that the aliens attacked us here.{p}Most of the town got buried in the sand because of it, but thanks to that, it's perfectly peaceful now!{p}We don't have to worry about alien attacks anymore!
+4809|Who was it!? Who said we were safe!?{p}Well, I'm glad everyone's all right, anyway!
+4810|Who was it!? Who said we were safe!?{p}I can't believe in anything anymore...
+4811|Hup, two! Hup, two! All clear today, too!{p}...{w30}Do you want to play Bless with me?
+4812|Hup, two! Hup, two! All clear today!{p}From now on, I've got to patrol even harder!
+4813|Waaah! Help!
+4814|Thank you so much. You saved me...
+4815|(Will you save the man?)
+4816|They say the American Bless joined hands with the aliens.{p}...I can't believe it.
+4817|It may be a resort, but you get bored if you stay too long. And we can't go outside the town, either...{p}What a problem.
+4818|I saw it. A gigantic light was floating in the sky over this town!
+4819|Aieee! Help meee!
+4820|You saved me.{p}Here, this is for you.
+4821|Will there be peace now...?
+4822|Just when I thought we finally had peace, lately I keep hearing about people seeing UFOs.{p}I hope nothing happens.
+4823|Eeek! Save meee!
+4824|Ahem. Why, I'm most grateful!
+4825|(Will you save the doctor?)
+4826|Whew, that was a terrible time.{p}Now, where does it hurt?
+4827|Ahh... how peaceful... Now, where does it hurt?
+4828|Hey! You don't have enough money!
+4829|Eeeeeek!
+4830|You saved my life!
+4831|I won't give up. No, I won't give up.{p}How about a souvenir of Coral Town?
+4832|Welcome! This is the biggest, best and last hotel on this continent, the Hotel "Kangaroo"!{p}The sand is free of charge, of course!{p}It's 500G a night. Is that all right?
+4833|You don't have enough money!
+4834|Come anytime.
+4835|Eeek!
+4836|...Huh? You're not an alien?{p}Ohh, thank goodness!{p}It's a bad time, but you can at least read your diary.
+4837|This is all I can do for you, but... please do your best!
+4838|Thank you!
+4839|Waaah! Help!
+4840|Whew! I'm saved!
+4841|Hey! I'm still alive, thanks to you! I owe you one.{p}Oh, I know, I'll give you this.
+4842|Now, let's go meet some girls!
+4843|Receptionist: Welcome! Welcome to Coral Town, famous for its golden beach!{p}What can I do for you?
+4844|Where's the hotel?/Where's Bless?/Ask her out/Quit
+4845|I'll be waiting for you anytime!
+4846|The biggest, best and last hotel on this continent, the Hotel "Kangaroo", is through the door in the back on the left!{p}...It's a little sandy, though.
+4847|The Bless building was destroyed, so the room in the back of this building, on the right, is our temporary headquarters.{p}Our cool and animal commander is looking forward to your visit!
+4848|Eek! Really? ...Hmm, but I'm on the late shift today. Ask me again!
+4849|Eek! It's you, from before! Of course it's okay!{p}Huh...? You're looking for your friends? I see. Then once you've found everyone, let's go on a date!
+4850|Eek! Really? My shift's just about to end. Thanks for asking!
+4851|Receptionist: Oh, I see. She's got you wrapped around her finger. Well, ask me again someday!
+4852|High Priest Kiata: Now, hand over that girl quietly!
+4853|Professor Midoriset: What do you want!?
+4854|Professor Midoriset: What use are kidnapped human women to you aliens!?
+4855|High Priest Kiata: Heh heh heh. They'll become our new "mothers"!
+4856|Professor Midoriset: What!!?
+4857|High Priest Kiata: Now, you can die!!
+4858|Kiki: Professor!
+4859|High Priest Kiata: Now! Come along quietly!!
+4860|{n04}: Mm, it is just as you say, Lemur.
+4861|{n04}: Now, {n19}! Let us go!
+4862|{n04}: But... we cannot simply leave them...
+4865|{n04}: That is far enough!
+4866|Lemur: Ook kyah kyah kyah!!
+4867|Kiki: Lemur! You came!
+4868|Lemur: Ook kee!
+4869|High Priest Kiata: ...Who are you people?{p}If you don't want to die, get out of my way!
+4870|Lemur: Ook kyaaah!
+4871|Lemur: Ook kyah ook kyah kyah kyah!{w20} Ook kyaaah!!{w15} Kee kee kee keee!{w20} Kyah kyah!{w15} Ook kyaaah!!!
+4872|{n04}: Exactly! Surrender quietly!
+4873|High Priest Kiata: ...I don't quite follow, but...{p}anyone in my way gets erased!!
+4874|High Priest Kiata: It can't be...{w20} For me to lose...{w20} to such lower life-forms...{p}Curse you! I'll remember this!
+4875|Chief Koala: {n19}! Everyone! Well done!
+4876|Professor Midoriset: The people of the town are safe, too. It's all thanks to you.
+4877|Professor Midoriset: But... some of them were killed by the aliens...
+4878|Chief Koala: Mm... What a shame...
+4879|Chief Koala: What will you do now? If you can, I'd like you to help rebuild this town...
+4880|{n04}: The goal of our journey is to defeat the aliens.{p}And we must look for our friends, too...
+4881|Chief Koala: I see... That's too bad.
+4882|Chief!
+4883|There's urgent news!!
+4884|Chief Koala: What is it!?
+4885|Sir! ...The American Bless has decided to sign a peace treaty with the aliens!
+4886|{n04}: What!? ...So the rumor was true after all...
+4887|Kiki: Why would they do such a thing...?
+4888|Chief Koala: What in the world is happening in America...?
+4889|Professor Midoriset: {n19}, are you going to America?{p}But all the ships and planes have been destroyed...{p}...According to an old legend, there's an ancient ship somewhere in Oceania, but...
+4890|Kiki: ...An ancient ship.{w20} An ancient ship!?
+4891|Chief Koala: Do you know something!?
+4892|Kiki: I think that name was in an old legend of my village...{p}The Old Woman of the village may know more about it...
+4893|Professor Midoriset: So you're going, {n19}. Be careful.
+4894|Kee kee kee keee!
+4895|Lemur: Kee kee kee kee keee!
+4896|Girl: Lemur!
+4897|Girl: What are you doing here...!?
+4898|Lemur: Kyah kyah!
+4899|Girl: What? What's the matter?

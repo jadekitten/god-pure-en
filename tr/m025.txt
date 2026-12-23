@@ -1,0 +1,103 @@
+7218|(Will you leave the continent of Mu for now?)
+7220|{n02}: So this is the continent of Mu...
+7221|{n01}: This is it! {n19}!
+7222|{n04}: Let us settle this once and for all!
+7223|{n02}: Let's go, {n19}!
+7224|{n01}: We finally did it, didn't we!? {n19}!
+7225|{n02}: Now, let's hurry back to everyone!
+7226|Stop! {n19}, prepare to die!
+7227|(It seems to be some kind of switch. Will you press it?)
+7228|Sub-power activated.{f1}/Warp system ready for use.{f1}
+7229|Intruders detected.{f1}/Intruders detected.{f1}
+7230|(This seems to be a place of rest on the continent of Mu.{p}Will you rest?)
+7231|Ra-Mu: ......{w40}You are late.{p}...{w30}Foolish humans.{p}Have you come all this way just to be destroyed...?
+7232|{n01}: So you're the boss of the aliens!{w20} Take this!
+7233|Ra-Mu: Ha{w25}-ha{w25}-ha!{w25} You fools!{p}{w35}Did you think the powers of such lowly creatures would work on me!?{p}The barrier that protects me{w25} will never vanish!
+7234|Ra-Mu: Come, once more!
+7235|Ra-Mu: ......{w40}Now do you understand?{p}It was a mistake from the start for lowly creatures like you to defy me.{p}Now, it is time to die...
+7236|Michael: Please wait!!
+7237|Ra-Mu: You...{w30} Michael!!
+7238|(The last of Michael's power poured down on {n19}'s party...)
+7239|({n19}'s party's HP was restored!)
+7240|{n01}: Michael!{p}...{w30}Ra-Mu, you bastard!!
+7241|Ra-Mu: Ha-ha-ha! Now it's your turn!!
+7242|{n02}: {n19}! ...{w30}It's over, isn't it?
+7243|{n04}: The continent of Mu is sinking!
+7244|{n01}: Come on, let's get out of here!
+7245|{n02}: ...Where are we...?
+7246|{n02}: Aren't we... floating!?
+7247|{n04}: ...Is this... outer space?
+7248|"...Congratulations. You have finally done it.{w30} {n19}, {w30}{n01}, {n02}, {w30}{n04}."{f1}
+7249|{n01}: Wh... What is it!?
+7250|{n02}: Who are you!?
+7251|{n01}: Wh... What's this!? Something's pulling me in!{w60}
+7252|{n01}: Waaaaagh!!{w60}
+7253|{n02}: {n01}! ...Eeek!!
+7254|{n04}: Wh... What is this...!?
+7255|"Congratulations, everyone.{f1} I have been watching over you all along..."{f1}
+7256|{n04}: Who's there!?
+7257|"...{n04}, don't you know?{f1} Don't you know what it is that you all call me?"{f1}
+7258|{n04}: What?
+7259|"You often spoke to me in your heart."{f1}
+7260|{n04}: What...?
+7261|"And so did you, {n02}."{f1}
+7262|{n02}: What...?
+7263|{n04}: ......{w30}It can't be...
+7264|"Yes......{w60} I am God."{f1}
+7265|{n01}: God!? You mean there really is a God!?
+7266|"{n01}, though you do not believe in me, you asked for my help from time to time..."{f1}
+7267|{n01}: Huh!?
+7268|"I am God.{w30} And{w30} I am here."{f1}
+7269|{n04}: ...Oh{w0}... Ohh...{w100}
+7270|{n02}: No! You mustn't forget!{w60}
+7271|({n02} touched the power of God...{w30} God's thoughts flowed into her...){w50}
+7272|{n02}: ...{w20}What? O God......{w20} You're...{w60}
+7274|{n02}: ...{w30}No...{w30} O God... What are you going to do...?
+7275|"There is no need to grieve. You will become new life.{f1} The rest of mankind is not needed."{f1}
+7276|{n01}: How can you say that!?
+7277|"It was you who killed defenseless aliens in Luna City.{f1} Will you say that aliens are not needed, but mankind is?"{f1}
+7278|{n01}: ...{w20}That was...
+7279|"Ah, some unneeded aliens are still alive."{f1}
+7280|{n02}: You didn't...{w30} What have you done?
+7281|{n02}: ......{w30}It's over, isn't it?
+7282|{n01}: Come on, let's go back!{p}We've got to tell everyone that peace has come!
+7283|{n04}: But... how will we...{w30} Oh!
+7284|{n01}: Whoops!
+7285|Bun King: I'm the Bun King! I study the flavors of rare buns from all over the world.{p}Well? Would you like to look at the buns you've eaten?
+7286|Bun King: Oho, you seem to be quite the bun lovers yourselves!{p}Let's see now...{w30} ...{w20}Hm...{w20} Hmm... I see, I see...{w30}{p}The buns you've eaten are...{w20} these!!
+7287|Bun King: Tell me about the taste of the buns you've eaten!{p}If you do, I'm sure to give you something good!
+7288|Bun King: Ohh! You've eaten every single bun!{p}Very well, I'll give you this!
+7289|(You got the Bun Shoes!)
+7290|(You got the Bun Orb!)
+7291|(You got the Bun Gun!)
+7292|(You got the Bun Sword!)
+7293|(You got the Bun Clothes!)
+7294|Bun King: Ohh! You've eaten 40 buns!{p}Very well, I'll give you this!
+7295|Bun King: Ohh! You've eaten 30 buns!{p}Very well, I'll give you this!
+7296|Bun King: Ohh! You've eaten 20 buns!{p}Very well, I'll give you this!
+7297|Bun King: Ohh! You've eaten 10 buns!{p}Very well, I'll give you this!
+7298|Bun King: First, try eating about 10 buns.{p}Then I'm sure to give you something good!{p}Now, take care on your journey!
+7299|Bun King: Next, when you reach 20, I'll give you something good!{p}Now, take care on your journey!
+7300|Bun King: Next, when you reach 30, I'll give you something good!{p}Now, take care on your journey!
+7301|Bun King: Next, when you reach 40, I'll give you something good!{p}Now, take care on your journey!
+7302|Bun King: Next, when you reach 45, I'll give you something good!{p}Now, take care on your journey!
+7303|Bun King: You've already eaten every bun there is!{p}Thank you for your help!{p}Now, take care on your journey!
+7304|Welcome!{p}This is the house of the Bun King.{p}Would you like to hear how to add new buns to your bun list?
+7305|First, you have to eat some buns.{p}On your journey, in the middle of battle, just eat and eat and eat!{p}Some buns are hard to come by, so please search every corner of the world.
+7306|Well then, please make yourselves at home.
+7307|{n02}: I wonder what's happening in America...
+7308|{n04}: Hm?{p}Those clouds look rather threatening...
+7309|{n01}: Whoa! It's raining!
+7310|{n04}: This... This is bad! At this rate...!
+7311|{n02}: Eeeeek!
+7312|{n04}: {n02}! Hrmmm!!
+7313|{n01}: Yikes!!!
+7314|Batty: Aieeee!
+7316|The unit we sent to investigate was wiped out.{p}This dome is covered by a mysterious power. We can't even get near it!
+7317|Linda: We are here right now.
+7318|Linda: Chichen Itza is to the southwest of here.
+7319|Linda: These are the ruins of Chichen Itza.{p}As you can see, they're surrounded by deep forest, so you can't get close by ship.
+7320|Linda: Now, about the secret base...
+7321|Linda: It's here. It's quite far away, but this is the only place in South America where you can land.
+7322|Luca: Do you want to go to Europe, eee-eee?
+7323|(You were pushed back by a mysterious power!)

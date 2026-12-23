@@ -1,0 +1,15 @@
+# game data and build output never go in the repo
+*.bin
+*.chd
+*.iso
+*.sfc
+*.str
+/orig/
+/files/
+/dec/
+/dec_en/
+/out/
+/mov/
+/img/
+/work.json
+__pycache__/

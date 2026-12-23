@@ -1,0 +1,376 @@
+6830|Old Man: She must have gone through unbelievable hardship.{p}When she got here, she'd lost her sight.{p}She shouldn't be all that old yet, but...{p}it's no wonder... She crossed those mountains all alone...
+6831|{n04}: ...{w40}Ohh,{w5} Fahren{w30}...{w30} Ohh...
+6832|Fahren: The truth...{w10} The truth...
+6833|{n04}: ...{w20}Ohh...{w20} Fahren.
+6834|Fahren: ...{w30}It can't be...{w30} That voice{w30}...{w30} It can't be...
+6835|{n04}: Fahren!
+6836|Fahren: ...{w30}Is it you, {n04}...?{p}{w20}...{w20}Is it really you, {n04}...?
+6837|{n04}: It is me, {n04}... Fahren.
+6838|Fahren: ...{w20}Your face...{w20} Let me touch your face.
+6839|Fahren: Ohh{w20}...{w20} {n04}...{w30} It's you, {n04}... At last...{w15} I've met you at last...
+6840|{n04}: ...{w20}Fahren.
+6841|Fahren: ...{w15}We've met at last...
+6842|{n01}: So long, old man...{w30} No... {n04}.
+6843|{n04}: {n19}, {n01}, {n02}...{p}I am sorry.
+6844|{n01}: Don't worry about it. Leave the aliens to us.
+6845|{n02}: Be happy with Fahren.
+6846|{n04}: {n19}...{p}I do not know what to say... I leave the rest to you.
+6847|{n01}: Then let's go!
+6848|Fahren: ...{w30}{n04}.
+6849|{n04}: What is it?
+6850|Fahren: Did you find the truth?
+6851|{n04}: ...{w20}Yes.{w30} It is right in front of me now.
+6852|Fahren: ...{w30}How much longer do I have to wait?
+6853|{n04}: What?
+6854|Fahren: Until you find the truth?
+6855|{n04}: Fahren...
+6856|Fahren: I won't have to wait another year, will I?
+6857|{n04}: ......
+6858|Fahren: I've already waited so long. I don't mind a little more.{p}{n04}, go and see the one and only truth.{p}And tell me about it. Won't you, {n04}?
+6859|{n04}: ...{w30}Fahren.
+6860|Fahren: Soon. Come back soon. I'll be waiting, {n04}.
+6861|{n04}: It is all right. I have already found it.
+6862|Fahren: Liar.{w20} ...You can always tell how the one you love feels.{p}...Soon. Come back soon, {n04}.
+6863|{n04}: ...{w40}Fahren. This is the last time I will make you wait. I will be back soon.
+6864|Fahren: I'll be waiting.
+6865|{n01}: {n19}! Let's go see!
+6866|{n01}: What's this...?
+6867|{n04}: Alien... ruins?
+6868|{n02}: Wait.
+6869|{n02}: Something's... written here...
+6870|({n02} touched the writing...)
+6871|The name of that ship is...
+6872|{n02}: The name of that ship is...{w25} "Noah's Ark"!
+6873|{n04}: Noah's Ark!? Did it really exist!?
+6874|{n01}: No way!?
+6875|{n04}: {n02}! Does it not say where they set out for?
+6876|{n02}: It only says... "the heavens".
+6877|{n01}: The heavens... You mean space...?
+6878|{n04}: If we had that Stone of Truth, we might be able to follow them.
+6879|{n01}: So that's where their headquarters is!{p}But...
+6880|{n01}: There's no such thing here...?
+6881|(There's a mark, as if something had been set here...){p}(There's writing carved below it. Will you read it?)
+6882|The name of that ship is...{w25} "Noah's Ark"!
+6883|{n02}: I can feel it... the "feelings" in these words...{p}"God was angered by our people, who took pride in their great power.{p}Mountains spat fire, the seas raged, and God made it rain for 40 days and 40 nights.{p}Three continents sank into the sea, and we boarded a ship and came to this land.{p}But the wrath of God was not appeased.{p}Now, we set out for the heavens.{p}We vow that one day we will fight God and take back this mother planet with our own hands.{p}For the one yet unseen who will carry our 'feelings', we leave the 'Stone of Truth' here.{p}One day, we will return here.{p}With that prayer, the ship now departs."
+6884|Fahren: Ahh, {n04}. ...Is it over already?{p}You can always tell how the one you love feels.{p}Everyone, please take good care of {n04}.{p}{n04}, I'm all right. Come back soon.
+6885|Fahren: Oh, I know, {n04}.{p}I don't know if it'll help, but I'll teach you this.
+6886|({n04} learned "True Stone Body"!)
+6887|Fahren: {n04}, I'm all right. Come back soon.
+6888|(There's something like a switch inside the jar...)
+6889|(Will you press it?)
+6890|(You heard a strange sound somewhere...)
+6891|(The switch is already pressed...)
+6892|Old Man: Oh, it's been decades since anyone visited this Ararat Temple.{p}I've always watched over this temple.{p}But as you can see, most of it is underwater.{p}You can't go inside...
+6893|Old Man: ...Hm? That crest you have...{p}Isn't the picture on it Noah's Crest, handed down here in the Ararat Temple?{p}Oh, if it's the real one, try setting it in the keyhole outside.{p}Something is sure to happen!
+6894|Old Man: ...That crest you have...{p}Try setting it in the keyhole outside.{p}If it's the real one, something is sure to happen!
+6895|Old Man: Oh... To think the Ararat Temple would rise again...{p}It pays to live a long life...
+6896|Old Man: The legend goes like this:{p}"Let the one who raises the temple bring the Stone of Truth and offer it to the holy bird.{p}Then shall we meet."{p}...But the "Stone of Truth" was dug up by someone.
+6897|This has long been known as a holy place for training.{p}It's 100G a night. Will you be staying?
+6898|You don't have enough money!
+6899|Then will you look at your diary?
+6900|Be careful.
+6901|Zorba: ...{w30}{n04}!{w30} You people! What are you doing here!?{p}Whoa, I don't want to get punched again.{p}...{w30}Don't tell me you came to look for the legendary sunken continent, too!?{p}No... it's nothing. If you don't know, that's fine.
+6902|Zorba: ...{w30}If you want to sleep, go ahead and sleep.{p}{w30}I'm not the kind of villain who punches people out of nowhere.
+6903|Then are you going to look at your diary?
+6904|Zorba: Heh. ...It's all the same to me.
+6905|{n04}: Hm... This place is filled with some mysterious power.
+6906|{n01}: {n02}! ...Whoa!
+6907|{n04}: What in the world...? Mm!
+6908|{n04}: Oh... The Holy Crest is...
+6909|{n01}: It's glowing...
+6916|{n01}: Where in the world are we...?
+6917|{n04}: Somehow... we seem to have escaped.
+6918|{n01}: What in the world was that just now!?
+6919|{n02}: ...It was as if our Chakra power was pouring out from inside us...
+6920|{n04}: ...That may be just what it was.
+6921|{n04}: No one knows what happens when 100% of the brain is unlocked.{p}There may be some terrible side effect...
+6922|{n02}: A side effect...
+6923|{n01}: Heh! What are you talking about!? Our brains just got a little surprise, that's all!{p}Look! We're perfectly fine now.{p}Now! Let's go!
+6924|{n04}: I suppose so...
+6925|{n02}: Oh, that reminds me, this...
+6926|{n04}: That is what we got when we defeated Queen Ra-Luva...{p}Hmm, it looks like some kind of crest...
+6927|{n01}: What's written on the front... Isn't that the same ancient writing as on that stone monument!?{p}Old man, can you read it?
+6928|{n04}: It is very old...{p}Most of the letters have worn away, but...{p}this biggest one may be... "Noah".
+6929|{n02}: ...Noah's Crest?
+6930|{n04}: ...I cannot make out the rest...
+6931|{n02}: Wait a minute! {n19}!
+6932|{n02}: That stone tablet... I feel something from it.
+6933|{n04}: Wait! {n19}!
+6934|{n04}: It is dangerous beyond this point! We had better not go.
+6936|{n01}: Something's written here...
+6937|{n04}: This is... the legendary ancient writing...
+6938|{n01}: Old man! Can you read it?
+6939|{n04}: No... I cannot...
+6940|{n02}: Wait...
+6941|{n04}: The continent of Lemuria!
+6942|{n01}: This is Lemuria!?
+6943|{n04}: Is it the center of the ancient civilization, or is it{w30}...{w30} the place of the gods...?
+6944|{n02}: I can feel it... the "feelings" in these words...{p}"One of the three continents sunk by the wrath of God.{p}We shall not forget this sorrow.{p}The name of that continent is{w30}... Lemuria!"
+6945|"Leave this place..."
+6946|{n02}: What...? That voice just now...
+6947|"This is our holy land...{p}The place where Queen Ra-Luva dwells...{p}No one is allowed to set foot here!"
+6948|{n02}: That was...
+6949|{n01}: Isn't that... someone we fought in Japan!?{w30} {n19}?
+6950|{n04}: What in the world does this mean...?
+6951|"My grudge against you who defeated me...{p}Here, I shall have my revenge!"
+6952|"Even in death, our feelings never fade..."
+6953|"How I hate you... You killed me and my kin,{p}and you stand in the way of our plan. How I hate you..."
+6954|"I have risen once more... By the power of Queen Ra-Luva, to send you to hell!"
+6955|"This is our holy land.{p}The place where our many brothers sleep...{p}It's no place for worms like you!"
+6956|(This seems to be a place of rest on the continent of Lemuria...){p}(Will you rest?)
+6958|{n02}: Wait! {n19}!
+6959|{n02}: I feel a mysterious power... from that hole...
+6960|{n01}: What's this...!?
+6961|{n04}: To think there was such a place at the bottom of the sea...
+6962|{n02}: It's just like... a graveyard...
+6963|...Who is there? Who defiles my continent...?
+6964|{n01}: Who's that!?
+6965|{n02}: Where!?
+6966|{n04}: Mm... Look there!
+6967|...This is the Palace of Lemuria.{p}The place where the souls of our brothers who died in battle sleep in peace.{p}What do you humans want in our holy land?
+6968|My name is Ra-Luva.{w20} Queen Ra-Luva.{p}Here, I guard the sleep of souls.{p}Against intruders like you...
+6969|{n02}: Wait!{p}What in the world happened long ago?{p}Why did so many people have to die?
+6970|Queen Ra-Luva: ...I have no need to answer.{p}But if you can defeat us, the answer will become clear on its own...{p}Now, here I come! May your souls, too, sleep here for eternity!
+6971|Queen Ra-Luva: ...{w20}Where{w30} in the world...{w20} are you going...?
+6972|{n01}: What's this!?
+6973|{n04}: {n19}, let us go and see!
+6974|{n02}: A God Stone! In a place like this!
+6975|({n19} and friends found a God Stone!)
+6976|{n04}: That makes seven...
+6977|{n01}: So this is... the last stone...
+6978|({n19}'s Chakra Level is now 7!)
+6979|({n01}'s Chakra Level is now 7!)
+6980|({n02}'s Chakra Level is now 7!)
+6981|({n04}'s Chakra Level is now 7!)
+6982|{n02}: Now...{w30} our brains are completely unlocked...
+6983|{n04}: What in the world...{w20} will happen to us...?
+6984|{n01}: Whatever happens, we just beat the aliens. Right, {n19}!?{w30} ...Hm?
+6985|{n04}: Is something the matter, {n01}?
+6986|{n01}: ...No, I just felt sort of dizzy...
+6987|{n02}: Ah, me too!{w30} ...Huh!?{w20} Wait!{w20} This is...
+6988|{n02}: ...This power is coming from our brains!
+6989|{n01}: What!!?
+6990|{n02}: Our Chakra power is running wild!
+6991|{n04}: At this rate, this place will not last long! Let us escape!
+6992|NO! NO! PLEASE PAY YOUR 7G.{p}THAT IS GOOD BATHHOUSE MANNERS.
+6993|HELLO! WELCOME! MY COUSIN RUNS A BATHHOUSE IN AMERICA.{p}I WON'T LOSE TO HIM.{p}IT'S 7G. WILL YOU GO IN?
+6994|THANK YOU!
+6995|COME AGAIN!!!
+7000|Oh, if you found this place, you must be a real connoisseur!
+7001|(Of course you do!)
+7002|Hey, buddy, don't overdo it!
+7003|This is also called the Penguin Hot Spring. Sometimes there's a hot spring market here, penguin.{p}It doesn't look like it's on today, penguin.
+7004|I'll give you this as a reward for coming all this way, penguin.
+7005|(You got a Sexy Bun!)
+7006|When you run out, I'll give you another, penguin.
+7007|Welcome to the hot spring market, penguin!{p}Take your time, penguin!
+7008|Hmm, I can't decide what to get, penguin!
+7009|Welcome! These are freshly laid. Buy some, penguin!
+7010|Come again, penguin!
+7011|Welcome! These are freshly picked. Buy some, penguin!
+7012|Come again, penguin!
+7013|Welcome! These are freshly made. Buy some, penguin!
+7014|Drop by again, penguin!
+7015|We'll get the Orient Express running again and go home to the isle of Britain someday, old chap.
+7016|Thank you for beating Crewel.{p}Please take this as thanks!
+7017|({n19} left {n12} behind...)
+7018|Do your best, too!
+7019|Heave-ho, heave-ho! Crewel's gone, so we're getting ready to run the Orient Express again, old chap!
+7020|Heave-ho, heave-ho! Crewel's gone, so battles are easier now, old chap!
+7021|"Beware of strong winds at Stonehenge!! Especially ladies in skirts."
+7022|{n01}: What's this place...?
+7023|{n04}: ...This is strange.{w20} I do not sense any "fighting spirit"...
+7024|{n01}: {n19}! This is the aliens' headquarters!{p}We may never be able to come here again!{p}We can't turn back!
+7025|{n04}: It seems they have not found us yet...{p}Let us escape while we can!
+7026|{n02}: {n01}...?
+7027|{n01}: Huh? ...Oh, it's nothing...
+7028|{n01}: Let's go...
+7029|{n04}: {n02}...?
+7030|{n02}: Huh? ...Oh, I'm sorry...
+7031|{n01}: {n19}! What are you doing!?{p}Let's get out of here!!
+7032|...{w30}They told me I mustn't come here. I'm going back...
+7033|Huh, I haven't seen you before...{p}This place? What are you talking about? It's Luna City, on the far side of the moon.{p}...Oh, I see. You just woke up from cold sleep, so you're still in a daze.
+7034|I'm finally being sent to fight on Earth, too.{p}Even if that's the reason, being able to go to Earth is a great joy.
+7035|You're lucky just to be in cold sleep. Both of my children were killed on Earth.{p}My third child is about to wake up from cold sleep...
+7036|I thought I heard a voice, like a moan or a scream...{p}Maybe it was my imagination.
+7037|Oh, are you here to look around?{p}This collects energy from underground, you see.{p}But it's already running out...
+7038|That's odd... The city's energy is dropping fast...{p}And I can't reach Lord Lucifer, either...{p}And that shaking just now... I have a bad feeling...
+7039|*sniff*...{p}*sniff*...{p}I'm... Ma-kun...
+7040|{n02}: {n19}, what should we do? Shall we take him with us?
+7041|Leave him/Take him along
+7042|Which will it be, {n19}?
+7043|{n02}: ...I see.
+7044|{n02}: Come with us, little boy. Your mommy's worried about you.
+7045|Thank you, everybody!
+7046|Oh? You look pale. Come, let me have a look at you.
+7047|Are you well?
+7048|You're so luckyyy...
+7049|Then you're just like me...
+7050|We used cold sleep to stretch out our lives, so we all have weak bodies.{p}Mommy said so.
+7051|My boyfriend is in cold sleep right now.{p}See, he's one of the lights over there...{p}I always come to look at his capsule like this.
+7052|I can't meet him while he's in cold sleep, but if I go to Lord Lucifer, I can always{p}see him as he was, by telepathy.{p}That's the only peace I have...
+7053|I hope it's time to move there soon.{p}They say Earth is hundreds of thousands of times bigger than Luna City.{p}Wow! I can't even imagine it!
+7054|Tomorrow it's my turn to have Lord Lucifer tell me a story!{p}I can't wait!
+7055|I'm going into cold sleep soon, too. It can't be helped.{p}Luna City is just too small...
+7056|I feel like it's gotten colder...{p}Maybe it's my imagination...?
+7057|I know. We came from Earth, and soon we're going home to Earth.
+7058|Yaaay! Yaaay! An earthquake! An earthquake!
+7059|Soon we can see the blue sky, can't we? Yaaay!
+7060|So this is an earthquake!? Yaaay! Yaaay!!
+7061|Soon we can go to the sea, can't we?
+7062|It shook just now, didn't it!? It went rumble, rumble!
+7063|On Earth, there's a blue sky and a blue sea.
+7064|It's all right! Don't panic! We have Lord Lucifer with us!
+7065|I like to watch the stars from here.{p}When I think of Earth, which I can't see, I don't know why, but the tears come pouring out.
+7066|They say home is something to think of from far away...{p}But really, I want to go home soon.
+7067|Ma-kun: Mommy!
+7068|Ma-kun!
+7069|Ohh! Ma-kun!{p}Thank you so much!
+7070|I don't have much, but please take this.
+7071|(You got a Luna Bun!)
+7072|Thank you so very much.
+7073|I wonder where my Ma-kun went.{p}He just woke up from cold sleep, so he's still in a daze...
+7074|{n02}: {n19}, isn't that the boy we saw? Shall we tell her?
+7075|Leave it/Tell her
+7076|My, is that true...?{p}What should I do...?{p}I'm getting ready for cold sleep, and I just can't get away right now.{p}I'm sorry, but won't you bring him here for me?
+7077|...I see.
+7078|Please.{p}Please bring Ma-kun here.
+7079|Thank you so much.
+7080|Oh my, you look pale. Are you all right?{p}Your cold sleep didn't go well, did it?{p}Will you rest?
+7081|Then will you look at your diary?
+7082|I see... Be careful.
+7083|Because of cold sleep, we've met for the first time in ten years.
+7084|I don't... ever want to be apart again...
+7085|Next, she's the one going into cold sleep.{p}If we don't get back to Earth soon, I may never see her again.
+7086|It's only a little longer... Once we get back to Earth, we'll be together forever...
+7087|Welcome! We don't have many supplies... What would you like?
+7088|Thank you so much!
+7089|{n01}: ...{w30}I{w10} just don't know anymore.
+7090|{n01}: ...When I was a kid, I loved war movies...{p}When America shot down a Soviet plane, I was so happy.{p}......{w40}I was so happy...
+7091|{n04}: ...{w20}{n01}.
+7092|{n01}: But I'm not about to forgive the aliens, not one bit.{p}They killed {n03}.{p}I'll never forgive them...
+7093|{n02}: ...{w20}{n01}.
+7094|{n01}: {n19},{w30} what should I do?
+7095|My son is fighting at a place on Earth called Stonehenge. He's a general, of course.
+7096|I heard that the base at Stonehenge was destroyed by humans.{p}It's outrageous.{p}If it's true, then my son... No! Not him, of all people...
+7097|...Mothers who've lost their children gather like this and encourage each other to go on living.{p}Me?{w20} My child is guarding a place called Atlantis.
+7098|Sacrifice is part of any long battle, but...{p}what in the world are we fighting for?{p}We only want to go home...
+7099|...{w30}I haven't told my wife about our son yet...
+7100|When I feel sad, I go to see Lord Lucifer.{p}Lord Lucifer often tells us about our home, which we left long, long ago.{p}About our dear Earth...
+7101|...They say my son died at a place called Ayers Rock.
+7102|Have you ever met Lord Lucifer?
+7103|What a wonderful person.{p}You could say Lord Lucifer is the heart of this Luna City.
+7104|A wonderful person.{p}Lord Lucifer gives peace to those of us who've lost our children.
+7105|...They say my son died at a place called Angkor Wat.{p}Have you ever been to Earth?
+7106|Then you may have met my child somewhere...
+7107|Soon now. Soon, we will win.{p}Then we'll see our dear home with our own eyes...
+7108|What was that...?{p}Oh, I just thought something shook...
+7109|...They say my child died at a place called Chichen Itza.
+7110|As long as we have Lord Lucifer, Luna City is safe.{p}My dead son used to say so.
+7111|...They say my child died at a place called Lemuria.
+7112|I think I heard some sad voice a little while ago... What could it have been...?
+7113|"Intruder alert! Intruder alert!"
+7114|{n01}: ...What's this!?
+7115|{n02}: It's as if... it's alive.
+7116|{n04}: No... It is alive. But... it is just like...
+7117|{n04}: It is dangerous to go any further!
+7118|{n01}: Then what do we do!? I don't know why, but we can't use Exas here!
+7119|{n02}: No...
+7120|{n02}: Maybe it's because we beat Lucifer...{p}The power of the barrier feels weaker than before.{p}From here, if we combine everyone's power, we may be able to fly close to the surface.
+7121|{n01}: All riiight! {n19}! Let's try it!
+7122|{n04}: But... there is no other way...
+7123|({n19} and friends prayed with one heart!)
+7124|{n02}: From here, if we combine everyone's power, we may be able to fly close to the surface.
+7125|{n04}: {n19}! It is dangerous beyond this point!
+7126|{n04}: It is a gigantic brain!
+7127|{n01}: No way!? A monster that's nothing but a brain!?
+7128|Lucifer: ......{w40}My name is Lucifer.
+7129|{n04}: ...Now, let us go.{p}If we do not hurry, the aliens will come here, too.
+7130|{n01}: Wait a minute!
+7131|{n02}: What!?
+7132|{n01}: ...{w20}This must be the device that controls the city's energy.{p}If we make it run wild...
+7133|{n04}: If we do that, the whole city will be destroyed!
+7134|{n01}: {n19}... what do we do?
+7135|{n02}: {n19}...
+7136|(Will you make the control device run wild?)
+7137|Make it run wild/Just escape
+7138|{n01}: {n19}! Which will it be!?
+7139|{n01}: All right!
+7140|{n01}: Now! The aliens will come swarming in!{p}Let's get out of here!
+7141|{n04}: Mm. We had better escape from here, quickly.{p}Let us go!
+7142|"Emergency! Emergency!{w20} System failure!{w20} System failure!{p}Intruders in the main control room! All hands to battle stations!"
+7143|{n01}: Uh-oh... They've already found us.
+7144|{n04}: Let us hurry!
+7145|{n01}: ...{w20}It's the "Road to God" of Nazca. Looks like we made it back to Earth all right.
+7146|{n04}: .{w20}.{w20}.{w20}The aliens will keep on coming from the moon, will they not...?
+7147|{n01}: .{w20}.{w20}.{w20}They killed {n03}...
+7148|{n02}: ...{w30}But if we'd pressed the switch...{p}I... I agree with {n19}'s decision.
+7149|{n04}: ...{w30}{n02}. If we had not pressed it, the aliens would have kept on coming to Earth.
+7150|{n01}: ...They killed {n03}...
+7151|{n04}: {n19}! Wait!
+7152|{n04}: Over here...
+7153|{n01}: What's this?
+7154|{n02}: Is it some kind of switch?
+7155|{n01}: {n19}! Let's press it!
+7156|(It seems to be some kind of switch...){p}(Will you press it?)
+7157|(Some kind of device seems to have started up...)
+7158|Great Catastrophe: Heh heh heh...{p}You came all this way just to be killed?
+7159|{n01}: Shut up! I won't forgive a liar like you!
+7160|Great Catastrophe: A liar? That's the trouble with lower life-forms.
+7161|{n04}: What do you mean!?
+7162|Great Catastrophe: ...What you call "ruins"...{p}Yes, these structures now beneath our feet were made by us, the Native Earth.
+7163|{n02}: ...No!
+7164|Great Catastrophe: "Chichen Itza" means "the road to the sky" in our ancient language.{p}You foolish creatures merely stole our civilization.
+7165|{n01}: That's a lie!
+7166|Great Catastrophe: Foolish creatures.
+7167|{n04}: Did you make the "God Stones", too!?
+7168|Great Catastrophe: No, we did not. But you're about to die, so you have no need to know.{p}This won't be like New York! Die!
+7169|Great Catastrophe: Curse you... Curse youuu!
+7170|{n04}: Hm...? What is that...?
+7171|{n04}: This is a mysterious... glowing stone!!
+7172|{n02}: What is it?
+7173|{n01}: That stone... Isn't it floating!?
+7174|{n04}: It seems this stone holds the secret of this spaceship...
+7175|(You got the mysterious glowing stone!)
+7176|{n04}: {n19}! It seems we have no time to take it easy!
+7177|(Nothing happens... It seems there isn't enough energy...)
+7178|(You begin to hear a sound like an engine roaring somewhere...)
+7179|(This seems to be a place of rest in the mothership. Will you rest?)
+7180|You insects...{p}Do you commit this outrage knowing this is the castle of Lord Poseidon!?
+7181|Batty: ...{w20}Why, you ask, am I here...?{p}That's right, I was eaten by the Mother Virus!{p}...These guys are idiots. They're big, but I bet there's no brain in there.{p}They can't tell friend from foe...{w20} I can't take it.{p}So, I give {n19} special permission to beat the aliens and monsters.{p}Do your best.{w30} So long.
+7182|{n02}: Here, too...!!
+7183|{n04}: This seems to be a job for me.
+7184|{n02}: {n04}!!
+7185|{n04}: Hmph!
+7186|{n02}: {n04}!
+7187|{n04}: {n19}, {n02}, now, hurry!
+7188|{n04}: Please hurry!!
+7189|{n04}: {n02} was...!?{p}Those aliens! What in the world are they...!?
+7190|Who's there? Who disturbs my sleep?
+7191|Batty: Hahaha. So you've finally made it this far!{p}I was worried...{w30} no,{w30} I was hoping you were dead!{p}Listen, {n19}! Your journey ends here!{p}This Atlantis is ruled by Lord Poseidon.{p}And Lord Poseidon has two servants. They're all strong!{p}The likes of {n19} will go down in one hit!{p}Let me introduce him! Here is the first servant, Lord T-Rex!
+7192|{n02}: I feel... {w20}a very strong "power" from this...
+7193|{n04}: Could it be the generator of the barrier that protects Atlantis?
+7194|{n01}: All right! Leave it to me!{p}Stand back a little!
+7195|(You were pushed back by a mysterious power!)
+7196|{n01}: Don't come any closer!
+7197|{n01}: Leave this to me!!{p}I'll use my Chakra power to hold back its energy!{p}You should be able to go on now!
+7198|{n02}: {n01}!!
+7199|{n04}: {n01}!!
+7200|{n01}: Hurry! I can't hold it for long!
+7201|{n01}: Hurry up! ...I can't hold it much longer!
+7202|{n01}: What!? {n02}!?{p}{w20}What are you doing, {n19}!?{p}Hurry up and save her!
+7203|{n02}: I can't go on... and leave our friends behind.
+7204|(You thought you heard a scream somewhere...)
+7205|{n02}: So this is...
+7206|{n04}: The sunken continent, Atlantis...
+7207|{n01}: ...I don't know what's waiting for us, but let's go, {n19}!
+7208|{n01}: Let's get out of here!!
+7209|{n02}: {n19}! Now, hurry!
+7210|(It seems to be some kind of switch... Will you press it?)
+7211|(It seems some kind of power has been turned on...)
+7212|(This seems to be a place of rest in Atlantis. Will you rest?)
+7213|{n02}: No! ...The barrier!
+7214|{n19}, {n02}, {n04}! Can you hear me!?
+7215|{n01}: I'm going to take down that barrier for a moment!{p}Get through while it's down!
+7216|{n01}: Here I go!!{p}Raaaaaaaaah!
+7217|(It seems there isn't enough energy...)

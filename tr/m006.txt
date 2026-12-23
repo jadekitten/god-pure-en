@@ -1,0 +1,431 @@
+1940|{n03}: Then I'll go with you guys, too!
+1941|{n01}: Huh?
+1942|{n03}: It'll be fiiine!{w40} There's nothing to be scared of with me around.{p}I'll let you all be my friends!
+1943|({n03} joined your party!)
+1944|Erika: {n03}!
+1945|Erika: Thank you so much. Here, this is...
+1946|{n03}: Ah, that's right! Thanks for holding on to it!
+1947|(You got the "Magatama"!)
+1948|{n02}: Is that...?
+1949|{n03}: It's called the "Magatama". It's been handed down in this shrine since long ago.{p}It should open the way to the idol!
+1950|Erika: {n03}, everyone, thank you so much.{p}I'm going back to the Mirage House.{p}Please stop by later.{p}Well then, please excuse me.
+1951|{n03}: Come on! Let's go!
+1952|Heh heh heh.{p}Who disturbs my sleep!?
+1953|Batty: {n19}, this is where you die!
+1954|Batty: ...Forget I said anything!
+1955|M-Monsters have taken over our shrine!
+1956|Oh, that's right. We have nothing much, but will you rest here?{p}I hate to ask, but it's 100G a night.
+1957|You don't have enough money.
+1958|Then will you sneak a look at your diary?
+1959|Please be careful.
+1960|(It's a fragment of a God Stone...)
+1961|Erika: Please! Please save her!
+1962|Erika: What!? What happened!?
+1963|{n01}: That's...!?
+1964|Leave this to me!{w40} You run!
+1965|Erika: But...!
+1966|I'll be fiiine! I haven't been training with Grandma for nothing!{p}Oh, right! Take this with you!
+1967|Erika: What's this...?
+1968|I swiped it when they weren't looking. Now, hurry!!
+1969|Dak Solja: Waaait!!
+1970|Dak Solja: Girl! Not only do you run, you steal the key to the door, too!{p}Behave yourself!!
+1971|You @#$%&!!{p}What do you want with a delicate girl like me!!?
+1972|Dak Solja: You! You dare defy me!?
+1973|What are you talking about!?{w40}{p}Like I'd ever lose to you guys!{p}Hiyah!!
+1974|Dak Solja: Damn...{w60} I knew I should've taken the other girl...
+1975|Shut up!!{p}{w30}The cutest one in the village{w20} is{w20} M{w20}-E{w20}-E!
+1976|Erika: You're...!
+1977|Who are you guys!?
+1978|{n01}: Yo, we came to save you!
+1979|Stay out of this. I've got a bone to pick with this monster!
+1980|{n01}: Hey, hey...
+1981|Dak Solja: Tch... I never planned on this many humans gathering here...
+1982|Bleh! Bleh! What are you talking about!?{p}Come and get some, already!
+1983|Dak Solja: ...You're nothing but insects. Even if you have the key...{p}I'll withdraw for now.
+1984|{n01}: Are you running away!?
+1985|Dak Solja: Oh, don't worry. My pet will play with you...{p}If you'd just come quietly, you could have helped with our brilliant plan.{p}Regret it all you like in the next world! Wahahaha!!
+1986|Wait, you!
+1987|{n01}: Did he run away...?
+1988|{n02}: Eeeek!!
+1989|{n01}: Wh... What is it!?
+1990|It's outside! You guys, come with me!
+1991|{n01}: What's with that girl?
+1992|{n02}: Anyway, let's help her.
+1993|(A mysterious power enveloped {n19} and friends!)
+1996|{n01}: This is definitely...
+1997|{n02}: The same as that stone on Tsukubane Mountain...
+1998|{n03}: See! It's just like I said!
+1999|{n02}: But why is it here?
+2000|{n01}: Who cares why!
+2001|{n02}: Come on, {n19}, you too! Hurry!
+2002|({n19} and friends touched the God Stone!)
+2003|({n19}'s Chakra Level is now 2!)
+2004|({n01}'s Chakra Level is now 2!)
+2005|({n02}'s Chakra Level is now 2!)
+2006|({n03}'s Chakra Level is now 2!)
+2007|{n01}: I knew it... It's the same as on Tsukubane Mountain...
+2008|{n02}: What in the world is this stone...?
+2009|{n03}: I think Grandma knows a lot about that stuff.
+2010|{n01}: Really!?
+2011|{n03}: Yeah. It was Grandma who told me about the God Stone on Tsukubane Mountain, too...
+2012|{n01}: All riiight! Then let's go to Osore Village!
+2013|{n03}: Okay, everyone, we're off! Let's go to Osore Village!
+2014|{n19}! Let's touch it!
+2015|Now you're talking!
+2016|{n01}: We might get a new power again, right?
+2017|{n19}, let's touch it!
+2018|{n01}: ...Are you sure? Aren't we going to beat the aliens?{p}Aren't you going to avenge everyone and find your missing mother?
+2019|{n01}: Forget it.{p}I'm gonna touch it!
+2020|{n01}: What is this place...?
+2021|{n02}: ...It looks like we're beneath those sand dunes...
+2022|{n03}: {n19}! Not that way!{p}It's in here!
+2023|(...A mysterious power pushed you back...)
+2024|(The "Magatama" began to glow!)
+2025|(The mysterious power disappeared!)
+2027|Ah! You came to save us!{p}I'm an apprentice medium from Osore Village.{p}There are others here who were captured, too.{p}Please help them as well.
+2029|Thank you!{p}I'm from Snow Village. I just happened to be visiting when I was kidnapped.{p}I'll be sure to thank you for this someday!
+2030|Thank you! When you come to Neo Kobe, please stop by my house!
+2031|Thank you, myaa! You saved me.{p}Please come to Myaa Town someday, too!
+2032|WHO ARE YOU!?
+2033|(This seems to be a place of rest in Izumo Shrine...){p}(Will you rest?)
+2034|(Will you at least write in your diary?)
+2035|(You sense someone over by the sea...)
+2036|Owner: {n19}!
+2037|Owner: Now, now, don't be in such a hurry. Please make yourselves at home.
+2039|Owner: M-My daughter's been kidnapped by a monster!{p}Somebody... Please...! Help me!
+2040|Owner: Oh! It's you! You saved my daughter!{p}The restaurant will be repaired soon, so please wait a little longer.
+2041|Owner's Wife: Why did it have to be our daughter...? Ahh! Please be safe...
+2042|Owner's Wife: Thank you so very much.{p}It's all thanks to you that the three of us can be together again.{p}Please do come once the restaurant reopens.
+2043|This is the Mirage House.{p}Also known as the Hotel Mirage!{p}...But this isn't the time for that...
+2044|This is the Mirage House.{p}Also known as the Hotel Mirage!{p}It's famous for its restaurant, where you can see mirages!
+2045|Erika: Ah, everyone! Thank you so much!{p}Our house will be like new soon, so be sure to come and visit!{p}I'll cook you up a real feast!
+2046|Desk Clerk: This is the Hotel Mirage.{p}The hotel's closed because of the monster attack, but you can use the tent.{p}It's 600G. Will you be staying?
+2047|Maybe even the aliens were dizzy over the young lady's charms...{p}...Ah!{w30} Could it be that you're a rival, too!?
+2048|Then will you at least write in your diary?
+2049|How could this happen...?{p}Young mistress...
+2050|Priest: I'm the priest of Izumo Shrine, just ahead.{p}A gigantic monster attacked, and I fled from the shrine.{p}The shrine is protected by a mysterious power, but with this charm, you should be able to enter.
+2051|(You got the Izumo Charm!)
+2052|Priest: Izumo Shrine is southwest of here, in the desert.
+2053|Priest: Thank you. Now I can go back to the shrine, too.{p}Thank you so much!
+2054|The monster kidnapped a lot of women from around here. What in the world does it want...?
+2055|The food here is the best! I can't wait till it opens!
+2056|A little while ago, something like a big dragon flew off toward Izumo Shrine, to the west...{p}Huh? Izumo Shrine is in the desert.
+2057|I'm waiting because I want to see a mirage, but it's just not happening.{p}I wonder if there's some trick to it...
+2058|On a clear day, you can see forever...{p}A mirage is the scenery of a tomorrow yet unseen...{p}Heh heh heh, don't you think I'm a poet?
+2059|No matter what becomes of the world, our love is eternal.{w30} Smooch!
+2060|He only ever says such carefree things, so I'm thinking of breaking up with him.{p}Love without money is just a mirage.
+2061|When someone's this hopelessly carefree, it's actually kind of moving.{p}Lately, I've started to think, "Oh well!"...
+2062|Hotel Mirage & Restaurant Mirage
+2063|"The Mirage Coast"/With luck, you too can see a mirage from this shore...
+2064|(There's a notice...){p}"We're getting ready! Please wait a little longer."
+2065|Good morning! How did you sleep in our luxury beds?
+2066|{n01}: ...What the!?
+2067|{n02}: An earthquake!?
+2068|{n03}: Ah...{w30} I{w30} can't stand{w15} it{w15} when it shakes{w15} sideways!
+2069|{n01}: ...Did it stop?
+2070|Owner: Oh dear... We've had so many earthquakes like this lately. It's a real problem.{p}I do hope nothing happens...
+2071|Erika: {n03}, everyone, please be careful.{p}I look forward to your next visit.
+2072|{n01}: {n19}! Isn't that the call signal from Croiset's Notes!?
+2073|(You can hear Professor Closet's voice coming from Croiset's Notes...){p}"{n19}... {n19}! Can you hear me?{p}This is... Closet, at Neo Kobe Bless.{p}...If you can hear me, please come to Neo Kobe Bless right away..."
+2074|{n02}: I wonder if something happened...
+2075|{n01}: I dunno, but let's go!
+2076|Desk Clerk: Welcome to the Mirage House!{p}Um, sir, do you have a reservation...? Oh, that invitation!{p}I see, so you're {n19}.{p}The owner is waiting for you in the room on the left.{p}...Before that, will you write in your diary?
+2077|Please enjoy your stay!
+2078|Desk Clerk: Welcome to the Mirage House!{p}We also have rooms for guests who wish to stay longer.{p}It's 600G a night. Please do stay with us.
+2079|Thank you very much. Please go on upstairs!
+2080|Please, go on upstairs! You've already paid.
+2081|Desk Clerk: Mumble mumble... ...Diary...?
+2082|Thank you... mumble.
+2083|Then will you sneak a look at your diary?
+2084|Thank you very much. Please come again anytime.
+2085|How about a mirage souvenir?
+2086|Come again!
+2087|Zzz... Snore.
+2088|Since the water in Lake Biwa is gone, you can get to Neo Kobe right away.{p}Please hurry to Neo Kobe!! The Chief is waiting!
+2089|The quick way to Neo Kobe is to go through where Lake Biwa used to be.{p}The survey team is already on its way there. Please be careful as you pass through.
+2090|"Restaurant Mirage"/- Closed for preparation -
+2091|"Restaurant Mirage"/- Now open -
+2092|I'm a traveling doctor. Does it hurt anywhere?
+2093|Owner: Now, bring out the food!
+2094|Owner: Now, please eat up!
+2095|({n19} and friends ate the food...)
+2096|{n01}: It's great!!
+2097|{n02}: It's delicious!
+2098|{n03}: Keep it coming!
+2099|({n19}'s party's Love went up by 1!)
+2100|Owner: Wahaha!! Please eat as much as you like!
+2101|(There's food here. Will you eat it?)
+2102|(It was very delicious! It made you feel very happy!)
+2103|Owner: Come on, eat, eat! There's still plenty more!
+2104|(It looks delicious...)
+2105|{n01}: It's great! It's great! It's greeeat!
+2106|{n02}: Aren't you going to eat? It's really delicious.
+2107|{n03}: {n01}! Don't wolf it down!{p}{w60}...Seconds, please!!
+2108|Owner: Well? How does it taste?
+2109|Erika: Everyone! Welcome!{p}The food's being prepared right now, so please wait a little longer.{p}Oh, that's right! My father said he wants to thank you.{p}I think he's in the room on the left on the first floor, so please go and see him.
+2110|Erika: I helped make this food, too. How is it?
+2111|Erika: Everyone... please be careful. {n03}, please come and visit again.
+2112|Erika: Everyone! How are you? Please come and visit again.
+2113|Erika: Oh! How have you been?{p}Please make yourselves at home!{p}Say hi to {n03} for me!
+2114|Are you {n19}?{p}Thank you for saving the young lady!{p}Please make yourself at home!
+2115|Come on, eat up! After all, you saved the young lady's life.
+2116|Thank you so much. Please come again anytime.
+2117|Please come again anytime.
+2118|I'm super busy!
+2119|Whoaaa! I'm REALLY busy!!
+2120|Whoaaa! Earthquakes are scary!!
+2121|Please come again anytiiime!!
+2122|They say the water in Lake Biwa is going down.{p}Could that have something to do with these earthquakes too?
+2123|This is the Mirage House. ...But that doesn't mean the building's a mirage.
+2124|There really are a lot of earthquakes lately.{p}Before I get to see a mirage, this place might{w30}.{w30}.{w30}. Well, there's no use thinking the worst.
+2125|You can sometimes see a mirage at dawn over the sea to the north.{p}If you see one, you're lucky.
+2126|Owner's Wife: Zzz... Mumble?
+2127|Owner: Oh! {n19}, everyone, welcome.{p}I'm so grateful to you for saving my daughter.{p}A meal has been prepared for you in the restaurant.{p}Now, this way!
+2128|Owner: Zzz...... Zzz......
+2129|Owner: Thank you so much.{p}Please come and visit again.
+2130|Owner: First the monster that kidnapped my daughter, and now these earthquakes...{p}What in the world will become of us...?
+2131|Owner: Welcome!{p}Please make yourselves at home!
+2132|({n19} woke up in the middle of the night.)
+2133|({n02} isn't here...)
+2134|{n01}: Ugh... It... hurts...
+2135|{n03}: Oh, {n19}. {n01} ate too much!{p}Huh? {n02}? She went out alone a little while ago...
+2136|{n03}: I TOLD you not to wolf it down!!{p}Honestly...
+2137|{n02}: Ah... {n19}...{p}I just couldn't sleep...{w30} And I have an uneasy feeling...
+2138|{n02}: ...It's as if some terribly frightening fate is waiting for us...{p}That's the image that comes to me...
+2139|{n02}: ...Hey, do you think we'll be all right if we go on with our journey like this?
+2140|You're right... I have you, {n19}, and {n01} and {n03}...
+2141|...I'm sorry for saying such weak things.{p}You're right. For now, all we can do is continue our journey...
+2142|...But where should we go from here...?
+2143|{n19}: !
+2144|{n02}: ! ...We have to cross the sea...
+2145|{n19}: ......?
+2146|{n02}: Far, far away... We have to cross over to the continent...
+2147|{n19}: ......
+2148|{n02}: ...Come on, we should go back, or everyone will worry...
+2149|Chief Akashi: Well done, everyone. The threat of the aliens is gone, if only for now.{p}But that doesn't mean the enemy is completely gone. The battle will still go on...{p}By the way, what will you do now?
+2150|{n01}: We're... planning to head north.
+2151|Chief Akashi: I see...{p}I'd hoped you would fight alongside us...{p}But it seems you have some greater purpose...
+2152|{n01}: ...I'm sorry, sir.
+2153|Chief Akashi: Mm. Be careful on your journey.{p}If anything happens, come to Neo Kobe anytime.
+2154|Professor Closet: Everyone, your abilities are still growing.{p}I don't know what will happen from now on, but if you're ever in trouble, visit a Bless.{p}I'm sure they'll be able to give you some advice.{p}Now, please be careful.
+2155|Chief Akashi: Well then, excuse us.
+2156|{n03}: ...Come on, everyone. Let's hurry to Grandma!
+2158|Survey Leader: What's happening!?
+2159|{n02}: ...Look!!
+2160|{n01}: M... Mt. Fuji...
+2161|{n03}: It erupted...
+2162|(You can hear Professor Closet's voice coming from Croiset's Notes...)
+2163|"{n19}... can you hear me? Something terrible has happened!{p}By my calculations, that eruption is only a sign, and there may be an even bigger one to come.{p}If that happens, in the worst case, all of Japan will sink into the sea!"
+2164|"I think the aliens are probably sending energy directly into the magma of Mt. Fuji.{p}So, {n19}, to stop the eruption, you have to destroy the source of that energy."
+2165|{n01}: All right! Leave it to us!
+2166|{n03}: Shhh! There's more!
+2167|"...I don't know exactly where it is, but it must be connected somehow to the epicenter, Lake Biwa!{p}Please, {n19}! Find that place and stop the flow of energy!{p}...I'm counting on you."
+2168|{n01}: All riiight! {n19}! Let's go!!
+2169|{n02}: First we have to find the place where the energy is coming from...
+2170|{n03}: The professor said there should be an entrance near here that leads to it, right?{p}But...
+2171|Survey Leader: I heard everything!
+2172|Survey Leader: Did you know that the water level in Lake Biwa dropped after the recent earthquakes?{p}When it did, a strange cave appeared at the bottom of the lake.
+2173|{n03}: A cave?
+2174|Survey Leader: We sent troopers in to investigate, but no one came back...{p}Maybe...
+2175|Survey Leader: Go out to the north from here and you'll reach the cave.
+2176|{n01}: All right! Let's go, everyone!
+2177|You can't go any further without the Survey Leader's permission.
+2178|I've heard about you. Please be careful!
+2179|Good work! Please go through!
+2180|A strange hole appeared where the water receded, so we're investigating it now.
+2181|Mt. Fuji erupted... We're finished...
+2182|Leave this place to us!
+2183|Ah! {n19}!{p}The Survey Leader is in the tent.
+2184|The water in Lake Biwa went down because of the earthquakes...{p}This has never happened before.
+2185|There's not much time until the next eruption...{p}We're counting on you!
+2186|Salute, everyone!!
+2187|The water level in Lake Biwa is dropping because of the recent earthquakes...{p}I hope nothing happens...
+2188|...At this rate... Japan will be wiped out...
+2189|We'll do our best, too!
+2190|Survey Leader: We never did find out where the cave in the back leads...{p}But one thing's certain: some very powerful monsters appear there.{p}...Be careful.
+2191|Survey Leader: Oh! It's you! Well done!{p}Thanks to you, Japan is saved! Let me thank you from the bottom of my heart.
+2192|Survey Leader: We never did find out where the cave in the back leads...{p}But one thing's certain: some very powerful monsters appear there.{p}...Be careful.
+2193|The epicenter of the earthquakes seems to be closer to Mt. Fuji than to Lake Biwa...
+2194|What happened!?
+2195|The place sending the energy...{p}That's probably the enemy's headquarters!
+2196|Oh! It's you!{p}Thank you so much!
+2197|There's a strange regularity to these earthquakes.{p}Could some artificial force be at work...?{p}No,{w30} it can't be...
+2198|What in the world... is this shaking...!?
+2199|We have no idea at all where that cave leads...
+2200|Good work!
+2201|What!? What in the world!?
+2202|Please do your best for us, too!
+2203|It's a shabby tent, but it's enough to rest in.{p}Will you rest?
+2204|Then will you at least write in your diary?
+2205|Survey Leader: Oh! I'm glad you came! I heard about you from Chief Akashi.{p}It seems the earthquakes happening all over Japan really are centered on Lake Biwa.{p}Our investigation showed that some kind of energy is affecting the strata around here.
+2206|{n01}: Energy?
+2207|{n02}: Then, could it be...
+2208|Survey Leader: Yes. These earthquakes were most likely caused artificially.{p}But there's no way humanity could do such a thing now.
+2209|{n03}: So that means it IS the aliens!?
+2210|Survey Leader: It's very likely.{p}If so, we may face not just small earthquakes like the ones so far, but much larger ones!{p}Our mission is to find out where this energy is coming from,{p}and to stop the aliens' plot.{p}For that, we need you to...
+2211|{n02}: Again!
+2212|{n03}: This one's... big!
+2213|Captain!
+2214|This is terrible! Come this way!
+2215|Survey Leader: What's going on!?
+2216|(...It's been destroyed inside...)
+2217|(This seems to be a place of rest in the Sea of Japan Meteorite.{p}Will you rest?)
+2218|{n19}! Everyone!! The enemies here are powerful!{p}Please take this with you!
+2219|(You got 2 x {n12}!)
+2220|All I can do is heal your fatigue here.{p}There's only a tent, but please rest here.
+2221|Please be careful!
+2222|......
+2223|(A mysterious power enveloped {n19} and friends!)
+2224|({n19}'s party's HP was restored!)
+2225|(A mysterious light restored {n19}'s party's HP!)
+2226|...The survey team was wiped out. It's very dangerous ahead!{p}There's only a tent, but please rest here...
+2227|Please be careful...
+2228|Dak Solja: Heh heh heh!{w16} So you've made it this far. Very well. I'll deal with you personally...{p}My name is Dak Solja.{p}I have come to kill you humans, by order of General Crewel...
+2229|{n01}: What for!?
+2230|Dak Solja: Isn't it obvious...?{p}To kill every human and make this planet our own.{p}That is our goal, and our wish...
+2231|{n03}: Don't you talk like it's yours to take!
+2232|Dak Solja: Silence, you lower life forms!
+2233|Dak Solja: Oho... So you can use that power...{p}Heh heh heh.{w15} But do you think you can beat the great Dak Solja with a power like that?{w36} ...Die!!
+2234|Dak Solja: ...Impossible...{w60} ...To mere humans... ...General Crewel... Forgive me!!
+2235|{n03}: Uh-oh! That blast set off the eruption...!
+2236|{n02}: {n19}!{p}That's probably what's making the energy that's activating the magma!
+2237|{n01}: Leave it to me!!
+2238|{n01}: Take thaaaaat!
+2239|{n02}: Is it over now...?
+2240|{n03}: ...Ah!
+2241|{n01}: What's wrong, {n03}?
+2242|{n03}: Grandma's calling...
+2243|{n02}: Huh?
+2244|{n03}: Grandma's... calling me.
+2245|{n02}: What do you mean?
+2246|{n03}: I don't know...
+2247|{n01}: All right, then let's go to Osore Village.{p}Right, {n19}?
+2248|{n03}: It didn't work!? Is it going to erupt?
+2249|{n02}: No... The device is about to explode...
+2250|{n01}: Let's get out of here, now!
+2251|HALT!
+2252|Dak Solja: You...! You came all this way just to die!
+2253|{n01}: It's you!
+2254|{n03}: You @#$%&!!{p}If you're here, then this really is the aliens' base!
+2255|Dak Solja: I have no time to play with you... I'm in the middle of an important operation.{p}You can play with these!
+2256|Dak Solja: Well, until we meet again... if you're still alive!!
+2257|{n03}: Ah! Wait!!
+2258|{n01}: All right! Let's go!
+2259|{n02}: I'm worried about that "important operation"...{p}Let's hurry!
+2260|Stop!!
+2261|{n01}: Who's there!?
+2262|Michael: Go back!!
+2263|{n01}: ...Who are you?
+2264|Michael: I can't let you pass. Go back!!
+2265|{n02}: And who are you?
+2266|{n03}: What's your problem!?
+2267|Michael: Stay away from the continent! I'll only say this once. Go back!!
+2268|{n01}: Shut up!
+2269|Michael: It seems I'm wasting my time...
+2270|Michael: Turn back...
+2271|{n01}: ...Ngh...
+2272|{n01}: ...D-Damn it...
+2273|{n03}: Is everyone all right?
+2274|{n02}: ...Yes.{w10} ...What power...{w15} Who in the world is he...?
+2276|{n02}: ...It's an awfully quiet village.
+2277|{n03}: I wonder if something happened.
+2278|{n01}: Good grief! This has turned into a real mess!
+2279|{n03}: {n19}, is this okay? Are you going to trust that guy?
+2280|{n02}: Let's do the best we can ourselves...{w30} Here they come!
+2281|{n03}: Hiyah!!
+2282|{n01}: Take that!!
+2283|{n02}: Hah!
+2284|{n01}: Did we get it?
+2285|{n02}: Here comes another one!!
+2286|{n01}: Damn it!!!
+2287|{n02}: There's no end to them!!
+2288|{n03}: Damn it!! ...Hm?
+2289|(You can hear music coming from somewhere...)
+2290|Ken: "Can you hear meee, {n19}!?"
+2291|Ken: Can you believe I found this many tone-deaf singers?{p}But these guys aren't just the ones who used to be scared of monsters!{p}By singing, they're fighting their fear... and the monsters!{p}Our feelings... Take 'em!
+2292|{n02}: Amazing!!
+2293|{n03}: Not bad, you hack!
+2294|{n01}: Hm...! Here it comes! The big boss!
+2295|{n01}: We did iiit!
+2296|{n03}: Whew!
+2297|Ken: Whew! We did it!
+2298|Oh! The sky's clear!!
+2299|We beat the monsters!
+2300|Now... we can make it through the winter!
+2301|We're awesome!!
+2302|Clark: Everyone... thank you so much.{p}We'd like to do something to thank you, but there's little we can do...
+2303|{n02}: We came here looking for a way to cross to the continent.{p}Do you know of any way?
+2304|Clark: What! The continent!? Hmm... It's not impossible, but...
+2305|{n01}: Really!?{p}What is it...?
+2306|Clark: Mm. This isn't the place for it, so please come inside.
+2307|Clark: It was a long time ago, but drift ice from the continent once reached Cape Rebun in the north.{p}If you were to use that, perhaps...
+2308|Ken: That's awesome!! Crossing the sea on drift ice...{p}That's the most rock 'n' roll idea ever!!
+2309|Clark: Since the aliens came, no one has been able to cross to the continent.{p}We don't know what's become of it, either.{p}Please be very careful.
+2310|Welcome to Snow Village!{w30} Please enjoy the snow festival.
+2311|Yay, yay! It's the snow festival!!
+2312|Isn't the snow festival great?{p}It makes you forget about the aliens.
+2313|That's strange...{w40} I don't remember making one like this.
+2314|Whatever happens to Japan, we can't give up the snow festival.{p}A carnival isn't something you take part in, it's something you live in.
+2315|Maaail! It's the mailman, delivering anywhere in Japan.{p}Pant,{w30} pant,{w30} pant...{w30} You wouldn't happen to be {n19}, would you?{p}Whew.{w40} I finally found you.{w10} Here, it's express mail!
+2316|(You got a letter.{w60} ...It's from Dan Kichi!)
+2317|That was the mailman who never shows his hard work.{w30} See yaaa!
+2318|({n19} read the letter.){p}"{n19}, how are you? For tomorrow's sake, Number 2.{w50} It's the 'Wild Slash'.{p}You can slash an enemy many times in one go.{p}Keep your arms tight... and slash fast!{p}...Slash!{p}...Slash!"
+2319|(You learned "Wild Slash"!)
+2320|Welcome. We rent rooms for 500G a night. Will you be staying?
+2321|Come again.
+2322|How about a drink with a Snow Village delicacy, crab miso?
+2323|We Hokkaido folk only drink milk. I have milk after meals instead of tea, too!
+2324|The small peninsula in the north is called Cape Rebun.{p}It's completely covered in ice, and it's very beautiful.{p}But lately, strange voices have been heard from deep inside,{p}so we try to keep everyone away from it.
+2325|Ahhh...{p}I wish I could soak in a hot spring...
+2326|Huh!?{p}A hot spring?{p}It's far to the east of here, over toward Shiretoko.{p}There are trees planted as a landmark{w20}.{w20}.{w20}.{p}I wonder if it's still there...{p}Now that I think of it, I believe it was mixed bathing...{p}When we were young, Grandma and I had some naughty fun in that hot spring!!
+2327|Grandpa and I often went to the snowscape hot spring in the old days.
+2328|It was a long{w180} time ago.
+2329|Welcome! Please stay the night!
+2330|Ah! It's you!{p}You saved me beneath Izumo Shrine.{p}Thank you for that time!{p}Please take this as thanks!
+2331|To be saved by you again...{w30} Could it be fate!?{w20} Tee hee!
+2332|"A Request from the Hotel/ To students on school trips: please be quiet at night!!"
+2333|I haven't gone in three days...
+2334|What Japan needs most right now is Bless and us.
+2335|My big sister works in Neo Kobe.{p}She has a naughty secret.
+2336|Hey, which do you like better, nurses or stewardesses?
+2337|Stewardesses
+2338|Nurses
+2339|I like both
+2340|Ahh, I want to give someone a shoooot!
+2341|Ahh, I want someone to give me a shoooot!
+2342|Everyone, have some pride as nursing students and be quieeet!
+2343|Welcome! This is a souvenir shop. What'll it be?
+2344|Now then, the blizzard's cleared up, so it's business, business! Will you buy some weapons?
+2345|Everyone's counting on you. I'll give you a good deal. Will you buy something?
+2348|Waaah!!
+2349|There it iiis!!
+2350|{n01}: What the?
+2351|{n03}: How rude!
+2352|{n02}: I wonder if something happened...
+2353|Ken: You idiooots!! They're human, and they're my buddies!
+2354|Ken: Long time no see, {n19}, {n01}! Remember me?
+2355|That's right! I'm the great musician and eternal rock 'n' roller...{p}Ken, from Neo Kobe!
+2356|You're so cold!! Listen, I'll only say this once!{p}I'm the great musician and eternal rock 'n' roller...{p}Ken, from Neo Kobe!
+2357|{n03}: So what's a hack musician doing in a place like this?
+2358|Ken: What was that, you cow-chested girl!?{p}Got a problem with my music!?
+2359|{n03}: ...Do you want to die?{w60} If so, just come out and say it.
+2360|{n02}: {n03}!{p}I'm sorry, Ken. {n03} doesn't mean any harm.
+2361|Ken: Huh? Oh, no, no.{w30} Ha{w30} ha{w30} ha.{p}A genius is never understood in his own time. I don't mind one bit, miss.
+2362|{n01}: ...When you're done with your comedy act, I'd like someone to tell me what's going on here.
+2363|Let me tell you about that.
+2364|Clark: ...My name is Clark, and I'm the head of this Snow Village.{p}I apologize for the villagers' rudeness...
+2365|{n02}: What in the world is going on?{p}It looks like a peaceful village that hasn't suffered much from the aliens...
+2366|Clark: It's true that this village has few people, so the aliens never attacked us directly.{p}But for the past few years, at this time of year, blizzard monsters have come out of nowhere and attacked the village.{p}We'd like to drive them off, but we're no match for them...{w30} So at this time of year, everyone locks their doors and stays inside.
+2367|Ken: I got to this village a few days ago, too.{p}When I heard, I tried to do something about it, but everyone's scared stiff. It's hopeless.
+2368|{n03}: Aliens can turn what humans fear into monsters.{p}The more scared you are, the stronger the monsters that appear.
+2369|Clark: So that's how it is... Our own weakness was making us suffer.{p}...But even so, there's nothing we can do about it...
+2370|Ken: Argh! You're pathetic, old man!{p}What it comes down to is, we can do it with guts!{p}Right, cow-chest!?
+2371|{n03}: ...That's some good thinking for a hack with no brains.
+2372|Ken: What was thaaat!?
+2373|Clark!
+2374|Th... They're back again!!
+2375|Clark: What!? Has everyone in the village taken shelter?
+2376|Yeah. But there are so many this time... We might be done for...
+2377|Ken: Don't be stupid!!
+2378|Ken: Hey, Clark, old man!{p}Get everyone in the village together here, right now!!
+2379|Clark: Wh... What are you going to do!?

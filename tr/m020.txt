@@ -1,0 +1,216 @@
+5970|You're fighting the aliens? Why would you do such a thing?{p}They're our new friends!
+5971|You're fighting the aliens? Go on, fight away!
+5972|When I'm in this Angel Land, I get all bouncy.{p}Yeahhh!
+5973|All that bounciness just sort of fizzled out.
+5974|Miss Alice is in an important meeting right now.{p}If you have business with her, please come back later.
+5975|Are you here for the audition?{p}...Hm, I thought we weren't taking any more people...{p}Well, please come in.
+5976|You're the ones who were in the audition.{p}I've been told about you.{p}Please come in.
+5977|We've been waiting for you. Please come in.
+5978|Welcome.{p}We've just reopened as an adult theater!{p}It's 100G. Want to see the show?
+5979|Oh my, you don't have enough money. Too bad. And it's so naughty, too!
+5980|Oh, I see. That's too bad. It's really something...
+5981|Thank you! Party of four, right this waaay!
+5982|{n02}: {n19}! You're the worst!
+5983|Then party of three, right this waaay!
+5984|{n04}: I, too, shall decline. It would hinder my training.
+5985|{n01}: {n19}, I'm going in no matter what!
+5986|Then party of two, right this waaay!
+5987|Now, the incredible naughty show is about to begin!
+5988|{n02}: ...The worst!
+5989|{n04}: Form is emptiness, form is emptiness...
+5990|Welcome! This is the top floor, the Angel Theater.{p}Please enjoy yourself.
+5991|Welcome! This is the top floor, the Angel Theater.{p}We're closed right now.
+5992|Welcome! This is the top floor, the Angel Theater.{p}We've reopened as an adult theater! Please enjoy yourself.
+5993|The dressing rooms are back here.{p}Authorized personnel only, please.
+5994|You're {n19}, right? I've been told about you.{p}Please go on in.
+5995|Please go on in.
+5996|The audition is over.{p}...Ah!? Oh, it's you.{p}The director, Mr. J. McCoy, was looking for you.
+5997|Whew, what a mess.{p}The alien attacks will just get worse from now on.
+5998|This is stage left.{p}If you're auditioning, get the rundown from the assistant director and go around to stage right!
+5999|The audition's over.{p}This area is off limits.
+6000|This is stage right.{p}If you're auditioning, go and get the rundown from the assistant director!{p}Huh? The assistant director should be in the room at the end over there!
+6001|You're {n19}, right? I've been told about you.{p}Now, go on in.
+6002|Assistant Director: Hm? Who are you? You're here for the audition?{p}I see. Then allow me to explain.{p}What would you like to know?
+6003|About the story/Advice for the audition/Enter the audition/Quit
+6004|Let me know if you ever feel like it.
+6005|It's in praise of the Chief and the President, who safely held the signing ceremony in spite of vicious terrorists.{p}The Chief and the President will be appearing as themselves, so you'll be trying out for the terrorists.{p}Yes, those famous four terrorists.{p}...Come to think of it, you have the same names... Are they stage names? You're really into it...
+6006|Is there anything else you'd like to know?
+6007|This time, we'll look at how you carry yourselves on stage.{p}Also, this is a play to celebrate the signing ceremony, so we'll be checking your characters, too.{p}Well, as long as you don't get too deep into your roles and use common sense, you'll be fine.
+6008|That's too bad.{p}Let me know if you ever feel like it.
+6009|Assistant Director: Then please do your best. Go on stage from stage right.
+6010|Assistant Director: Congratulations!{p}The director and the owner will tell you about the third round themselves, so go to the owner's room.{p}I wish you luck!
+6011|Assistant Director: What play should we do next...?
+6012|Then I'll need 1000G as your audition fee. Is that all right?
+6013|Then please do your best. Go on stage from stage right.
+6014|It seems you don't have enough money...
+6015|Assistant Director: Ohh, too bad.{p}But the roles haven't been decided yet.{p}You can try as many times as you like.{p}So let me know when you feel like trying again!
+6016|Assistant Director: Congratulations!{p}You've passed the second round!{p}The director and the owner will tell you about the third round themselves, so go to the owner's room.{p}I wish you luck!
+6017|Laaaaaaa!!
+6018|......{p}......{p}......{p}......{w60}Yup.
+6019|......{p}......{p}......{p}......{w60}Hiya!!
+6020|......{p}......{p}......{p}......(mmph){w60} Yes.
+6021|......{p}......{p}......{p}......{w60}Huh?
+6022|Hello!{p}......{p}......{p}......Bye now!
+6023|Producer: What are we doing? Rehearsing our next play.{p}There are five men in it, so it's so hot, so hot...
+6024|Oh, are you a fan of mine?
+6025|Thanks! Then I'll tell you something good.{p}This audition is something our owner, Alice, suddenly came up with a month ago.{p}Deep down, everyone was against it, but we can't go against the owner.{p}But why would she want to use amateurs...?
+6026|Argh! Get out!{p}An actress is delicate before a performance!
+6027|My role is the poor alien girl who gets killed by {n01}...{p}You could say it's the second lead!
+6028|Ohhh, I'm so nervous!
+6029|Even if I fail this audition, there's always the next one!{p}I won't give up! Not me!
+6030|Huh!?{p}Me?{p}I'm going for the role of {n04}, of course.{p}Well? How do I look!?
+6031|What!? You passed the second round!? Then what was all my preparation for...?
+6032|Ahhhh!{p}All right, I'm in good shape.{p}Huh!? You're auditioning, too?{p}...I see. But I won't lose.
+6033|You passed the second round...? Not bad.{p}But the really hard one is the third round.{p}I won't lose.
+6034|Well, well, let's see if I can bloom once more.
+6036|J. McCoy: Oh! Well done! We've seen what you can do.{p}You've got the roles of the four villains!{p}...Huh? The owner? She went out saying she had some business, and she hasn't come back...{p}Anyway, we don't have much time before the performance.{p}Hurry and head for New York.
+6037|(You got the Theater ID!)
+6038|J. McCoy: With that, you should be able to get into the UN Building.{p}I'll come later, so hurry and head for New York!
+6039|J. McCoy: Oh, it's you!{p}I watched your audition.{p}You look quite good on stage! So, now for the third round. This time, I want to test your stamina.{p}In acting, the body is everything!
+6040|Alice: Northeast of here, there's a meteorite.{p}I want you to go there and bring something back for me.
+6041|{n02}: Something?
+6042|Alice: Something very important that this play can't do without.{p}You'll know when you get there.{p}If you get it and come back safely, you pass.
+6043|J. McCoy: It may sound a little difficult, but don't worry.{p}No aliens or monsters appear in that meteorite anymore.
+6044|Alice: The success of this play depends on how well you villains do.{p}I'm counting on you.
+6045|J. McCoy: To get to the meteorite, you'll need to leave from the west side of the town.{p}I'll let the guards know.{p}Oh, that's right. You must be tired today. Get some rest at the hotel.{p}No, no, it's on us!{p}Now, do your best!
+6046|J. McCoy: ...That's all of them, Miss Alice.{p}Were there any who caught your eye?
+6047|Alice: They're nothing special.{p}I want actors who can play those four savages.{p}Half-hearted won't do.
+6048|J. McCoy: Even if you say so... Hm?
+6049|J. McCoy: Who are you people...? What? The audition?{p}Sorry, we aren't taking any more...
+6050|Alice: Wait!
+6051|Alice: I don't mind. Line up for me!
+6052|Alice: Oh! You look just like those four!{p}Very well. I'll let you take part.
+6053|J. McCoy: Then get some advice from the assistant director in the dressing rooms.
+6054|Alice: ...You do look like them.{p}Oh, well. Do a good job.
+6055|Alice: The meteorite is northeast of here.{p}I want you to go there and bring something back for me.{p}...Yes, something very important that this play can't do without...
+6056|J. McCoy: What? Miss Alice is an alien? Wahahaha!{p}What a dull, tired old plot. You're not cut out to be writers.{p}Anyway, hurry and head for New York!
+6057|J. McCoy: What? Miss Alice is an alien? Wahahaha!{p}What a dull, tired old plot. You're not cut out to be writers.{p}{w60}Huh{w30}.{w20}.{w20}.{w30}? Seriously?{p}I'm so glad I wasn't killed!
+6058|J. McCoy: For now, get some rest at the hotel tonight.{p}You should leave tomorrow.
+6059|J. McCoy: Good luck!
+6060|J. McCoy: What? Miss Alice is an alien? Wahahaha!{p}What a dull, tired old plot. You're not cut out to be writers.{p}{w80}Huh{w40}{w20}.{w20}.{w20}.{w60}? Seriously?{p}I'm so glad I wasn't killed!
+6062|And nooow, here's the last group. Please come out!
+6063|Assistant Director: Entry number 7. Your name is... {n19}!?{p}...Stage names and costumes, too? You've really gone all out...{p}Now, judges, please begin!
+6064|First, a question for {n01}.
+6065|Next, a question for {n19}.
+6066|Next, a question for {n02}.
+6067|Next, a question for {n04}.
+6068|Are you confident you can play the role of {n04} perfectly?
+6069|I see. That's too bad.
+6070|Now, the judging!
+6071|This play is wonderful, isn't it?
+6072|Oh my, thank you so much.{p}This, too, is thanks to the peace treaty with the aliens, isn't it?
+6073|Yes. Peace is best.{p}Now, the last question.{p}Well, a lot of things happened, but you can forgive the aliens, can't you?
+6074|Exactly! Hate the sin, not the alien!
+6075|Hahaha!{p}You don't have to stay in character that much!
+6076|Oh dear, what a difficult person.
+6077|That's really too bad.
+6078|You'll be playing the evil and heartless {n19}...{p}You have no objections, do you?
+6079|I see!{p}Don't you feel sorry for the aliens he killed?
+6080|Yes. They're victims, too.{p}Now, the last question.{p}The people who were killed by the aliens had it coming, didn't they?
+6081|They did, didn't they? There's no way they could have won!
+6082|Oh! That angry face just now! It's just like the real thing!{p}What an actor!
+6083|What a cold person.
+6084|This peace treaty will bring peace to the world, won't it?
+6085|Of course it will!{p}Don't you want to share this happiness with the aliens, too?
+6086|You do, don't you? They're our new friends, after all.{p}Now, the last question.{p}Are aliens cool?
+6087|I knew it!!
+6088|You've got no taste.
+6089|How narrow-minded.
+6090|Wonderful!{p}Now, what is {n04}'s character in a word?
+6091|A virtuous monk/A fallen monk who lives for desire/I don't know
+6092|No, no!{p}Choose again!
+6093|Hmmm. You haven't prepared for your role.
+6094|Hmm, hmm. I see...{p}Now, the last question.{p}Do you think aliens can go to heaven when they die?
+6095|Yes! Aliens are alive, too! They're our friends!
+6096|Oh dear...
+6097|That's just out of the question!
+6098|Stage Manager: Whew. Auditions aren't easy, either. Hm? Who are you?
+6099|I want to audition!/I want to see the audition!/Never mind
+6100|Oh, I see.
+6101|Then go and have an interview with the owner and the director!{p}Well, call it the first round!
+6102|Then you can sit there and watch.
+6103|Audition Start
+6104|Stage Manager: You there! Lower those lights more!
+6105|Stage Manager: We don't have time! Don't dawdle! ...Hm?
+6106|Who are you...?{p}Do you want to audition?{p}Then wait a little longer. We haven't finished setting up the stage yet.
+6107|Who are you...?{p}Do you want to audition?{p}Then first go and have an interview with the owner.{p}She's in the owner's room on the 3rd floor.{p}Well, call it the first round!
+6108|Hm? You are...{p}Are you in the audition?{p}Then go around to the dressing rooms.{p}The staff will explain everything there. ...Good luck!
+6109|Hm? You are...{p}You're taking the third round, right?{p}If you pass that, the roles are yours.{p}Good luck!
+6110|What are you doing!?{p}The smoke's too thin!
+6111|I wish it would hurry up and start.
+6112|Watching auditions is what I enjoy most.
+6113|That last girl was no good... She was so timid.{p}Isn't there anyone who just, you know... Bam! Shines?
+6114|If you get into this troupe, your road to stardom is as good as guaranteed!{p}That's why everyone's so serious!
+6115|The newcomer you had your eye on becomes a big star...{p}That's how a true connoisseur enjoys it!
+6116|This is exciting! I wonder who's next!
+6117|Hurry up and staaart!
+6118|Shhh!!! Quiet!!
+6119|The theater isn't your living room.{p}No talking, of course, and watch out for your cell phones and pagers, too!{p}It's good manners!
+6120|(There's a notice here.){p}(The audition is over. Please wait a while until our next performance.)
+6121|{n04}: Is that...?
+6122|{n02}: Alice!? What are you doing here...?
+6123|Alice: ...I've been waiting for you.
+6124|Alice: At last, you've fallen into our hands...
+6125|{n04}: What do you mean?
+6126|Alice: I've been waiting all this time.{p}For you to come this far...{p}To avenge the many brothers you've killed...{p}And to keep you out of the great Lord Catastrophe's way...
+6127|{n02}: Who... are you!?
+6128|Ariadne: There's no escape now.{p}Give up...
+6129|{n01}: So it was all a lie to lure us in!?{p}The audition, and "something the play can't do without", too!?
+6130|Ariadne: I merely made use of it.{p}You humans are such fools. You never even noticed I'd taken that woman's place.{p}Besides, I haven't told a single lie...
+6131|{n04}: What!?
+6132|Ariadne: Isn't it all ready for you right here...?{p}The "ending" that a play can't do without... The ending of your deaths!{p}Now, this is your final stage!
+6133|Ariadne: Heh heh heh... It's too... late...{p}For New York, and the world, and mankind! ...And for you, too!{p}Awaken! My servants!
+6134|(An eerie presence began to fill the meteorite...)
+6135|{n04}: Wh... What is this...?
+6136|{n02}: I feel so many enemies!
+6137|Ariadne: Now... can you escape...? You're up against my elite troops.{p}...Heh heh heh...{w30} Hahahahahaha!
+6138|{n01}: Damn it! I thought it was strange that there were no aliens in the meteorite!
+6139|{n04}: {n19}, let us hurry! I do not know the details, but...{p}it is clear now that they are plotting something at the signing ceremony.
+6140|{n02}: For now, getting out of this meteorite comes first...
+6141|(This seems to be a place of rest in the Alaska Meteorite...){p}(Will you rest?)
+6142|({n19} found a Mangosteen Gun!)
+6143|Linda: Wait!
+6144|Linda: If we don't hurry, the signing ceremony will start!!
+6145|{n01}: Wait!
+6146|{n01}: If we don't hurry, the signing ceremony will start!!
+6147|(Something is written on the ground...{p}It reads "1".)
+6148|All clear today, toooo!
+6150|Elite Guard: Chief Lennon told us to kill you on sight.
+6151|{n02}: No!
+6152|{n01}: Wake up! There's no way the aliens will keep their promise!
+6153|Bless Member: You're the ones disturbing the peace.{p}...{w16}Now you die.
+6154|Linda: Whew. I made it just in time.{p}...Don't worry, it's a tranquilizer gun. They're all just asleep...
+6155|{n02}: Linda! You're safe!
+6156|Linda: Yes, somehow.{p}But I couldn't get into the UN Building, and I didn't know what to do.{p}Then you made that commotion, and there were fewer guards...
+6157|{n01}: ...You'd better go home, quickly.
+6158|Linda: When you suddenly gave your name, {n01}, my heart was pounding!{p}You're so manly, {n01}.
+6159|Linda: Now, the signing ceremony is upstairs!{p}Please let me show you the way!
+6160|...I don't really want to kill you...
+6161|Forgive me...
+6162|...I was just following orders...
+6164|(You got the Cell Key!)
+6165|(You used the Cell Key!)
+6166|Professor Orangiset: Oh! It's you! Have you come to save us?
+6167|Orangiset: I see!{p}...But we'd only slow you down if we came along.
+6168|Orangiset: That's right...{p}You have something you must do.
+6169|Besides, right now, stopping the signing ceremony comes first!{p}It seems the aliens are thinking of something terrible.{p}Ask the Vice-Chief for the details.
+6170|Orangiset: Right now, stopping the signing ceremony comes first!{p}It seems the aliens are thinking of something terrible.{p}Ask the Vice-Chief for the details.
+6171|Orangiset: You heard him.{p}Good luck!{p}Oh, that's right. The great hall where the signing ceremony is being held is sealed with an electronic lock.{p}To open it, you have to enter a code.{p}I believe the code is the year Columbus discovered America!{p}We'd only slow you down if we came along.{p}I'm sorry, but I leave the rest to you!
+6172|Orangiset: Hm? What's wrong?{p}The code is the year Columbus discovered America. Don't you know it?
+6173|Hahahahaha... Nice American joke!{p}I leave the rest to you!
+6174|...Come to think of it, I heard there are hints for the code in this building...{p}But you won't need them.{p}I leave the rest to you!
+6175|Vice-Chief McCartney: Oh! So you're those four! I'm McCartney, Vice-Chief of NY Bless.
+6176|{n01}: You're safe! Vice-Chief!
+6177|Vice-Chief McCartney: Mm. I'm all right.{p}But never mind that. The signing ceremony! The aliens have set one condition for this treaty.
+6178|{n04}: A condition?
+6179|Vice-Chief McCartney: They want to perform a certain examination on all the women, not only of Bless, but of the whole world.
+6180|{n02}: An examination?
+6181|Vice-Chief McCartney: I don't know what it's for.{p}I don't know how they'll do it, either.{p}But they say that condition is absolute.
+6182|{n04}: That is suspicious...{p}The aliens have been kidnapping young women all over the world.{p}If what you just said is true, what are they plotting...?
+6183|Vice-Chief McCartney: In the end, I never got to talk with Chief Lennon, either...{p}There's not a moment to lose. You must stop the signing ceremony!{w20} I'm counting on you!
+6184|Vice-Chief McCartney: There's not a moment to lose. You must stop the signing ceremony!{p}But we'd only get in your way if we came along.{p}I'm sorry, but I'm counting on you!
+6185|And...{w20} please take good care of my daugh... of Linda.
+6186|Vice-Chief McCartney: Wait a minute! Miss Linda!
+6187|Linda: Yes?
+6188|Vice-Chief McCartney: Um...{w30} Er... Surely you don't have to go with them, do you?
+6189|Linda: Why not?{p}I just thought that as a member of New York Bless, I could be of some help to them.

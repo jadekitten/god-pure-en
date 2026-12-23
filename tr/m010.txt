@@ -1,0 +1,410 @@
+3420|I see... Poor child, but it can't be helped...
+3421|Whew, what a relief, what a relief!
+3422|Thank you!
+3423|(You gave him the Vodka!)
+3424|(The doctor gave the boy a few drops of vodka...)
+3425|Huh...? I...
+3426|All right, you're fine now! Kid, your grandpa's waiting for you outside the room.
+3427|Okay! Thank you!
+3428|Thank you guys, too!
+3429|Grandpa!
+3430|Oh! You're awake! I'm so glad. I'm so very glad!
+3431|The doctor's hands are full, so I'll look after you instead.{p}Does it hurt anywhere?
+3432|You don't have enough money.
+3433|My grandchild won't wake up... What in the world should I do...?
+3434|I don't know who you are, but thank you so much.{p}I'll never forget your kindness as long as I live.
+3435|Oh, that's right.{p}It's not much of a thank-you, but please take this.
+3436|(You got a Khorosho Bun!)
+3437|I'll give you more when I make another batch.
+3438|Thank you so very much.
+3439|I'm totally fine! Vrooooom!
+3440|The back is buried in snow.{p}It's dangerous, so you'd better not go near it.
+3441|(The back is buried in snow, so it looks like you can't go any further.)
+3442|I know it's a bad time, but... how about a souvenir to remember the Trans-Siberian Railway crash by, da?
+3443|Ugh... My head's spinning.{p}At times like this, a drink of vodka would clear my head...
+3444|{n04}: ...It seems everyone is safe...
+3445|{n02}: ...What...{w30} happened to us...?
+3446|{n04}: For now, let us go outside...
+3447|(Will you rest in this room?)
+3448|(Then will you at least write in your diary?)
+3449|What a disaster! You're telling me I have to wait again, here!?
+3450|It doesn't look like we'll make it to Moscow.
+3451|To get to Moscow, you have to go through the valley back there and head west.{p}But there are so many aliens, it's impossible for an ordinary person.{p}All we can do is wait here for help.
+3452|Whew! I'm amazed we survived!
+3453|Damn it! We came all this way! Just you watch! I'll get to Moscow, no matter what!
+3454|I want to see my daddy, now!
+3455|What do I do!? What do I do!!? The tracks... The tracks...
+3456|A little while ago, that kid Ivan was lying collapsed outside the station.{p}Mr. Varenkof saved him.
+3457|I wonder where that Ivan went...
+3458|You mustn't play with him!{p}Do you want to know why?
+3459|He's not human!{p}Everybody knows it!!
+3460|You really should know.{p}He's not human.
+3461|He's gone.{p}He's not human, so he shouldn't be here, right?
+3462|There's a weird kid in this station!
+3463|You guys mustn't play with that kid!{p}That's what my mama said!
+3464|Hey, mister.{p}Should I have been nice to that kid Ivan?
+3465|You're telling me to be friends with an alien!?
+3466|Yeah, he's an alien, after all.
+3467|I think things would work out if we could go east...{p}But the tracks have been destroyed...
+3468|My children were supposed to come on the next train...{p}But just the other day, an alien attack destroyed the only track that was left.{p}I wonder if the train is all right...
+3469|Now I can live with my children again.{p}As long as parent and child can be together, you're happy in any age.
+3470|To the northwest of here is this country's shelter...{p}But they won't let poor folks like us in...
+3471|Vanya? Hmm...{w40}{p}I've heard that name somewhere...{p}Now, where was it?
+3472|Is that so?{p}So you're on a journey...{p}It must be nice to be young.
+3473|Ouch, that's hot!
+3474|Ever since the trains stopped coming, business has been terrible...{p}Huh? A customer!?
+3475|They say it's really warm in the shelter, and there's food, too!{p}...I'm so jealous.
+3476|...This is Moscow Station on the Trans-Siberian Railway.{p}Everyone fled here, hoping for something from this country, but...
+3477|A while ago, an American who came on a handcar ran out of here like crazy, da.{p}He said he was heading west.
+3478|What!?{p}Someone who can fix the shelter's main system?{p}There's nobody like that here!
+3479|What!?{p}Mr. Varenkof left.{p}I don't know where he went.
+3480|Hmm, your friend looks a lot like an American who came here on a handcar a while back...
+3481|We finally fixed the tracks and finally got the trains running, and the aliens wrecked them again...{p}I can't take it anymore.
+3482|Vanya? That master thief? There's no way he'd be in a place like this!
+3483|I hear Mr. Varenkof left!{p}I wonder if something bad happened to him...
+3484|I'll rent you a tent for 300G a night. Will you be staying?
+3485|You don't have enough money.
+3486|Then will you sneak in some diary writing?
+3487|Come again anytime!
+3488|The last track's been destroyed too, and there's no hope of it being repaired...
+3489|Did you meet the man outside?
+3490|His name's Varenkof. He's a bit odd,{p}but I hear he's very skilled.{p}Huh!?{w60} At what?{p}Well, that I don't know.
+3491|He wandered into this station a long time ago...{p}Maybe he's already gone.
+3492|I hear Mr. Varenkof is gone.{p}To leave town in times like these, something very serious must have happened.
+3493|The Trans-Siberian Railway platform is in the back, but...{p}it's of no use at all now.
+3494|Vanya? I don't know... I've heard of a Varenkof, though...
+3495|I was supposed to see him for the first time in three years...{p}I wonder what happened...
+3496|I finally got to see him after three years...{p}How much he must have gone through to come and see me.
+3497|Natasha!{p}I missed you......
+3498|Ah!?{p}It's you guys...{p}Thank you. Thanks to you, we finally got to see Daddy!
+3499|Daddy...
+3500|Even if we can't get into the shelter, we're still better off.{p}There's someone who can't even get into this station.
+3501|I came all this way believing in something...{p}...I wonder if these tracks still lead to my hometown...
+3502|Did you see the strange child outside?
+3503|...As you can see, that child is different from normal children...{p}Everyone finds him creepy and stays away, but Mr. Varenkof alone seems to be kind to him.{p}He's a good man.
+3504|That child isn't a normal child.{p}...No, he may not even be human.{p}I'm so, so scared...
+3505|That child left... He said, "I'm not human, so..."{p}But what could we have done...?
+3506|My grandchild was killed by aliens...{p}Why does that child alone get to...?
+3507|This is where Moscow... used to be.{p}There's not a trace of it left now.
+3508|Oh, how unusual.{p}Travelers?{p}This is Moscow Station.
+3509|Europe!{p}If I can just get to Europe, things will work out!!
+3510|In times like these... I'm sure it's the same wherever you go.
+3511|Ivan: I look a little different from other kids...
+3512|Ivan: I wonder why they pick on me...
+3513|Tell him what you know/Keep quiet
+3514|But I believe I'll make friends someday, I'm sure of it...!
+3515|...Huh!? I'm not human...?
+3516|Ivan: Why do they pick on me...?
+3517|Ivan: ......
+3518|Hey, will you guys be my friends?
+3519|Thank you...{w30} But you'd better not be friends with me.
+3520|I'm sorry for being selfish{w20}.{w20}.{w20}.
+3521|Ivan: Why do{p}they pick on me...?
+3522|Ivan: Mister...{p}See you later!
+3523|Ivan: Mister is gone, too...
+3524|Varenkof: ...What do you want? Please leave.{p}That child? That child left.{p}He said he shouldn't be here...
+3525|Varenkof: ...When I look at him, I feel like I'm seeing my old self.
+3526|Varenkof: ...Please leave.
+3527|Varenkof: You again? It's no use, no matter how many times you come.
+3528|({n19} passed on Grandpa Hide-and-Seek's words.)
+3529|Varenkof: ......
+3530|Varenkof: ...You have the wrong person.
+3531|Varenkof: ...What do you want? Please leave.
+3535|{n02}: Um...
+3536|Varenkof: ......
+3537|{n02}: Could it be... that you're Vanya...?
+3538|What do you want? ...Vanya? You're mistaken. My name is Varenkof.
+3539|{n02}: Please. The shelter's system has been destroyed...{p}It's dangerous to leave it like this!{p}Won't you repair it? Please!
+3540|Varenkof: You have the wrong person. I don't know any Vanya.
+3541|({n02} held the hand of the man called Varenkof...)
+3542|{n02}: ...It's no use. I can't read your heart.{p}The barrier of sadness is so strong, I can't read your heart...
+3543|({n02} conveyed her own feelings to Varenkof's heart.)
+3544|{n02}: ...{w5}Our friend's...{w16} love was killed... He went west...{w30} So we have to...{w20} hurry...{w20} and go after him...
+3545|Varenkof: ...{w30}I'm not Vanya.
+3546|{n04}: You have wonderful knowledge and skill, do you not?{p}Please, help the people of the shelter.
+3552|Hey, you! Look over here!
+3553|Nyah nyah! Nyah nyah! Funny face!
+3554|I hear you don't remember anything!
+3555|Nyah nyah!!
+3556|Ivan: ......
+3557|Hey!
+3558|Varenkof: What are you doing!? You brats!
+3559|Uh-oh! Ruuun!
+3560|Varenkof: Ivan...
+3561|Ivan: ...I'm okay, mister. I don't mind at all!
+3564|Please wait!
+3565|{n02}: Vanya!{w20} ...No, Mr. Varenkof!
+3566|Varenkof: ...{w10}I'll see if I can repair it...
+3567|{n02}: Then you'll come to the shelter with us?
+3568|Varenkof: ...Yes.{p}{w30}I'm not Vanya, but I'll try.
+3569|(Varenkof has agreed to come with you!)
+3570|This is the shelter, the pride of Moscow!{p}It's absolutely safe inside, but you need an ID card proving you're a citizen of Moscow!{p}Do you have one?
+3571|Don't lie to me!
+3572|I thought as much!
+3573|Well, all right.{p}If you pay a special fee of 2000G, I might let you in.{w30} How about it?
+3574|(You paid 2000G!)
+3575|Mm. Now go on in!
+3576|You don't have enough money! You pauper!
+3577|Then come back another time!
+3578|This is the Moscow Shelter. Only specially chosen citizens can enter!
+3579|You're {n19}, aren't you? The president told us about you. Please go through.
+3580|A system error!? Is there anyone who can fix that...?
+3581|...Hm? ...That man, could he be...?
+3582|Is it really all right to let a villain like that open it?
+3583|Please go through!
+3584|Maaail! It's the mailman, delivering anywhere in the world.{p}{w25}Pant{w25}, pant{w25}, pant... You're {n19}, right? Whew! I finally found you.{p}Here, it's express mail.
+3585|(You got a letter. ...{w10}It's from Dan Kichi!)
+3586|That was the mailman who never shows his hard work. See yaaa!
+3587|({n19} read the letter.){p}"{n19}, how are you? For tomorrow's sake, Number 3. It's the 'X Counter Slash'.{p}It does massive damage to one enemy, but it hurts you, too... This is a good one!{p}Keep your arms tight... and slash like you're smashing it in! Slash! Slash!"
+3588|(You learned "X Counter Slash"!)
+3589|You're {n19}, aren't you? The president told us about you.{p}Please go through.
+3590|The system's out of control!? Somebody has to do something!{p}...But all the good engineers were killed by the aliens...
+3591|S... Somebody...{p}...has to... do... something...
+3592|The escape ducts are back here.{p}But I can't let anyone through without the president's permission!
+3593|Do you have money? Pay up, and we'll sell you any weapon you like.
+3594|Money! Money! Just pay the money, and I'll sell you all the armor you want!
+3595|If there's anything you want to know, you should go to the bar.{p}Everyone's drunk, so they'll tell you anything!
+3596|A system error... There's nothing an amateur can do about it!
+3597|......{w60}I'm cold...
+3598|Are we done for...?
+3599|I hear somebody fixed the system! Isn't that great!?
+3600|Everything costs money here, da.{p}...But it's not like I have anywhere else to go...
+3601|It's gotten really bad, da! ...But it's not like I have anywhere else to go...
+3602|...Is there... anywhere...{p}...else... to... go...?
+3603|I feel like it's getting colder and colder in here, da...{p}Achoo!
+3604|I'm glad it all turned out fine, da! It's not like I have anywhere else to go...
+3605|This is the shelter, the pride of Moscow.{p}The president says that as long as you're here, you're absolutely safe, whatever happens... but I wonder if it's true.
+3606|Ahh! I knew it! I always thought something like this would happen someday!
+3607|...{w30}...The shelter is...{w30}...{p}absolutely...{w30} sa...{w30}fe...{w30}...he{w20} said...
+3608|Vanya's that master thief from way back, right? To think we'd need his help...
+3609|This is the shelter, the pride of Moscow.{p}A shelter is a facility built to protect you from disasters and enemy attacks.{p}Well, it's safe for now.
+3610|Oh, you found me. All riiight!!{p}I'll go ask Grandpa Hide-and-Seek where to hide next!!
+3611|Russian President: Oh, I believe you were...{p}...{w15}The "Stone of Truth"? Yes, I have it.{p}If you pay me 500000G, I'll sell it to you.
+3612|{n04}: 500000G!
+3613|{n01}: Why, you!{p}This is for the sake of humanity!
+3614|{n02}: How awful!
+3615|Russian President: Whatever you say, it's 500000G.{p}Or else...
+3616|{n04}: Or?
+3617|Russian President: A priceless gift will also do.
+3618|{n02}: A priceless gift?
+3619|Russian President: That's right.{p}A gift so wonderful that no price can be put on it. Or 500000G.{p}It's one or the other.
+3620|Russian President: If you wish to speak with me, pay me 1000G.
+3621|(You paid 1000G!)
+3622|What is it? ...{w15}Yes, a man who looked American headed further west.{p}How? He used the latest escape system, the pride of our shelter.{p}I told him he couldn't, but he wouldn't listen...{p}Good grief, Americans are such a problem.{p}For another 1000G, I'll give you more information.
+3623|The one who attacked the Pokin Cabin?{p}I'm sure that must have been Crewel.{p}I hear his base is in Europe...{p}Now, if you want to go to Europe, I'll let you use the escape system for 1500G. What do you say?
+3624|(You paid 1500G!)
+3625|Are you sure? The aliens in Europe are fierce, you know.
+3626|Then please go to the escape system.{p}Go straight ahead from the shelter entrance and you'll find it.{p}Please feel free to use it.
+3627|I thought so.
+3628|I see.
+3629|That's too bad, but this is as far as it goes.
+3630|Then please leave. I'm a busy man.
+3631|Russian President: What should I do!?{p}We have to find someone who can fix the system...{w30} ...Vanya could...{p}Ah, ...n-no! Not him...
+3632|Russian President: {w20}...Vanya? D-Don't be absurd! I can't ask a villain like that!{p}And besides, isn't he already dead...?
+3633|Russian President: ...Oh, the person with you is...{p}No, excuse me. ...He looked a lot like someone I know...
+3634|Russian President: Oh, thank you so much. I'm grateful to you.{p}Huh? Vanya? You're mistaken.{p}A bad man like him would never do a good deed, would he?{p}Well, leaving that aside...{p}as thanks for saving us, please feel free to use anything in this city.{p}Thank you so very much.
+3635|Russian President: Oh! A word of advice: once you go to Europe, you can't come back by land, so keep that in mind.{p}Well then, have a good trip!
+3636|Russian President: Oh, it's you!{p}How's your journey going?
+3637|Russian President: 500000G... or a priceless gift...{p}Now, do you have it ready?
+3638|Russian President: Then, first of all, pay me 1000G.
+3639|Russian President: Hahaha! Please leave.
+3640|Russian President: Then I can't give you the "Stone of Truth".{p}Please leave.
+3641|Russian President: For the sake of the people of the world, is it?{p}Well, do your best.
+3642|Russian President: For the sake of the people of the world...{p}Perhaps there's something we can do, too.{p}Let's all do our best!
+3643|Russian President: What will you give me?
+3644|500000G/Giant Diamond/Declaration of Ideals/Quit
+3645|Russian President: Hahaha! No, I understand. I understand.{p}Please leave.
+3646|500000G/Giant Diamond/Quit
+3647|500000G/Declaration of Ideals/Quit
+3648|Russian President: It seems you couldn't find a priceless gift.{p}Then please give me 500000G.
+3649|Russian President: Good grief... Please leave.
+3650|(You paid 500000G!)
+3651|Russian President: Oh. I've received exactly 500000G.{p}Then here is the Stone of Truth.
+3652|(You got the Stone of Truth!)
+3653|Russian President: For the sake of all humanity, is it...?{p}Well, do your best.
+3654|Russian President: Oh! This is wonderful! This truly is a priceless gift!{p}Then here is the Stone of Truth.
+3655|Russian President: ...{w60}This is...{w30} from those days...
+3656|(The president read the "Declaration of Ideals".{p}A single tear rolled down his cheek...)
+3657|Russian President: ...I understand.{p}It's for the people of the world.
+3658|Russian President: For the sake of all humanity...{p}That takes me back.{p}Please do your best!
+3659|You don't have enough money. Come again.
+3660|I can't let you in without the president's permission!
+3661|The president told us about you. Please go through!
+3662|To enter here, please get the president's permission!
+3663|We've heard about you. Please go through!
+3664|Grandpa Hide-and-Seek?{p}I saw him in the bar a little while ago.
+3665|{n02}: {n19}! On the surface of the "Stone of Truth"...
+3666|{n04}: My! There's a picture of a bird carved on it!{p}This bird is...{w20} hmm...
+3667|Will you use the tent? It's 1000G a night.
+3668|Then will you sneak a look at your diary?
+3669|If you don't want to, that's fine.
+3670|So you paid a lot of money to get in here, too?{p}...Sure, it's better than outside, and the aliens don't seem to have attacked it yet...{p}...But I wonder if it's really safe.
+3671|Anybody, please do something!
+3672|If I don't keep moving, I get cold...
+3673|So you paid a lot of money to get in here, too?{p}You shouldn't have bothered...
+3674|Grandpa Hide-and-Seek: Oh! You found me!{p}You're pretty good!
+3675|You don't have enough money...
+3676|Oh! You're something, to have found me. My name's Grandpa Hide-and-Seek.{p}Give me 500G and I'll tell you something good.
+3677|(You paid 500G!)
+3678|If you play hide-and-seek in this town, behind the stove is a good spot.{p}Give me another 500G and I'll tell you something even better.
+3679|To tell the truth, I just love money. That's all.
+3680|You're a sharp one.
+3681|Cheapskate.
+3682|Grandpa Hide-and-Seek: Huh? Someone who understands the system here?{p}...{w30}Vanya might be able to do something about it...
+3683|Oh! You're something, to have found me!
+3684|Grandpa Hide-and-Seek: Please take a message from me to Vanya.
+3685|I'm counting on you.
+3686|Grandpa Hide-and-Seek: {w40}.{w40}.{w40}.Vanya isn't anywhere.
+3687|({n02} held Grandpa Hide-and-Seek's hand.)
+3688|(Grandpa Hide-and-Seek's heart was healed a little...)
+3689|Grandpa Hide-and-Seek: ...Thank you.{p}As thanks, I'll teach you this skill I learned long ago.
+3690|({n02} learned Grand Lullaby!)
+3691|Grandpa Hide-and-Seek: ......
+3692|Tell him that Tarkovsky said, "Forgive me."{p}And, "Before I die, I want to drink with you just once more."
+3693|My child's playing hide-and-seek again.
+3694|I wonder why they play hide-and-seek. Is it because there's nothing else to play?
+3695|What!?{p}The system's out of control?{p}Hey! Can't you do something?
+3696|Maybe this is fate, too...{p}It'd be the same wherever I went...
+3697|When all's said and done, normal is best!
+3698|It may be safe, but how long will we have to live here...?
+3699|I'm going to do my best and be just like Grandpa Hide-and-Seek!{p}But how come Grandpa Hide-and-Seek is so good at hide-and-seek?
+3700|Do you want to hear{w60} about Grandpa Hide-and-Seek?
+3701|They say Grandpa Hide-and-Seek had a friend named Vanya.{p}But they say Grandpa Hide-and-Seek betrayed Vanya.{p}So Vanya got sad and went away.{p}Hey,{w10} what does "betray" mean?
+3702|You could at least listen to my story!
+3703|It's COOOLD!!
+3704|I hope Grandpa Hide-and-Seek cheers up...
+3705|My big brother's a hide-and-seek master! Do you want to know where he's hiding?
+3706|He said it's a secret place he learned about from Grandpa Hide-and-Seek!{p}Hey, did you find Grandpa Hide-and-Seek?
+3707|Wooow!
+3708|He says if you look carefully, you'll see him!
+3709|Oh. You're no fun.
+3710|See! My big brother was there, right?
+3711|It's been cold for a while now... Achoo!
+3712|Achoo!{p}Achoo!
+3713|It's finally warm again!
+3714|I came to this shelter because they said it was absolutely safe...{p}But they say that a long time ago, some thieves got all the way into the center!{p}...I wonder if it's all right.
+3715|I only just got here, and there's an accident like this!{p}It's a system error, right? Will it be all right?
+3716|Waaah...{p}...I only just got heeere!!
+3717|Anybody will do! Somebody do something!{p}It's so cold, I can't stand it...
+3718|Whew, now I can live here in peace...
+3719|The president is in here. As a rule, he doesn't see people without an appointment.
+3720|The president... is... in here...
+3721|To speak with the president, please pay me, his assistant, 100G.
+3722|To speak with the president, no matter when, please pay me, his assistant, 100G.
+3723|To...{w30} speak with...{w30} the{w20} president,{w20} no{w30} matter{p}when,{w30} please{w20} pay{w20} me,{w20} his{w20} assis{w20}tant,{p}100{w20}...{w20}G.
+3724|(You paid 100G!)
+3725|Please go ahead.
+3726|You don't have enough money. Come again.
+3727|Please leave.
+3728|Grandpa Hide-and-Seek: Huh...{w20} There's someone...{w20} at Moscow Station...?{p}{w30}What did he look like?{p}...{w5}I see...{w10} It's Vanya.{p}...{w20}Please. Would you give Vanya a message?{p}From me.
+3729|Thank you. Tell him this.
+3730|I'm counting on you...
+3731|Yo, mister. If you buy me a drink, I'll tell you an interesting story! Will you buy me one?
+3732|All right. Let's talk over a drink.
+3733|Don't be like that, have a drink with me!
+3734|I see...
+3735|Everyone gets talkative when they drink...{p}But you can never be sure if it's true or a lie.
+3736|A system error? I thought thieves had broken into the system again.{p}Well, no one but Vanya could do something like that...
+3737|...I wonder where Vanya went...
+3738|...{w30}I think it's the truth.
+3739|...{w30}I talk too much to be a bartender, don't I?
+3740|I'll tell you what's popular here, da. Making money and hide-and-seek, da.{p}...There's nothing else to do, da!
+3741|I want to hide somewhere, da.{p}Isn't there a place where no one will ever find me, da?
+3742|What!?{p}Aren't I cold?{p}When you're drinking, you're nice and warm, da.
+3743|Long ago, there was a big incident where this shelter's system went out of control.{p}It happened because two thieves tried to steal the system's data.{p}Those two? They say they got caught!
+3744|Booze is great.{p}It washes everything away.
+3745|Booze... Give me booze...
+3746|A priceless gift? That would be...{w30} the ideals of old.
+3747|When you get old, you end up knowing all sorts of things you'd be better off not knowing.{p}Will you listen to an old man's story?
+3748|I'll stop here for now...{p}It's the story of a foolish man...
+3749|It's an old... boring story...
+3750|Will you listen to the story of a foolish man?
+3751|That man was a skilled thief with a wealth of knowledge and outstanding talent.{p}They even said nothing was impossible for him.{p}One day, he set his eyes on this city's main system.{p}If he stole its secrets and made them public, everyone could live in peace...{p}That was the dream he had.{p}With his knowledge and skill, he managed to steal the main system's data.{p}But that was as far as he got. His partner informed on him, and the authorities caught him...{p}I've heard nothing of him since.
+3752|Ahh, this city's so boring. I'd like to disappear somewhere while playing hide-and-seek.
+3753|An engineer who can fix the system? There's no one like that!{p}Even in the accident long ago, they ended up having the thief who caused it fix it!
+3754|A thief or anyone, I don't care, just hurry up and do something!!
+3755|Vanya, was it? The master thief from long ago? I wonder if it'll be all right...
+3756|Did you find Grandpa Hide-and-Seek?
+3757|Give me 100G and I'll tell you something good.
+3758|Grandpa Hide-and-Seek's real name is Ivan Tarkovsky.{p}By the way, my name is Ivan Skirtchaser Womanizersky.{p}It's a nice name, isn't it?{w30} ...I'm blushing.{p}Give me another 500G and I'll tell you something even better.
+3759|Grandpa Hide-and-Seek used to be a master thief.{p}They say he teamed up with a skilled safecracker named Vanya and made a fortune.
+3760|Good grief...
+3761|He's this city's most famous grandpa. He's good at finding places to hide.
+3762|Huh? The system's broken?{p}...Vanya could get into any system and fix it...{p}But I wonder if Grandpa Hide-and-Seek knows where Vanya lives...{p}Hic!
+3763|If you buy me a drink, I'll tell you an interesting story! Will you buy me one?
+3764|Then I can't tell you.
+3765|{w12}.{w12}.{w20}.Is that so? I didn't know that.
+3766|Saved by Vanya, of all people... How ironic...
+3767|Hey, you don't have enough money.
+3768|({n19} bought him a vodka.)
+3769|...{w30}When Grandpa Hide-and-Seek was caught in that incident,{p}they told him they'd go easy on him if he told them where Vanya was hiding.{p}...{w30}So he told them.{p}They went easy on Grandpa Hide-and-Seek, and Vanya spent a long time in prison.{p}That's how it was.{p}...{w30}Thanks for the drink.
+3770|Bartender: That's not what happened.{p}Grandpa Hide-and-Seek tried to help Vanya escape, so he told them a made-up place.{p}But, unbelievably, Vanya just happened to be hiding there.{p}Vanya thought that Grandpa Hide-and-Seek had betrayed him.{p}I heard Grandpa Hide-and-Seek say so once, when he was drunk...
+3771|Zorba: ...Ohh, it's you! It's been a while...{p}What's the matter? Got something on your mind?
+3772|Zorba: I see. A priceless gift...{p}Pay me 100G and I'll talk.
+3773|Zorba: I've heard there's a giant diamond on a small island of ice, far to the north across the sea.{p}Well, so long. ...Maybe we'll meet again somewhere.
+3774|Tch, you don't have enough money.
+3775|Zorba: Are you sure?
+3776|Zorba: Don't hold back. Say it.
+3777|Don't worry, I'm sure this city will revive.{p}All people are equal. Rich or poor, it makes no difference, da.
+3778|You're in luck! Right now, you can buy without waiting in line!
+3779|It's natural for Moscow to be cold, da. What's wrong, did you catch a cold?
+3780|You don't have enough money.
+3781|It's so cold, I can't stay still.
+3782|If you want to pass, please get permission from the president.
+3783|If the system stops, every function of this shelter will shut down...{p}If that were to happen...!{p}But it's already more than I can handle!
+3784|It can't be... This man is...
+3785|It looks like it'll take a while longer until the escape duct can be used.{p}Why don't you go and see the president for now?
+3786|The escape duct is ready for use.{p}I'll open the door now.
+3787|With this, you'll be in Europe in a flash.{p}But please note that if you fly to Europe with this, you can't come back by land.{p}Now, when you're ready, please get into the duct.
+3788|Oh, it's you! How was your trip through the sky?
+3789|The president told me about you.{p}Please go on to the duct in the back.
+3790|Now, please step inside.{p}With this duct, you'll be in Europe in a flash! Now, please!
+3791|Michael: Turn back!
+3792|{n02}: Y-You're...!
+3793|Michael: You must not go any further. Turn back!
+3794|{n04}: ...We must go on!
+3795|Michael: It seems words won't make you understand...
+3796|Michael: Turn back. If you don't, you will die.{p}Turn back!
+3797|"EMERGENCY!{w30} EMERGENCY!"{p}"SYSTEM{w20} ERROR{w20} DETECTED{w30}/SYSTEM{w20} ERROR{w20} DETECTED{p}ALL PERSONNEL,{w20} EVACUATE!{w30}/ALL PERSONNEL,{w20} EVACUATE!"
+3798|Th... This is terrible! That blast hit the system!
+3799|What's going on!?
+3800|Russian President: What in the world is this commotion!?
+3801|M-Mr. President! This is terrible! The system's out of control!
+3802|Russian President: What! Can't you do something!?
+3803|It's already more than I can handle...
+3804|Russian President: We can't just stand here! We must plan our countermeasures at once!
+3805|Assistant: Yes, sir!!
+3806|Hm...? Y-{w10}You're...!
+3807|Varenkof: Would you let me take over?
+3808|Y... Yeah...
+3809|Varenkof: So this is it...
+3810|You're... It can't be...
+3811|Russian President: What in the world... is this...?
+3812|Assistant: Mr. President! That man is...!
+3813|...It's Vanya.
+3814|Vanya's alive.
+3815|Where was he...?
+3816|How dare he show his face now?
+3817|He's a bad man.
+3818|Varenkof: Quiet, please!
+3819|Varenkof: ...{w30}I've managed to fix it.
+3820|Vanya!
+3821|Tarkovsky: Vanya!{w10} It's me! Tarkovsky!
+3822|Tarkovsky: Forgive me!{w2} I didn't mean to do it!{w10} It was a coincidence!
+3823|Vanya: ...{w30}Well, I'll be going.
+3824|Tarkovsky: Vanya!{w20} Forgive me!
+3825|Vanya: {w15}.{w15}.{w45}.I'm going.
+3826|Tarkovsky: ...{w40}Forgive me.
+3827|Amazing... It's perfect...
+3828|Russian President: ...It seems the crisis is over, for now.{p}{n19}, was it? There's something I want to talk to you about, so please come to my office later.{p}Well then.
+3829|...It's Vanya. Someone has to catch him...
+3830|That was Vanya, all right...
+3831|It's Vanya. How dare he show his face?
+3832|Whew, what a relief, what a relief.
+3833|...It's Vanya. He's a bad man.
+3834|What a relief, what a relief.{p}Now the shelter is safe, too.
+3835|Russian President: It can't be... No, but...
+3836|Russian President: Now, please go through. Huh? Vanya?{p}A villain like that would never do such a fine thing, now would he?
+3837|Thank you so much. On behalf of the citizens, let me express our thanks.
+3838|That was Vanya, all right...{p}But why...?
+3839|Grandpa Hide-and-Seek: ...Forgive me.

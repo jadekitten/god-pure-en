@@ -1,0 +1,212 @@
+5750|Elite Guard: You're not even members of Bless, so don't talk like you know anything!{p}Now, get out of here!
+5751|{n01}: ...{w15}I am {n01}, member of Neo Kobe Bless!
+5752|{n01}: And this is {n19}, also a member of Bless.{p}We want to see Chief Lennon!
+5753|It's the four on the wanted posters!{p}...H-Here of all places!?{p}Emergency!
+5754|Don't move!{p}Now, come this way!
+5755|Elite Guard: Hm? Are you actors? Then hurry and get ready!
+5756|What happened...?
+5757|We'll do our best, too, along with the new Chief!
+5758|Elite Guard: Now there'll be peace...
+5759|Damn... Those aliens...
+5760|Everyone! Thank you for all your hard work!
+5761|Elite Guard: You're on at the party after the signing ceremony.{p}Huh? No, no.{p}You can't attend the signing ceremony!
+5762|If you keep hanging around here, I'll arrest you!
+5763|Wow! That was amazing!
+5764|Now there'll be peace, won't there...?
+5765|UFOs really are cool!
+5766|Eeek! Michaaael!
+5767|Awesome!!
+5768|Happy aliens!
+5769|...Now my dead son can rest in peace...{p}He fought for peace, after all...
+5770|This is as far as we can go to see it.{p}They won't let anyone into the building, to prevent terrorism.
+5771|Today is a day that will go down in history!
+5772|It really is the age of the aliens, huh?
+5773|They say Michael is really, really strong!{p}And I'm sure the face under that mask is beautiful, too...{p}It just has to be!
+5774|There's a party today! Now! I've got to show off my cooking!
+5775|(Something is written on the ground... It reads "5".)
+5777|Zorba: Hey, {n04}. Have you made up your mind?{p}If you don't want to, I'll tell your friends about your past.
+5778|{n01}: Oops, sorry about that.{w10} My hand slipped.{p}Come on,{w10} let's go, old man.
+5779|{n04}: Now... what shall we do from here?
+5780|{n02}: We've got to find some way to sneak into the signing ceremony...
+5781|{n01}: ...A way to sneak in, huh?
+5782|It's dangerous beyond this point. I can't let you through without the owner's permission!
+5783|I've been told about you, but aren't you leaving tomorrow morning?{p}Please have a good rest in our hotel for today.
+5784|I've been told about you. Please be careful!
+5785|Please do your best!!
+5786|Welcome to Angel Land, the land of dreams and pleasure!
+5787|Have fun!
+5788|"ACTORS WANTED/You could be a star!"{p}"Hello. Our troupe is planning a commemorative performance at the signing ceremony for the peace treaty, to be held at the UN Building in New York.{p}We have decided to choose the actors by audition.{p}Those chosen will appear as the main cast in the performance on the day of the ceremony, with the whole world watching.{p}If you're confident, please come and apply.{p}For details, see the stage manager of the theater on the 4th floor.{p}- J. McCoy, Director"
+5789|"ACTORS WANTED/You could be a star!"{p}"Hello. Our troupe is looking for young people who will charge ahead toward the future.{p}If you're confident, please come and apply.{p}- J. McCoy, Director"
+5790|What!? No way! It's just a costume!
+5791|Welcome! Are you happy?
+5792|Won't ya sneak in a night's stay?{p}It's 150G.
+5793|Then will ya sneak a look at your diary?
+5794|{n04}: What happened!?
+5795|J. McCoy: Four strange people suddenly told me to "Give us IDs, too"...
+5796|{n02}: Could it be... Ken!?
+5797|J. McCoy: Don't worry about me... Hurry and go to New York.{p}I'm counting on you for the performance...
+5798|(Which floor will you go to?)
+5799|4F/3F/2F/1F/B1F
+5800|(Will you get off the elevator?)
+5801|Welcome to the Hotel California! Are you happy?{p}Oh, it's you! The new actors!{p}I've been told about you. The director has already paid for you. Will you be staying?
+5802|Welcome to the Hotel California! Are you happy?{p}It's 1200G. Will you be staying?
+5803|They say this place will never be attacked, by agreement with the aliens.{p}That makes it worth the high price I'm paying to stay here.
+5804|To think I've been living all this time clinging to a false agreement with the aliens{w20}.{w20}.{w20}.{p}How pathetic of me.
+5805|Now! Today I'm going to hit the jackpot at the casino!
+5806|To think the aliens were fooling us...
+5807|I hear the troupe here is putting on a play at the party for the signing ceremony!{p}They're really busy with the auditions right now!
+5808|The signing ceremony with the aliens is almost here.{p}It's kind of exciting!
+5809|Hmph, hmph!{w80}{p}I'M ANGRY!!
+5812|Zorba: ...{w20}{n04},{w40} {n04}.
+5813|{n02}: ...Zzz... zzz...
+5814|{n01}: Zzz... zzz...
+5815|(You can hear voices inside the room...)
+5817|Zorba: {n04},{w8} come on, let's do a job together again.
+5818|{n04}: ...{w20}Zorba. Please leave me alone now.
+5819|Zorba: Look at this jewel. It was a piece of cake.{p}Everyone's so desperate because of the aliens, jobs are way easier than they used to be...
+5820|{n04}: Go home!
+5821|Zorba: ...{w20}Heh.{w10} You sure have gotten high and mighty, {n04}.{p}Are you going to betray me too, like you did Fahren?
+5822|{n04}: You are wrong!
+5823|Zorba: No, I'm not. You haven't forgotten what you did, have you?{p}Don't you tell me you've turned honest now!
+5824|{n04}: ...{w30}Go home.
+5825|Zorba: ...{w10}I won't give up. If I team up with you, we can pull off a big job again!
+5826|{n04}: ...{w20}{n19}.{w8} Were you listening...?
+5827|{n04}: ...{w10}I am ashamed. To meet the past I thought I had thrown away in a place like this...
+5828|{n04}: I run with all my strength to escape my past,{w30} but the past always overtakes me...
+5829|{n04}: ...{w10}You are right. The past may be something to face, not something to run from...{p}Will you listen to me?
+5830|{n04}: I, too, was young once...
+5831|{n04}: Please. It might ease my heart a little...
+5832|{n04}: In those days, I did not know what I was training for.{p}I only sought the "truth", and grew impatient.{p}The one and only truth. Does such a thing exist in this world...?{p}I was impatient and irritated, and I ran away from my training.{p}And then...
+5833|{n04}: Before I knew it, I had grown desperate,{p}and I came to do any bad thing there is, except for murder...
+5834|{n04}: Together with Zorba, whom you saw, I stole all sorts of things.{p}...{w40}It was then that I met Fahren.
+5835|{n04}: I no longer cared about life at all.{p}Fahren loved me, even so.{p}I...{w40} pretended to love Fahren.{p}And then...
+5836|{n04}: Fahren, I'm going to the phantom temple in the west.
+5837|Fahren: The phantom temple in the west!?
+5838|{n04}: They say there's a book there in which the truth is written...{p}Fahren, I want to know the truth... You'll wait for me, won't you?
+5839|Fahren: ...{w10}If you find that book, you won't do bad things anymore?
+5840|{n04}: No. Of course not. I don't think I can come back for a year.
+5841|Fahren: ...{w10}All right.{p}If it will change you, {n04}, I'll wait for one year, or two.
+5842|{n04}: Thank you.
+5843|Fahren: {w40}I hope you find it.
+5844|{n04}: {w10}Huh?
+5845|Fahren: The truth.
+5846|{n04}: ...{w30}Yeah.
+5847|{n04}: ...{w30}The phantom temple in the west{w20} was one big lie.{p}I did what a human being must never do.{p}{w30}I toyed with someone's heart.{p}I went on my thieving journey with Zorba, and about five years later, I returned to the town.
+5848|{n04}: Fahren was not there.
+5849|...{w20}You're {n04}, aren't you?
+5850|{n04}: Yes, I am, but...
+5851|Ohh... How unlucky Fahren is...{p}She waited four years for you, and last year, she set out for the temple in the west.
+5852|{n04}: ...That can't be.
+5853|It's foolish, isn't it? I tried to stop her, too.{p}But Fahren said something must have happened to you, {n04}.{p}Hurry and go to the temple in the west...
+5854|{n04}: ...{w30}In the west, there was nothing but towering mountains.{p}So Fahren challenged mountains like these...{p}No one has seen her since...
+5855|{n04}: ...{w20}After that, I returned to my training.{p}...{w30}This journey is one of blaming myself,{p}...{w15}and of atoning to Fahren.
+5856|{n04}: ...{w20}Thank you for listening, {n19}.{p}My heart is a little lighter now.{p}...{w30}You are the first person I have ever told this story to...{p}Now, shall we go to sleep?
+5857|Why the long face?{p}This is the town of dreams and happiness. Have a drink and start over!
+5858|Huh? I've got a long face?{p}The aliens are coming soon.{p}How can I be cheerful!?
+5859|I'm a wandering gambler. Someday I'd like to play against the aliens, too.
+5860|Huh? The owner's an alien?{p}You're bothering me. I've got no time for that now.
+5861|Gambling is life in miniature. There are ups and there are downs.{p}Please enjoy yourself.
+5862|Gambling is life in miniature. There are ups and there are downs.{p}Please enjoy yourself{w20}.{w20}.{w20}.{p}But I'm worried, too.
+5863|Even so, this place is heaven.
+5864|You want me to wake up from my dream?{p}But the peace treaty with the aliens is real, so it's all the same.{p}There'll be peace soon.
+5865|Reality after waking from the dream seems more like a nightmare.{p}...{w20}Hey, buddy! 1000G on red next!
+5866|Having fun?
+5867|Gambling is the one and only truth in life. Please go on with your dream.
+5868|Now! Place your bets!
+5869|Ohh, I even lost my clothes.{p}{w30}...But, well, who cares!? This is the town of dreams and happiness, after all!
+5870|Gasp! Before I knew it, I was naked...{p}What in the world happened!?{w40} ...Yeah, I know. It's all my own fault.
+5871|Welcome. This is the Happy 9 corner.{p}Would you like to hear the rules?
+5872|Then it's 1000G a go. Please play.
+5873|You don't have enough money!
+5874|Come again!
+5875|A Happy 9 card has nine spots you can scratch.{p}Of those nine, you can scratch only three!{p}When you scratch one, you'll find a number from 1 to 4.{p}Your prize depends on the combination of numbers.{p}For the exact combinations, please ask next door.{p}Also, if a bomb comes up instead of a number, the game ends right there.{p}It's sad, but those are the rules.
+5876|Wow! Too bad!
+5877|Aww... Too bad!
+5878|Congratulations! Here! This is for you!
+5879|(You got a Happy Sword!)
+5880|(You got a Happy Gun!)
+5881|(You got a Defense Seed!)
+5882|(You got a Super Life Drink!)
+5883|(You got a Super Power Drink!)
+5884|(You got a Naughty Nightie!)
+5885|(You got a Life Drink!)
+5886|(You got a Miss You SP!)
+5887|Will you play again? It's 1000G a go.
+5888|You're on a roll! Will you try again? It's 1000G a go.
+5889|Shall I tell you about the prizes for Happy 9?
+5890|111...Happy Sword/222...Happy Gun/333...Defense Seed/444...Super Life Drink/11?...Super Power Drink/22?...Naughty Nightie/33?...Life Drink/44?...Miss You SP
+5891|Come again!
+5892|HEY!
+5893|NO! NO! PLEASE PAY YOUR 777G!{p}YOU WANT TO FIGHT? BRING IT ON.
+5894|{n02}: ...{n19}, you pervert!
+5895|HI!! DID I SURPRISE YOU? I'm Michael, eighth-generation Japanese-American.{p}I struck it rich in America with a hot spring.{p}...TAKE A BATH?{p}Wahahaha! You don't understand my English?{p}It's 777G. Will you go in?
+5896|THANK YOU VERY MUCH. TAKE YOUR TIME.
+5897|OHHH! TOO BAD. COME AGAIN!!!
+5902|{n02}: Then, see you later.
+5903|OH, DID YOU KNOW? IF YOU DIVE DOWN INTO THE WATER, YOU CAN GET TO THE WOMEN'S BATH NEXT DOOR!{p}{w10}HUH?{w5} HOW?{w20} HOLD YOUR BREATH AND KEEP TAPPING THE ○ BUTTON.{p}IF YOU FAIL, YOU DROWN.
+5904|HAVE A NICE DREAM!
+5905|YOU ARE CHICKEN!
+5906|ARE YOU OKAY? BE CAREFUL!
+5907|WOMEN'S BATH... SO EXCITING!
+5908|JAPANESE HOT SPRING IS THE BEST!
+5909|(There were grannies in the women's bath!){p}(And... now there are more of them!)
+5910|(There were grannies in the women's bath!){p}(Oh no! There are even more of them!)
+5911|(There were grannies in the women's bath!){p}(...{w30}Aaaaagh!!!)
+5912|Oh, welcome. You're making this granny blush...
+5913|Oh, it's been so long since I've seen a young fella! Hubba hubba!
+5914|Are you trying to pick up this granny?
+5915|Young fellas are so nice and lively...
+5916|Ba-ba-bum bum-bum, what a nice bath!
+5917|What a nice bath.{p}Won't you scrub my back for me?
+5918|({n19} and friends scrubbed the granny's back!)
+5919|That's too bad.
+5920|Thank you, dearie. This granny's so happy.
+5921|You naughty boy... *blush*!
+5922|Aww, stop iiit... As they say!
+5923|Oh! It's a young fella!
+5924|Here's a reward for trying so hard!
+5925|If you do your best, good things will surely happen.{p}That's how it is.
+5926|You win! Here, this is on the house!
+5927|If only I were 10 years younger...
+5928|Don't look! Nooo!
+5929|Wahahaha. A drink in a place like this is really something special!{p}Wahahahaha!
+5930|Aliens? Oh, who cares about them? Wahahahaha!
+5931|Welcome! I'm thinking of making a new cocktail to celebrate the signing ceremony.
+5932|Welcome!{p}The cocktail I was thinking up the other day came to nothing, with all this commotion. *sigh*
+5933|Did you hear about the audition?
+5934|If I pass this...{p}I'll finally make my big debut!
+5935|I hear you have to pass an interview with the owner to audition!{p}My heart's pounding!
+5936|Some people are so lucky!
+5937|I hear there were four people who fit the image perfectly!
+5938|I can't forgive those aliens!!!
+5939|It's so hot, so hot!
+5940|{n04}!
+5941|Zorba: ...{w30}You're...{w30} {n04}, aren't you?{p}It IS {n04}! It's me, Zorba.{p}It's been so long... Come on, let's do a job together again.
+5942|{n04}: ...{w20}I no longer have any wish to.{p}...{w20}Farewell.
+5943|{n01}: Is that okay, old man?
+5944|{n04}: ...{w15}Yes.
+5945|Zorba: Heh heh heh. I won't give up, {n04}!
+5946|Zorba: ......Urk.
+5947|Welcome! Welcome to Angel Land, the wonderland of dreams and hope!{p}Would you like me to explain each floor?
+5948|Please have fun!
+5949|Which floor would you like to hear about?
+5950|About 4F/About 3F/About 2F/About 1F/About B1F
+5951|Would you like to stop here?
+5952|We hope to see you again!
+5953|On 4F is the Angel Theater, a state-of-the-art theater and the heart of this building.
+5954|Is there anything else you'd like to know?
+5955|3F is the communication hall, with a casino and bar.{p}The office of Miss Alice, owner of this building and head of the "Flying Whale" troupe, is also on this floor.
+5956|2F is our hotel.{p}Our excellent staff will serve you with all their hearts.{p}Please make use of it.
+5957|1F, right here, is the floor of meeting and mingling.{p}We also sell souvenirs of this building, so please make use of it.
+5958|On B1F is our big public bath.{p}Heal the fatigue of your journey in the hot spring. That's common sense for modern people.{p}Please make use of it.
+5959|Welcome! How about some souvenirs of dreams and happiness?
+5960|You're fighting the aliens? Are you people out of your minds?
+5961|You're fighting the aliens? Good for you.
+5962|Ohh, how wonderful. It's all thanks to the peace treaty with the aliens.
+5963|My drink doesn't taste good at all. Is this the aliens' fault, too...?
+5964|I hope the aliens come soon.{p}I'm sure we'll be good friends.
+5965|I'll beat those aliens to a pulp!
+5966|This Angel Land is a castle of dreams that the owner, Miss Alice, built all on her own!{p}...But lately, Miss Alice hardly ever comes out of her room. ...I wonder what's wrong.
+5967|Did you know?
+5968|What a shock!
+5969|They say Miss Alice had been replaced by an alien!

@@ -1,0 +1,164 @@
+4270|It's too hot... I want to take everything off.
+4271|Hey! It's hot, so don't cling to me!
+4272|It seems a little cooler now.
+4273|Everyone's groggy from this heat. If only it would rain, just once...
+4274|I think it got even hotter after that earthquake just now.{p}At this rate...
+4275|Oh! It's you!{p}Thank you so much!
+4276|Ugh... Unnngh...
+4277|It's so hot... It hurts...
+4278|...I crossed the desert and finally got here, but...
+4279|W... Water...
+4280|Master Jimsy...
+4281|The young, the old... the weak ones are collapsing, one after another...
+4282|......
+4328|You who do not bear the proof of the king, leave this place!
+4329|Enter... You who bear the proof of the royal house...!
+4331|"In the beginning, four. In the middle, two. Then how many at the end?"
+4332|One/Two/Three
+4333|You cannot cancel! Choose again!
+4334|"How unfortunate. It is about you..."
+4335|"Yes, it is you humans!{p}Then let me ask you. Suppose you live for 70 years.{p}You spend 45 minutes on each meal, three meals a day, and you sleep 7 hours every day.{p}Now, of those 70 years, how many did you spend eating and sleeping?"
+4336|About 6 years/About 18 years/About 24 years
+4337|You cannot cancel! Choose again!
+4338|"Yes! That is how humans spend more than a third of their lives!"
+4339|"How long is one side of King Khufu's gigantic pyramid?"
+4340|150 m/230 m/345 m
+4341|"Fool!"
+4342|"Oho, so you know! Then how tall is King Khufu's pyramid?"
+4343|87 m/115 m/146 m
+4344|"Oho, you know that, too! Then what is a 'scarab', the lucky charm of Egypt?"
+4345|A cockroach/A scary crab/A dung beetle
+4346|"Oho..."
+4347|(You heard a switch click somewhere...)
+4348|(The switch is already pressed...)
+4349|{n01}: What are you doing, {n19}!?
+4350|{n01}: The control device is over there!
+4351|{n04}: {n19}!
+4352|{n04}: We must stop the Sand Machine, quickly...!
+4353|Doctor Jones: Oh! Where did you come from!?{p}Do you know how to get into this pyramid?{p}...I'd love to get inside, but...{p}the door's sealed by a mysterious power and won't open...
+4354|Doctor Jones: Oh! It's you!{p}I was exploring a small pyramid and found this.{p}Take it with you.
+4355|Doctor Jones: I'll continue my research here. Good luck to you, too!
+4356|(There's a glowing red liquid inside. Will you drink it?)
+4357|(...Your HP was restored!)
+4358|(There's a glowing white liquid inside. Will you drink it?)
+4359|(...It tastes awful!){p}(Your HP dropped to 1!)
+4360|(There's a glowing blue liquid inside. Will you drink it?)
+4361|(...Your MP was restored!)
+4362|(It's locked...)
+4363|(There's a strange switch here. Will you press it?)
+4364|(It unlocked!)
+4365|(It doesn't look like it'll open from this side...)
+4366|Doctor Jones went to explore a small pyramid.{p}By the way, will you rest? It's 850G.
+4367|We came here from Kasbah Village, east of here.{p}Will you rest here too, sir? It's 850G.
+4368|You don't have enough money!
+4369|Then will you sneak a look at your diary?
+4370|Come anytime.
+4371|Michael: Why can't you understand!? This is the last time! Go back!
+4372|Michael: This is the last time! Go back!
+4373|(This seems to be a place of rest in the pyramid...){p}(Will you rest?)
+4374|Heh heh heh.
+4375|Batty: Who's there!? Who disturbs my sleep!?{p}...I've been waiting for you, {n19}!
+4376|Batty: ...{w30}It's h-{w20}heavy...{w30} Wait, {n19}...
+4377|{n04}: Wh-What is this...?
+4378|{n01}: I get it! This machine was causing the sandstorms!
+4379|{n02}: Let's stop it, quickly.
+4380|{n04}: Mm... That is probably the control device.
+4381|...Who dares to plunder my tomb...?
+4382|{n01}: W-W-W-What? That voice...
+4383|{n04}: I-I-It sounded just like a gh-gh-ghost...
+4384|{n02}: P-Please, stop it!
+4385|...Fools, who have no fear of the gods...{w20} ...If you value your lives, leave this place...
+4386|{n04}: What insolent fellow speaks in the name of the gods!?
+4387|{n01}: Come out! We know you're an alien!!{p}...Probably.
+4388|...Heh heh heh heh...
+4389|King Tut: If you'd gone home quietly, I would have at least spared your lives...
+4390|{n02}: ...So it was you!!{p}You were controlling the climate here and making everyone suffer!
+4391|King Tut: ...Heh heh heh.{p}With the Sand Machine that sleeps in this Great Pyramid, I can make terrible droughts or terrible floods, just as I please...{p}We're making good use of it, in place of you fools.{p}...{w30}For pest control!
+4392|{n01}: What was that!!?
+4393|King Tut: Foolish insects. I'll deal with you myself...{p}Now, depart for the land of the dead!
+4394|King Tut: I-I can't lose... Wh-What... are you...?
+4395|{n01}: Now, {n19}! The control device!
+4396|{n02}: Wait, {n19}.
+4397|{n02}: I feel something... under those stairs...
+4398|(This seems to be the control device of the Sand Machine...)
+4399|(You turned off the Sand Machine!)
+4400|(The Sand Machine has stopped...)
+4401|(The sandstorm stopped...)
+4402|{n01}: It's a God Stone...
+4403|{n04}: The Sand Machine was probably using the God Stone as its source of energy.
+4404|{n02}: A stone with the power of a god...
+4405|({n19}'s Chakra Level is now 5!)
+4406|({n01}'s Chakra Level is now 5!)
+4407|({n02}'s Chakra Level is now 5!)
+4408|({n04}'s Chakra Level is now 5!)
+4409|{n01}: Now! Let's go back, {n19}!
+4410|This is Africa Bless...{w30} or{w20} what's left of it...{p}Most of us were wiped out in an alien attack...
+4411|It's in this state, but will you be staying?{p}It's 50G a night.
+4412|This is terrible! A gigantic pyramid appeared in the middle of the desert!
+4413|Thank you so much!!{p}We'll make Africa peaceful, no matter what!!
+4414|I know it's a bad time, but will you be staying?{p}It's 50G a night.
+4415|Wow! I hear you beat the aliens in the pyramid! How wonderful!
+4416|Wow! I never dreamed we'd meet again like this.
+4417|So, will you be staying?{p}It's 50G a night.
+4418|Be careful!
+4419|They say the alien called King Tut, who destroyed this area, has the power to bring back the dead...{p}We were no match for someone like that...
+4420|To think such a gigantic pyramid was buried in the ground...{p}Could it be an alien base!?
+4421|Thank you so much.{p}Now we have hope, too.
+4422|To think you beat that alien! You're too amazing!
+4423|You're too amazing!
+4424|What! You came all the way from Europe...!{p}But Africa Bless is in this state.{p}I'm afraid we can't be of any help to you...
+4425|What! A pyramid, out of the ground...!{p}But Africa Bless is in this state.{p}I'm afraid we can't be of any help to you...
+4426|I hate to ask this when we can't even help you, but...{p}won't you let us have a "Miss You G"?
+4427|Thank you so much! Oh, what a kind person!
+4428|(You gave them the Miss You G!)
+4429|...And, well...{p}Would you lend us 10000G for rebuilding Bless...?{p}Oh no, I'm not forcing you!
+4430|(You handed over 10000G!)
+4431|Hey! You big spender! Now this Bless can get back on its feet.{p}Thank you so much!
+4432|Hmm. You don't seem to have enough money.{p}No, it's the thought that counts.
+4433|Hahaha. Of course not. No, please don't worry about it.{p}.{w30}.{w30}.{w30}*sigh*
+4434|You can't give what you don't have.{p}No, it's the thought that counts.
+4435|Hahaha. Of course not. No, please don't worry about it.{p}...{w30}*sigh*
+4436|Africa Bless is in this state... But someday, we'll be sure to repay you for this!
+4437|It's started to rain a little around here, too.{p}It's aaall thanks to you!
+4438|Oh! It's you! Is your journey going smoothly?
+4439|Oh! It's you! I've been thinking it was about time to repay you.{p}You there, the blond fellow! Let me teach you this skill I developed!
+4440|({n01} mastered Wild Shot!)
+4441|Do your best for us, too!
+4442|Psycho Drink...300G/Turbo Drink...200G/Antidote...50G/Quit
+4443|(But you already have 99 Turbo Drinks!)
+4444|(You left the Turbo Drink behind...)
+4445|(You got an Antidote!)
+4446|(But you already have 99 Antidotes!)
+4447|(You left the Antidote behind...)
+4448|Jimsy: ......
+4449|Jimsy: So even the last oasis in Africa has come to this... Hm?
+4450|Jimsy: You are...
+4451|Jimsy: ...I see, so the princess sent you.{p}But we're up against ones who can control even the weather. They have the power of gods.{p}Do you still mean to fight them?
+4452|{n01}: Gods or devils, I don't care!!{p}I'm gonna kill the aliens! That's all!
+4453|{n02}: At this rate, this country... no, the whole Earth will be in even more trouble.{p}We can't just stand by and watch.
+4454|{n04}: Would you happen to know where the alien controlling this abnormal weather is?{p}If so, please tell us!
+4455|Jimsy: ......
+4456|Jimsy: Look at this...{p}The water has dried up, living things have died, and nothing's left but burning sand...{p}But I can't say it's all the aliens' fault.
+4457|Jimsy: This planet was dying long before the aliens attacked.{p}To me, this seems like our punishment...
+4458|{n01}: ...What are you saying!?
+4459|{n04}: The aliens are not gods or anything of the kind.{p}It may be true that we deserve to be punished,{p}but that should not mean letting the aliens slaughter us in silence!
+4460|{n02}: We must atone for our sins...{p}But I don't think that means running away from the aliens.
+4461|Jimsy: ...I don't know where the aliens' headquarters is, either.{p}But there's no doubt that they have a secret base somewhere.
+4462|{n01}: A secret base!?
+4463|Jimsy: When the aliens attacked here, they erased every last trace of the legend written in the pyramids.{p}I think there's a hint there.
+4464|{n02}: A legend...
+4465|Jimsy: It's an old saying. "After three mountains, a great mountain opens, and the journey begins."{p}That's all I can tell you.{p}If you're true heroes, the answer will come to you.{p}Be careful.
+4466|Jimsy: Oh, that's right. Take this with you.
+4467|(You got the Royal Crest!)
+4468|Jimsy: It's been handed down in Africa since long ago.{p}I'm sure it'll be useful. Now, I'm counting on you.
+4469|Jimsy: Oh, the legend has finally been revived, and a new trial has appeared before you...{p}Be on your guard. The gigantic pyramid that appeared in the desert must be the root of all this!
+4470|My first shower in a month! It feels greaaat!!
+4471|Master Jimsy went to the king of Kasbah.{p}I've made myself a follower of Jimsyism, all on my own.{w30} Jimsyyy!
+4472|You who do not bear the proof of the king, leave this place!
+4473|Hey! It's you! A message from the old man: he wants you to come to Cape Hope!
+4474|That old man! Where'd he go, without helping in the shop...?{p}Hm? A customer?{w10} Then come around to the front!
+4475|Anyway, I'm glad the old man's motivated again!{p}Hm? A customer?{w10} Then come around to the front!
+4476|Hey! You guys! A message from the old man: he wants you to come to Cape Hope!
+4477|What goes in our food?{p}...That's a secret, of course!
+4478|Welcome!{w25} Hm?{w20} Hmmm...{w20} Oh!{p}A skinny one, a big one, a cute one and a bald one! The old man told me about you.{p}He hasn't touched a single tool for ages, but now he seems motivated again.{p}Don't be shy. Stay the night! It's on the house!
+4479|Feel free to use the upstairs!

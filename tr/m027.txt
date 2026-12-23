@@ -1,0 +1,178 @@
+7710|"North of here: the Northern Hemisphere"
+7711|"South of here: the Southern Hemisphere"
+7712|(You got the Giant Diamond!)
+7713|Grandpa EXP: Ohh! You've come all this way!{p}I'm Grandpa EXP.{p}Give me 3000G, and I'll give you 10000 EXP!{p}Want to give it a try?
+7714|My, you don't have enough money.
+7715|Come back anytime!
+7716|That's fine, too.{p}Farewell!
+7717|(You paid 3000G!)
+7718|Now, which of your friends shall I give 10000 EXP to?
+7719|(Choose who will receive the EXP.{p}{f2} 1...{n19}/ 2...{n01}/ 3...{n02}/ 4...{n04}
+7720| 1/ 2/ 3/ 4
+7721|You've already paid me.{p}You can't cancel now!
+7722|({n19} gained 10000 EXP!)
+7723|({n01} gained 10000 EXP!)
+7724|({n02} gained 10000 EXP!)
+7725|({n04} gained 10000 EXP!)
+7726|Grandpa Name: Ohh! You've come all this way!{p}I'm Grandpa Name.{p}I'll change your friends' names for you!{p}Want to give it a try?
+7727|Now, whose name shall I change?
+7728|(Choose whose name to change.{p}{f2} 1...{n01}/ 2...{n02}/ 3...{n04}
+7729| 1/ 2/ 3
+7730|I see, what a pity.{p}Farewell!
+7731|Mm. {n01}, eh? That's a good name.{p}Keep on doing your best!
+7732|Mm. {n02}, eh? That's a cute name.{p}Keep on doing your best!
+7733|Mm. {n04}, eh? That's a nice name.{p}Keep on doing your best!
+7735|(There's a moai...)
+7736|(The moai's left eye looks like it'll come off. Will you take it?)
+7737|(You got the "Left Stone Eye"!)
+7739|(The moai's right eye looks like it'll come off. Will you take it?)
+7740|(You got the "Right Stone Eye"!)
+7741|{n02}: Is that......{p}the mother of the aliens...?
+7742|"{n19}......{w30} It is you, {n19}...{p}Ohh...{w20} How big{w10} and fine you've grown...{p}So fine, I hardly knew you..."
+7743|{n02}: {n19}... She's calling your name!
+7744|"Ohh...{w30} {n19}!"
+7745|{n02}: What in the world is this...?
+7746|(This seems to be a place of rest in Atlantis. Will you rest?)
+7748|(There's a switch. Will you press it?)
+7749|{n02}: What in the world...?
+7751|{n01}: Are you all right!? {n19}!
+7752|{n04}: A moment ago, there was a great tremor, and the barrier stopped!
+7753|{n01}: All right! Let's go!
+7754|Eeeeeeeeek!!
+7755|(That voice was...!)
+7756|{n02}: These aliens...
+7757|{n02}: They look like that alien, Michael...{p}No,{w20} actually... more like {n19}...
+7758|{n02}: I'm sorry. It's nothing. Let's go.
+7759|High Priest Kiata: Well done! At last, we have our next mother!
+7760|{n02}: ...Let me go!
+7761|High Priest Kiata: Hahaha! Why do you fight it so?{p}We're going to make a lowly bug like you into a mother.{w30} You ought to be grateful.
+7762|{n02}: Mother...? What do you mean!?
+7763|High Priest Kiata: You'll soon see.{p}Very soon! Hahaha!{p}Now, let us begin! First, I'll take away that troublesome mind of yours!
+7764|{n02}: Nooooo!!
+7765|High Priest Kiata: Hm! You!
+7766|{n02}: ...{n19}!
+7767|High Priest Kiata: Curse you! How far will you go to get in our way!?{p}Very well! I shall deal with you myself!
+7768|High Priest Kiata: Forgive...{w30} me...{w30} Lord Poseidon...!
+7769|{n02}: Thank you, {n19}!{p}But...
+7770|{n02}: The mother...{w20} of the aliens...? I wonder what that means...
+7771|Chief Akashi: Ohh! {n19}! Everyone!{p}Well done.{p}You've really done it!
+7772|Professor Closet: Congratulations, {n19}!{p}I'm sure my father is happy, too!
+7773|Chief Akashi: I'm so proud of what you've done!{p}Now, go and tell the news to the people of the world!
+7774|Professor Closet: I'm glad you're all safe! Thank you so much!
+7775|I knew you could do it, Captain {n01}!
+7776|{n19}!{p}Captain {n01}!{p}You finally did it!!
+7777|{n19}!{p}Everyone!{p}Thank you so very much!!
+7778|Now there's peace, isn't there!?
+7779|Thank you, everybody!
+7780|I knew you'd do it!{p}Gahahahahaha!
+7781|Now I'll sell octopus balls like crazy! Wahahahaha!
+7782|There's peace now, isn't there!?
+7783|There's peace now!
+7784|(There's a phone...){p}{f2}"Congratulations! You did great! Now, the goal is just a little further!"
+7785|Thank you, {n19}.{p}The two of us will go on living together.
+7786|{n19}, I'm so happy I can't stop crying!
+7787|You got them back for what they did to my mommy.
+7788|Mayor Myaa: Well done, myaa! This time, I'll make you an honorary citizen for sure, myaa!{p}Don't be shy, myaa! You've earned it, myaa!
+7789|Mayor Myaa: Well done, myaa! Now we can spread the way of Myaa all over the world, myaa!{p}That's our honorary citizen for you, myaa!
+7790|Princess Myaa: {n19}! Hurry home, myaa!{p}Our rosy future starts now, myaa!{w30} Tee-hee,{w30} tee-hee,{w30} tee-hee-hee-hee!!
+7791|Dan Kichi: {n19}! You finally did it!{p}Hurry back home!{p}Tomorrow for you and me is{w15}.{w15}.{w15}.{w18} right here!
+7793|Mayor Myaa: Well done! I'm the mayor of Myaa Town.{p}Do you remember me, myaa?{p}{n19}, I knew you'd do it, myaa!
+7794|Dan Kichi: {n19}, I was right about you.{p}Tell everyone about the peace, then come home.{p}The two of us will make the gym big.{p}For you and me,{p}{w13}tomorrow is{w15}.{w15}.{w15}.{w18} right here!
+7795|Princess Myaa: {n19}!!{p}Myaa will wait for {n19} to come home forever and ever, myaa!!
+7796|Come again to Myaa Town, the capital of Japan, myaa!
+7797|{n19}, thank you, myaa!
+7798|{n19}! Well done!
+7799|{n19}, I'm so happy, myaa!
+7800|Myaa, myaa!
+7801|{n19}, well done, I tell ya!{w30} ...Er, I mean, well done, myaa.{p}{w50}...No, I'm goin' back home to build me a town!
+7802|{n19}, well done!{p}You're the pride of Myaa Town, myaa.{p}Next time, I'll feed you miso cutlets till you drop, myaa!
+7803|{n19}, I can play pachinko again, myaa! I'll hit the jackpot, myaa!{p}I'll hit the jackpot, myaa!!{p}I'll hit the jackpot, myaa!!!{p}I'll hit the jackpot, myaaaaa!
+7804|It's wonderful, myaa! I'm so moved, myaa!
+7805|(Princess Myaa's groom is coming home! Wedding in the next few days!? Be happy forever and ever, myaa!!)
+7806|(To everyone in the world: The one who defeated the aliens is {n19}, the hero of Myaa Town, myaa!{p}Aren't you jealous, myaa!?)
+7807|(EXTRA! EXTRA!{p}There's peace in the world, myaa!{p}And it's all thanks to {n19} and his merry friends, myaa!)
+7808|Forget Princess Myaa and marry me, myaa!
+7809|You're too wonderful, myaa!
+7810|That's our son-in-law for you, myaa!
+7811|Now Myaa Town has one more thing to be proud of, myaa!
+7812|There'll be peace, myaa!{p}I'll play pachinko, myaa!!
+7813|Myaa! Myaa!
+7814|Hooray for the son-in-law!! Hooray for Myaa Town!!!
+7815|{n01}: .........
+7816|Grandma Gibo: It's all right. It's all right. You don't have to say a thing.{p}I know everything.
+7817|Grandma Gibo: Now, be on your way. Everyone's waiting for you, aren't they?
+7819|{n19}, you've truly done well!!
+7820|{n19}, everyone, thank you.{p}I'm sure {n03} is happy, too, up in heaven.
+7821|Yaay, yaay! It's peace, it's peace!
+7822|Yep, yep, yep, yep. I'm savoring the peace right now.
+7823|{n19}, congratulations!{p}Even the scenery looks different from yesterday!
+7824|Russian President: You've done well.{p}On behalf of the people of the world, I thank you.
+7825|Grandpa Hide-and-Seek: I got a letter from Vanya!{p}He says we should have a drink together again!
+7826|Thank you so much!
+7827|Yaay! Yaay! {n19}!{p}Thank you!!
+7828|You really defeated the aliens! I can't believe it.{p}{w20}.{w20}.{w20}.But I'm so happyyy!!
+7829|{n19}! You did it!!{p}Ahh, I'm at a loss for words.{p}Woo-hoooo!!!
+7830|Now we can live in peace.{p}It's all thanks to you.
+7831|We don't have to hide in the shelter anymore!
+7832|Well, now I've got to go back to Moscow and do all kinds of things!{p}And it's all thanks to you. Thank you!
+7835|Chief Churchill: Ohh! It's you! Thank you! Thank you so very much!
+7836|Chief Pierre: You did it! Splendid! Tres bien!
+7837|Professor Akaiset: Ohh! Everyone! You've finally done it!{p}I'm glad my research was of some use!
+7838|Chief Churchill: Thank you! Thank you so very much!
+7839|Professor Akaiset: Ohh! Everyone! You've finally done it!{p}Thank you!
+7840|{n19}, everyone,{p}thank you so much!!
+7841|Now we're free from this life underground!{p}Thank you so much!!
+7842|Tres bien! I'm so happy.
+7843|From now on, I'm going to love more freely.
+7844|Thank you!{p}The island of Britain is calling me!
+7845|{n19}, everyone!{p}Thank you! Yaaay!
+7846|Old Woman: Oh... You've done well.{p}Now Lemur's soul can rest in peace... Thank you for all you've done.
+7847|Village Chief: Lemur will live on forever,{p}inside of us, and inside of you...{p}Thank you. Thank you so very much!
+7848|(Congratulations!)
+7850|Ook kyah!!
+7851|Ookeee!!
+7852|Ook kyah kyaaah!!
+7853|Kyah kyah! Kyah kyah!
+7854|Please look.{p}Even the monkeys know that peace has come.
+7855|Thank you.{p}I'm sure Lem is happy, too.
+7856|Old Woman: You did the right thing.{p}From now on, hold your heads high.
+7857|Village Chief: Everyone,{p}thank you so very much.
+7858|Mimi: Everybody,{p}keep on doing your best, for Lem, too!
+7859|From now on, I'm going to live with hope.
+7860|{n04}: Fahren! It is finally over.
+7861|Fahren: {n04}!
+7862|{n04}: Just a little longer. I will be home in just a little longer. Wait for me, Fahren.
+7863|Fahren: I'll be waiting, {n04}! Come home soon!
+7864|{n04}: Now! Let us be off at once!
+7867|We're getting ready for the party in the back hall!{p}Please wait a little longer until it's ready.
+7868|Oh my, little boy. What's the matter?
+7869|These people...{w20} are scary...
+7870|You beat God, didn't you...? Then are you...{w40} gods...?{p}...{w30}I'm scared...
+7871|What a thing to say!
+7872|I'm so sorry. This boy doesn't really understand.{p}Thank you so very much.
+7873|We're getting ready for the party right now!{p}Everyone in town wants to talk with you, {n19}!
+7874|The party is ready! Now, please come inside!!
+7875|...{w30}I'm scared...
+7876|{n19}, thank you so very much!
+7877|Thank you so very much!
+7878|{n19}, thank you so much!
+7879|Please look at everyone's happy faces!{p}It's all thanks to you, {n19}!
+7880|It looks like the party is ready.{p}Now, please go to the hall!!
+7881|Everyone wants to talk with you!
+7882|Please wait a little longer!
+7883|To think that peaceful days have come back like this...{p}It's too wonderful!!
+7884|Oh, {n19}!{p}Would you like to look at the diary you've written so far?
+7885|I see. Thank you so very much!
+7886|Please wait a little longer until the party is ready.
+7887|It looks like the party is about ready!
+7888|{n04}! You're my master at heart!
+7889|{n19}, well done!
+7890|I... I don't know what to say... Sniff... I'm crying too much to speak... {n19}!
+7891|Yaay, it's peace, yaay! {n19}, you're so strong!
+7892|{n19}, everyone, thank you! But listen! {n01} is mine!
+7893|{n19}, now there'll be peace, won't there!?
+7894|{n19}, New York is immortal!
+7895|{n19}, thank you so very much!
+7896|{n19}, everyone, I'm so moved I can't say a thing...!
+7897|{n02}, p-please be my wife!
+7900|Everyone! Well done!

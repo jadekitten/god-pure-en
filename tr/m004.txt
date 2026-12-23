@@ -1,0 +1,411 @@
+1070|Miso, miso... Oh, what a bother! Your brain's miso will do, myaa!
+1071|Sorry to keep you waiting, myaa!!
+1072|(...{n19} ate the special miso cutlet!)
+1073|......
+1074|(Your Love went up by 5!)
+1075|That's too bad, myaa...
+1076|Ah! If it isn't the honorary citizen, myaa!{p}Was the special miso cutlet good, myaa?
+1077|Thank you, myaa. This is a token of thanks from the citizens of Myaa. My grandchild loves these, myaa.
+1078|(You got a Miso Cutlet Bun!)
+1079|Hello, myaa!!{p}This is a token of thanks from the citizens of Myaa. My grandchild loves these, myaa.
+1080|Thank you. I'll give you more when I make another batch, myaa.
+1081|Oh! It's you all!{p}Please accept this bun I made, myaa!
+1082|I'll give you more when I make another batch, myaa.
+1083|Well, myaa?{p}Was the bun I made tasty, myaa?{p}I'll give you more when I make another batch, myaa.
+1084|Is it true that the Earth revolves around Myaa Town, myaa?
+1085|Our fried shrimp is the best in Japan, myaa.
+1086|It's recommended by the honorary citizen too, myaa!
+1087|I know of no food more delicious than fried shrimp, myaa.
+1088|The PTA approves only of fried shrimp and miso cutlets, myaa.
+1089|Oh? Could it be... you're the honorary citizen, myaa!?{p}I'm so moved, myaa!
+1090|Aliens are scary, but I'm glad Myaa Town became the best in Japan, myaa.
+1091|And it's all thanks to the honorary citizen, myaa!
+1092|What are you doing, myaa?{w15} Everyone's waiting outside, myaa.{p}Huh? What's going on?{p}It's no use playing dumb, myaa!
+1093|May I sing a song for you, myaa?
+1094|Go, go, gooo, {n19}!!! Buuurn,{p}{n19}!!! That's all, myaa.
+1095|I love how cool you are, myaa.
+1096|What are you doing, myaa!?{w15} Hurry, myaa!
+1097|The mayor is upstairs, myaa!! The one next to him is the famous Princess Myaa, myaa!!
+1098|{n19} is a lucky man, myaa!{w15} Now Myaa Town is in safe hands, myaa!
+1099|Some fool named {n19} refused to become an honorary citizen, myaa!{w20} It's unforgivable, myaa!
+1100|They say the honorary citizen {n19} will be the next mayor, myaa!{w20} How wonderful, myaa!
+1101|How annoying, myaa! And I was going to tell you, myaa!
+1102|Princess Myaa: Wait a minute, myaa!
+1103|Princess Myaa: Stop wasting your time, myaa! Come and keep me company, myaa!
+1104|Welcome, myaa! This is the Hotel Royal Myaa Town, myaa.{p}Our special dinner is miso cutlets, myaa.{p}It's 350G a night. Will you be staying, myaa?
+1105|You don't have enough money, myaa!
+1106|Welcome, myaa!{p}This is the Hotel Royal Myaa Town, by appointment to honorary citizen {n19}, myaa.{p}...Oh, {n19}! For you, it's only 100G, myaa. Will you be staying, myaa?
+1107|Welcome, myaa!{w20} Oh, {n19}.{w20} Congratulations, myaa!{w20} Everyone's waiting outside, myaa!{p}By the way, will you at least write in your diary, myaa?
+1108|Everyone's waiting, myaa!
+1109|Then will you sneak a look at your diary, myaa?
+1110|Come again, myaa!
+1111|Myaa Town's medicine is the best in the world! So, where does it hurt, myaa?
+1112|Come anytime, myaa!
+1113|Myaa Town's medicine is the best in the world! Oh, if it isn't the great honorary citizen {n19}, myaa!{p}Where does it hurt, myaa?
+1114|Oh! What are you doing in here, myaa!?{w25} It's no joke if the guest of honor is late, myaa!
+1115|Myaa!{w10} Myaa!{w10} Myaaa!!{w10} ...I just came to this town, so I can't say it right yet.
+1116|What!?{w20} You're that famous honorary citizen {n19}!?{w30} ...{w25}Isn't it embarrassing?
+1117|I'm so jealous, myaa! Be happy, myaa!
+1118|Myaa!{w10} Myaa!{w10} Myaaa!!{w10} ...I can finally say it right these days, myaa!
+1119|Welcome, myaa! Will you buy some souvenirs, myaa?
+1122|Princess Myaa: {n19}...{w30} {n19}!!
+1123|Princess Myaa: {n19}, wake up, myaa!
+1124|Princess Myaa: {n19}! I am the daughter of the great Mayor Myaa, the splendid Princess Myaa, myaa!{p}Are you awake, myaa?
+1125|I'm glad to hear it, myaa! SMOOCH!
+1126|My passionate kiss will wake you up, myaa! SMOOCH!
+1127|Princess Myaa: I'm so moved that you saved Myaa Town from danger, myaa!{p}So I came all this way to give you a reward of my own, myaa.{p}Please accept it without a word, myaa.
+1128|(Princess Myaa held out a ring in terrible taste...)
+1129|Princess Myaa: When you've made up your mind, tell me, myaa!
+1130|Princess Myaa: Have you made up your mind, myaa?
+1131|You'll take it, won't you, myaa?
+1132|({n19} got Princess Myaa's Ring!)
+1133|Princess Myaa: Mwee hee hee! I'll tell Papa right away, myaa!
+1134|Princess Myaa: Mwee hee hee!!!
+1135|Our relationship has already passed the point of no return, myaa!{p}It's no use fussing, myaa!
+1136|It's an important matter, myaa. Take your time and think, myaa.
+1137|(The sliding door won't open... It seems to be locked.)
+1138|Mayor Myaa is waiting in the back, myaa!
+1139|Hurry up and go in, myaa!
+1140|You were chosen as an honorary citizen, myaa!? I'm so jealous, myaa!
+1141|An honorary citizen is the pride of Myaa, chosen only once every ten years, myaa!{p}It's a wonderful thing, myaa!
+1142|An honorary citizen is the pride of Myaa, chosen only once every ten years, myaa!{p}Only a fool would refuse, myaa!
+1145|Mayor Myaa: I heard about you and my daughter, myaa!{p}As her father I'm sad, but I won't come between you, myaa.{p}Be happy together, myaa.
+1146|Mayor Myaa: If it isn't {n19}, the greatest man in the world after me, myaa!!{p}As an honorary citizen, you have a duty to spread the wonders of Myaa Town all over the world, myaa!{p}Work hard, myaa!{p}Oh yes, the princess wanted to see you, myaa! Go and see her, myaa!
+1147|Mayor Myaa: If it isn't {n19}, who failed to become an honorary citizen, myaa!{p}Do you regret it, myaa?{p}I'm sad that you took the princess from me, so we're even, myaa!
+1148|Mayor Myaa: If it isn't {n19}, the greatest man in the world after me, myaa.{p}You came all this way to see me, myaa? I'm impressed, myaa.
+1149|All right, I'll give you this as a reward, myaa.{p}It's amazing for a stingy Myaa man to give something away, myaa.
+1150|(You got Myaa Wine!)
+1151|Mayor Myaa: If you run out, I'll give you more, so come back anytime, myaa.{p}...By the way, have the wonders of Myaa Town spread all over the world yet, myaa?
+1152|But don't forget your duty to spread the wonders of Myaa Town all over the world, myaa!
+1153|Mayor Myaa: If it isn't {n19}, myaa! It's been a while, myaa!{p}Make yourself at home, myaa! The princess wanted to see you too, myaa!
+1154|Mayor Myaa: Well done! You're a great man, myaa!
+1155|All right, I'll give you this as a reward, myaa.
+1156|(You got the Shachihoko Sword!)
+1157|Mayor Myaa: That sword is a masterpiece handed down in Myaa Town since long ago. Take good care of it, myaa.{p}I'm making you an honorary citizen of Myaa Town.{w30} Aren't you happy, myaa?
+1158|You don't have to be shy, myaa. Outsiders are so naive, myaa!{p}You really want to be an honorary citizen, don't you, myaa?
+1159|...If you insist, then it can't be helped, myaa.{p}Your honorary citizenship is canceled, myaa!{p}...{w25}Are you really sure, myaa?
+1160|...How selfish, myaa! This is why you can't trust outsiders, myaa!{p}Oh well, myaa. Anyway, tonight is a night to celebrate, myaa!
+1161|I like an honest man, myaa!
+1162|({n19} became an honorary citizen of Myaa Town!)
+1163|Mayor Myaa: You're now the greatest man in the world after me, myaa!{p}As an honorary citizen, you have a duty to spread the way of Myaa all over the world, myaa!{p}Work hard, myaa!{p}Now, tonight is a night to celebrate, myaa!
+1164|Princess Myaa: For your beloved me, go and beat those aliens to a pulp, myaa!{p}And on the day peace comes...{p}Mwee hee.{w30} Mwee hee.{w30} Mwee hee hee hee hee.
+1166|Mayor Myaa: Heeey! Sing, myaa! Dance, myaa!! Tonight, anything goes, myaa!
+1167|(The feast went on until midnight...)
+1169|This one is a wicked outsider who speaks a foreign language, myaa. If you go near him, he'll bite you, myaa.
+1170|Oh, hey, help me out here. In this town it's all "myaa, myaa", and I can't take it!{p}.{w30}.{w30}.{w30}Huh!? If you swing a sword, it'll make a hole in the wall!?{p}.{w30}.{w30}.{w30}Gimme a break!
+1171|Mayor Myaa: Look wherever you like, it's no use.{p}I am Mayor Myaa, the greatest man in Myaa Town, the capital of Japan, myaa.{p}Lately so many aliens have been coming from Inuyama Zoo that I'm questioning you personally.{p}You're{w30} an alien, aren't you, myaa?
+1172|I knew it. You're sentenced to death, myaa!!{w30} Farewell.
+1173|I can't believe you, myaa. Then answer me this.{p}Now that Geo Tokyo and Osaka are gone,{p}the greatest man in this country is me, the mayor of Myaa Town.{p}Don't you think so, myaa?
+1174|You're lying, myaa. Your eyes are laughing. You're sentenced to death, myaa!
+1175|What a cheeky one. You're sentenced to death, myaa!
+1176|...Wee... Hic!
+1177|Heh heh, a newcomer... Got any booze on you?
+1178|Booze, booze! Don't hide it, hand it over...
+1179|Hey... Wait.
+1180|I said wait...
+1181|...Oho, that footwork. What a shame. Such a shame!
+1182|...But you've got a good look in your eyes.{p}Here, try swinging this.
+1183|What a shame, such a shame! Kid, that's no good. Give it here.
+1184|I like you, kid! You've got talent.{p}If I train you, you're sure to become the world champion of swordsmen!{p}Let's go on a training journey, beating aliens along the way!{p}We should be able to get out of town through this hole.{p}Let's go, kid!
+1185|(Dan Kichi joined your party!)
+1186|Zzz...{w25} Zzz...
+1187|(It seems to be just a drunk...)
+1188|Dan Kichi: Hey! What are you doing? You got us caught again!{p}Good grief. Give it here.
+1189|(There's a little strange-colored water inside...)
+1190|(Will you drink it?)
+1191|(It tasted a little odd...{p}...{w50}Your HP was restored!)
+1192|(The pot is empty...)
+1193|"Right... Dengana's Information/ Left... Exit"
+1194|This town's hard on outsiders, so I live here on the sly.{p}What can I do for ya?
+1195|Let me stay!/Any news?/Sell me something!/See you
+1196|See ya, thanks!
+1197|Welcooome! What'll it be?
+1198|What d'ya wanna know?
+1199|About Neo Kobe/About Myaa Town/About the aliens/See you
+1200|Well, just this once, I'll tell ya for free!{p}The alien army around here is mostly monsters made by alterin' the animals of Inuyama Zoo, up north.{p}The ones outside ain't much, but the ones inside Inuyama Zoo are tough.{p}If ya value your life, stay away.
+1201|Ah, good question! I got somethin' special!{p}Which'll it be?
+1202|About Mayor Myaa...10G/About Princess Myaa...5G/About Dan Kichi...1G/See you
+1203|He's the famous mayor who runs Myaa Town.{p}He's cold to outsiders, but the townsfolk seem to trust him.{p}And they say he dotes on his daughter, Princess Myaa.
+1204|Cash, cash! Ya ain't got enough cash!
+1205|She's what they call the treasure of Myaa Town! A blushin' 17-year-old princess!{p}But no one's ever actually seen her.{p}Well, if ya became an honorary citizen, ya might get to meet her...{p}That'd be tough for an outsider, though.
+1206|They say that long ago he was the champion of the world swordsmanship tournament.{p}But after that he burned out, white as ash, and didn't feel like doin' anything anymore.{p}Now he's just a drunk.
+1207|Ah, good question! I got somethin' special!{p}Which'll it be?
+1208|Deluxe...800G/Pine...400G/Bamboo...200G/Plum...100G/See you
+1209|The watermelon rows are number rows. The number rows are phone rows.{p}The order is: first, "left 1, up 2".{p}Second, "left 2, up 1".{p}Third, "left 2, down 1".{p}Last, "right 1, down 2".{p}Well, that should be enough, right?
+1210|They say there're four numbers in all. The last number's the biggest.{p}The first number's the second biggest.{p}And the second number's bigger than the third.{p}Man, I don't really get it either.
+1211|Don'tcha think the rows of watermelons in Neo Kobe look like somethin'?{p}They say there are watermelons in there that're different from the rest!{p}And the sunflowers have a secret too.
+1212|They say the entrance to Bless is hidden somewhere in Neo Kobe.{p}Seems ya punch in some numbers someplace...{p}If ya wanna know more, it's cash, cash!
+1213|The tent's the color of poop, but don't hold it against me!{p}It's 150G a night.
+1214|Ya ain't got enough money!
+1215|Then will ya sneak in some diary writin'?
+1216|Dan Kichi: Hey! {n19}! Let's go to Myaa Town first!{p}We've got to tell everyone!
+1218|Don't hit the watermelons!
+1219|(Thump thump... Sounds good!)
+1220|(Knock knock... Hm?)
+1221|(Knock knock... Hm? ...It's still green.)
+1222|(Knock knock... Hm? ...This one's big.)
+1223|(Knock knock... Hm? ...Sounds like it's full of seeds.)
+1224|(Knock knock... Hm? ...It's small.)
+1225|(It's a green sunflower!!)
+1226|(It's a big sunflower!!)
+1227|(It's a sunflower full of seeds!!)
+1228|(It's a small sunflower!!)
+1229|(There's a telephone...)
+1230|(The manhole opened!)
+1231|(The manhole is open!)
+1232|(The number you have dialed is no longer in service...)
+1237|(...All lines are currently very busy.{p}Please hang up and try again later...)
+1238|(It's a manhole...)
+1239|"Dengana's Information: Now Open!"/Doing business beneath Myaa Town! Accurate information at honest prices! Service!! Service!!
+1240|"Dengana's News"/They say Princess Myaa of Myaa Town is finally engaged!!{p}And the lucky man is {n19}, who beat the aliens at Inuyama Zoo!?{p}{n19} sure has{w30} some{w30} pretty{w30} good{w30} taste! Heh heh heh! - Dengana
+1241|Every ship's been sunk by the aliens...
+1242|There are sea aliens in the sea,{w20} right?
+1243|You beat Dr. Z!? ...So that means things will be a little more peaceful!?
+1244|Don't you want to hurry out to sea and travel the world freely?
+1245|All living things were born from the sea, long, long ago.{p}...{w30}I wonder where the aliens were born.
+1246|It feels like the sea's been rough because of these strange earthquakes.
+1247|I can't believe Mt. Fuji erupted! I'd flee Japan, but there are no ships... Ahh!
+1248|Welcome to Neo Kobe. This is a town where people who long for peace live quietly.{p}...Huh?{w20} Bless?{w25} What's that?
+1249|Welcome to Neo Kobe!{p}We pretend to be a harmless town to camouflage the Bless underground.
+1250|Welcome to Neo Kobe.{p}...Hm? Aren't you the one who saved the Attack Team!?{p}Thank you so much!
+1251|Welcome to Neo Kobe.{p}Lately we've been seeing suspicious figures around.{p}I hope it's not a bad omen...
+1252|I hear there was a big battle over in Kyushu too!{p}Huh?{w20} The result?{w20} We won, of course!
+1253|Welcome to Neo Kobe! This is a town of people who've decided to fight the aliens!
+1254|By the way, haven't there been an awful lot of earthquakes lately?{p}I'm sick of it...
+1255|This is terrible! Mt. Fuji...!
+1256|Most towns were destroyed by the aliens.{p}We've managed to rebuild this one this far, but...{p}A Bless in Neo Kobe?{w25} I've never heard of it.
+1257|Bless is a secret. You never know where the aliens are listening.
+1258|Did you hear?
+1259|Wow, that's really something!{p}That's the Attack Team for you!
+1260|I hear the Attack Team wiped out the aliens at Inuyama Zoo!
+1261|There's been more damage from the aliens again lately...{p}And weird people are hanging around... I hope nothing happens.
+1262|I feel like there's been less damage from the aliens lately.{p}I'm happy about it, but...{p}I also have a bad feeling.
+1263|I hear the epicenter of the recent earthquakes is unclear, so they call them "ghost quakes".{p}I have a bad feeling.
+1264|That last earthquake was huge!{p}Huh? Mt. Fuji erupted!? No waaay!!
+1265|I feel like there's been less damage from the aliens lately.{p}But I'm sure there are still lots of places suffering because of them...
+1266|If we had a Bless, the aliens would attack us again, wouldn't they?{p}Don't say such strange things!
+1267|Please don't talk too much about our Bless elsewhere, okay?
+1268|That's the Attack Team for you!{p}Our star of hope!
+1269|They say if you join Fatimaism, you'll be happy...{p}I wonder if it's true.
+1270|I hear there's a restaurant with delicious food in the west of Japan, on the coast of the Sea of Japan!{p}If only it weren't times like these, I'd love to go.
+1271|Hey, I heard! You were the star of the show!{p}Well, do your best not to slow the Captain down!
+1272|What do I do!? What do I do!? Somebody help me!
+1273|Damn those aliens! We'll show them the power of humanity!{p}...So, I'm leaving it to you!
+1274|...Mister, are you from Bless?
+1275|I see...{p}Doesn't this watermelon field look like something? ...Hello, hello? Just kidding.
+1276|Hmm...
+1277|Sorry about before. What I really wanted to say was, do your best for me too!
+1278|I know!{p}You're the one who saved the Attack Team, right!?{p}Wow, wow!{p}Mister, do your best for me too!
+1279|I want to grow up soon and help you guys out!
+1280|I'm not worried! 'Cause we've got you guys!
+1281|That's strange...{p}I came all the way from Nagasaki because I heard there was a big Bless in this town...
+1282|In Nagasaki, a religion called Fatimaism is all the rage lately.{p}...They say if you join, the aliens won't attack you.{p}Maybe I'll join too...
+1283|Lately, Fatimaism believers have been turning up in this town too.{p}If they can travel all the way from Kyushu safely, maybe it really does bring divine favor.
+1284|I was thinking of joining Fatimaism, but I hear the founder was an alien?{p}Whew, that was close.
+1285|Do you know?
+1286|I hear their leader was a super-elite of Bless!
+1287|I hear there are people traveling all over Japan, beating aliens!
+1288|If Mt. Fuji erupts... it won't matter where we run, will it...?
+1289|I'm glad the eruption of Mt. Fuji wasn't too bad.{p}Huh? It's thanks to you? Wahaha.{w60} Nice joke!
+1290|Of course, it's crawling with monsters and aliens outside the town.{p}But lately I've been thinking we might just make it!
+1291|How about a Takoyaki Bun, our specialty?
+1292|{n02}: Again...
+1293|{n03}: I've got a bad feeling... I dunno why, but this earthquake feels really bad!
+1294|{n01}: Anyway, let's go see the professor.{p}We might learn something.
+1295|I'm quietly waiting for death like this.{w30} Without this one, I'd be so lonely, so lonely...
+1296|Loneliness isn't weakness. Loneliness is the proof that we lived our lives together.
+1297|My son lives in Myaa Town.{p}He said it's a hard town for outsiders, though...{p}Did you meet him?
+1298|He's a bit greedy, but he's a good boy who never tells a lie.
+1299|I hear he sells information underground...{p}I do hope he's all right.{p}If there's ever something you don't know, please go and see him.
+1300|Oh my, welcome. Make yourselves at home.
+1301|The world's in a terrible state, isn't it?{p}I wonder if my son's doing his best.
+1302|I hope peace comes soon and our family of three can live together again.
+1303|At a time like this, it's worrying to have the family living apart.{p}...I hope my son's all right.
+1304|I used to be a doctor long ago. I can take a look at you, if you like.
+1305|Long ago, they say there was a serial murder case in Portopia.{p}But Portopia was wiped out by the aliens, too.
+1306|Long ago, they say there was a murder case in Okhotsk, too.{w20} I wonder what's become of Okhotsk now.
+1307|I'll only ask this once.{p}Of the two famous RPGs, which do you like?
+1308|The one that starts with D/The one that starts with F
+1309|...{w60}Is that so?
+1310|I'm never speaking to you again.
+1311|To think Mt. Fuji would erupt... It doesn't pay to live too long...
+1312|Murders and strange happenings are common in Western-style mansions, but the one in this town is just a normal house.{p}You can relax.
+1313|Why, welcome.{w30} It must have been hard with so many aliens outside the town.{p}We can rent you a room upstairs, if you'd like to stay.{p}It's 300G a night...
+1314|Then please go on upstairs.
+1315|I'm sorry, but you don't have enough money...
+1316|If you're staying, please go on upstairs.{p}You've already paid.
+1317|Then will you sneak a look at your diary?
+1318|Just let me know anytime.
+1319|Have you been to Myaa Town, to the east?
+1320|I'm surprised you escaped safely!
+1321|That's good! It's hard on outsiders, so you'd better not go near it for no reason!
+1322|Maybe it's because the aliens at Inuyama Zoo are gone, but it seems they've stopped arresting every outsider they see.
+1323|I hear some show-off became an honorary citizen.{p}Good grief.
+1324|I hear that Princess Myaa got herself a fiance.{p}Here's to a brave man!
+1325|At times like this, don't panic, just think slowly.{p}...No, I'm scared after all.
+1326|Whew, I was really worried for a while there.{p}What a relief. What a relief.
+1327|(There's a bed. Will you stay the night?)
+1328|Dan Kichi: I'm not a trooper, so I can't go in.{p}I'll be waiting here!
+1329|Dan Kichi: Hm? Are you done? All right! Let's go!!
+1330|(It seems to have collapsed inside...)
+1332|Captain: Whew... That was close...
+1333|Captain: I told you to stay back... I could have beaten it alone...{p}Well, good luck!
+1334|Dan Kichi: {n19}!
+1335|Dan Kichi: Oh, {n19}. I knew I had an eye for talent. You're really something!
+1336|Dan Kichi: All right! Let's go back to Myaa Town!{p}Come on! Let's go!
+1337|(You found the Zoo Key!)
+1343|Dan Kichi: Hm...? That's... It looks like some kind of key...
+1344|Dan Kichi: Ah!
+1347|Transport of the wounded is complete!
+1348|Captain: Good work.
+1349|Captain: This completes our mission.{p}The Attack Team will now return to Neo Kobe.
+1350|Yes, sir.
+1351|Captain: Let's go!
+1352|(It's locked. ...You can hear a terrible voice coming from inside.)
+1353|The Captain... went in alone...
+1354|...What in the world is going on in this zoo?
+1355|Ugh... To think I wasn't beaten by a monster, but by a plain old lion...
+1356|Oh? Was it you who helped the Captain?{p}Thank you so much.{p}By the way, would you like to rest?
+1357|Then will you sneak in some diary writing?
+1358|Be careful!
+1359|If I stayed in the panda cage, would I be popular too?
+1360|Say hi to everyone for me.
+1361|...I was looking at the animal signs when they got me...
+1362|ROAR!! I'm free! I'm free! Thank you. ROAR!!
+1363|Damn, I didn't know they'd be this strong...
+1364|Thank you so much!{w20} Huh?{w30} Captain {n01}? He went back to Neo Kobe Bless.{p}By the way, would you like to rest?
+1365|Then will you sneak a look at your diary?
+1366|Leave the defense of this place to us!
+1367|Brrr...{w30} I wonder what they're going to turn me into...{p}{w30}Ah!{w20} I can talk, so does that mean I've already been altered?
+1368|...Thank you. I'm sure my friends are happy, too.{p}After today, I'll keep my mouth shut and live on as an ordinary animal...
+1369|There should be a secret passage leading underground somewhere...
+1370|No matter how many we beat, they just keep coming...
+1371|Thank you so much!{w20} Now the people of Myaa Town will surely welcome you, too.
+1372|{n19}, you and your friends are our pride!
+1373|...I can hear something like the groans of animals coming from somewhere...{p}I hope the Captain is all right...
+1374|The emperor penguins of the Antarctic stand on the ice, staring out at the sea.{p}{w20}They're not waiting for some phantom lover.{p}They're watching anxiously to see if there are seals in the water that will eat them.{p}Before long, the emperor penguins begin to jostle each other.{p}And then, one of them is pushed off the edge into the sea.{p}By watching that one, they judge whether there are seals.{p}{w40}...I'm the emperor penguin who was pushed in.
+1375|It can't be helped. My master just changed from a human to an alien.
+1376|Oho. So my master is a human again...
+1377|You know,{w20} I'm a lion. If you talk to me from this close, I'll eat you.
+1378|You know, I'm a lion, but since you beat the aliens, I'll never eat you.
+1379|Brrr... Brown bears and polar bears really are different!
+1380|!? I'm saved!!{w15}.{w15}.{w15}.{w15}Brrr. I'm so happy, I'm shaking!
+1381|They're going to turn me into a monster, so I'm running away.{p}I wonder what happened to Mr. Elephant...
+1382|I got away without being turned into a monster.{p}I wonder what happened to Mr. Elephant...
+1383|Don't you die on me. Where does it hurt?
+1384|"Gorilla" (Nickname: Gori)/ Likes: Coffee/ Skill: Dying on duty
+1385|"Emperor Penguin" (Nickname: Sacrifice)/ Likes: Preserving DNA/ Skill: Survival of the fittest
+1386|"Lion" (Nickname: King)/ Likes: Dice, love stories/ Skill: Washing wool
+1387|"Polar Bear" (Nickname: A/C)/ Likes: Beavers/ Skill: Sleep timer
+1388|"Tiger" (Nickname: Peddler)/ Likes: Wandering/ Skill: Broken hearts
+1389|"Elephant" (Nickname: Mr. Elephant)/ Likes: Tough pencil cases/ Skill: Keeping warm
+1390|"Panda" (Nickname: What's That?)/ Likes: "Pan-da"-cakes/ Skill: Bad puns
+1391|"Monkey" (Nickname: Guts)/ Likes: Tractors/ Skill: Dancing
+1392|"Adelie Penguin" (Nickname: Cool)/ Likes: Fresh breath/ Skill: Brushing teeth
+1393|(It seems to be locked...)
+1394|(You used the Zoo Key!)
+1395|"50G per turn"{p}(Put in money?)
+1396|(You don't have enough money!)
+1397|Eek!{w30} ...Oh, you scared me! I couldn't escape in time, so I set up shop here.{p}So, what do you need?
+1398|Wow! Thank you for saving the zoo!{p}So, what do you need?
+1399|Buy souvenirs/Rest/Information/Quit
+1400|Be careful!
+1401|What would you like?
+1402|It's a shabby tent, but it'll cost you 300G. Will you sleep?
+1403|Huh? You don't have enough money.
+1404|Then will you sneak in some diary writing?
+1405|There's some kind of facility beneath this zoo, but I dropped the key to the door.{p}All kinds of animals are carrying it around in their mouths, so I have no idea where it is...
+1406|Do you want more hints?
+1407|I can't tell you for free...{p}How much will you give me?
+1408|200G/1000G/Quit
+1409|Well, good luck!
+1410|If you look through the telescope in the back, I think you can see the animals carrying the key.{p}If you can work out who carried it last, and where... I think you'll find it...{p}Got it?
+1411|I'll tell you once more.
+1412|The penguin said it wasn't the first to pick up the key, nor the last to drop it.{p}The goat said it picked up what the bear dropped.{p}The key the lion dropped was picked up by an animal that isn't a cat.{p}The cat picked up what someone other than the penguin dropped!{p}So the last one to drop it was...{p}Got it?
+1413|Well, good luck!
+1414|Thanks to you, this zoo is at peace too!{p}Thank you so much!
+1415|"Inuyama Vending Machine/ Win and get one free!"
+1416|Power Drink...50G/Psycho Drink...300G/Miss You...300G/Quit
+1417|Dan Kichi: Damn! This lock is tough.
+1418|Dan Kichi: {n19}, I'll stay here and let the animals out of their cages.{p}You go on ahead!{w20} ...Be careful.
+1419|Dan Kichi: {n19}, where are you going?{p}Don't worry. You can manage on your own!
+1420|ROAR!!{w50} ...Huh!?{w20} You're going to save me!?
+1421|...One after another, my friends had their bodies changed...
+1422|...I'm next... Please! Kill me before they turn me into a monster!
+1423|Dan Kichi: Oh, {n19}. I knew I had an eye for talent. You're really something!{p}I'm going back to Myaa Town ahead of you. It's time for a victory drink!
+1424|......
+1425|Dr. Z: Stop this futile struggle!
+1426|Captain: Shut up! This is for my men!
+1427|Dr. Z: What a noisy fly. Die!
+1428|Captain: D-Damn it...
+1429|Dr. Z: Now do you see how terrifying I, Dr. Z, am?{p}But{w30} the moment you see it is the moment you die!
+1430|Captain: ...You! Stay back. ...I'll beat this guy myself!
+1431|Captain: Why, you!
+1432|Dr. Z: Hahaha. Humans are such cute creatures.{p}Why do you do such futile things?{p}Animals are far better. Now, it's time for you humans to die!
+1433|Dr. Z: Oho, you seem a bit more decent than most humans.{p}I'll be taking your DNA. It should make a fine monster.{p}Now, time to get serious...
+1434|Dr. Z: Your genes, your DNA, will make a fine monster.{p}You can die in peace!
+1435|Dr. Z: ...Th-This can't be... L-Lord Dak Solja... *cough*
+1436|Captain: ...This looks bad...
+1437|Captain: Hey! It's going to blow! Let's get out of here!
+1438|Kyushu is beyond this point. Unauthorized entry is forbidden.{p}Leave at once!
+1439|Thank you so much. It seems no one's life is in danger.{p}...Please be careful!
+1440|Oh! It's you! Please go through!
+1441|It's dangerous up ahead.
+1442|Leave this place to us!
+1443|We'll never let the aliens get past here!
+1444|Please be careful.
+1445|What if the aliens attacked for real?{w30} Brrr... I don't want to think about it.
+1446|A traveler... su... suddenly...
+1447|They're... not normal...
+1448|At first, I thought they were human...
+1449|...Ow ow ow. You saved us...
+1450|S... Somebody...!
+1451|Gwah!
+1452|Urgh!
+1453|Captain: You saved us, {n19}.
+1454|Captain: You guys, take in the wounded!
+1455|Yes, sir!!
+1456|Captain: We lost contact, so I came in a hurry...
+1457|Captain: Up ahead is Kyushu...{p}Something smells...
+1458|Captain: Well, whatever.{p}You're continuing your journey, right? Good luck.
+1459|Captain: Huh? What are you talking about? I have no intention of traveling with you.{w30} See you.
+1460|(Will you ask the Captain once more?)
+1461|Captain: Once I've decided something, I don't change my mind. Come on, let's shake hands goodbye.
+1462|Captain: Then let's shake hands goodbye.
+1463|(Will you shake hands goodbye?)
+1464|Captain: See you. Good luck.
+1465|Captain: You could at least shake hands. It's good manners.
+1466|Captain: ...{w30}What was that just now!?{p}...{w30}Could it be that your power and mine...
+1467|Captain: That's it! They called to each other... They resonated!{p}Psycho resonating with Psycho!?{w40}{p}All right! Let's go together!{w30} This is going to be interesting!{p}Once I've decided something, I don't change my mind. Come on, let's go!!
+1468|({n01} joined your party!)
+1469|(You can hear people talking...)
+1470|.{w20}.{w20}.{w20}Fatimaism is a sham anyway{w20}.{w20}.{w20}.
+1471|Rumor has it that believers who are taken to Shuri Castle in Ryukyu never come back{w20}.{w20}.{w20}.
+1472|".................."
+1473|"House of the Fools Who Defied Lady Fatimaria"
+1474|The head temple of Fatimaism is in Ryukyu.{p}The only way there is by ship, but the aliens have sunk every ship in this town...{p}No, wait. I believe Mr. Glover, who used to live here, had the last one...{p}But he left long ago.
+1475|Those who've lost their emotional support may say harsh things, but I think this was for the best.
+1476|Oh, that's right.{p}It's not much of a thank-you, but please accept this.
+1477|(You got a Harbor Bun!)
+1478|I'll give you more when I make another batch.
+1479|Thank you. Thank you so much.
+1480|It's been a while!
+1481|Oh, that's right.{p}Please accept this.
+1482|Was the bun I made tasty?
+1483|Please let me pray for your happiness.
+1484|May the blessings of Lady Fatimaria be upon you.
+1485|Go to HEEELL!
+1486|({n19}'s party's HP dropped to 1!)
+1487|What should I cling to from now on?
+1488|Do you know this proverb?
+1489|"If one is not of Fatimaism, one is not human." That's how it goes.
+1490|"If one is of Fatimaism, one is not human." That's how it goes.
+1491|Ever since I came to believe in Fatimaism, all my suffering has vanished.{p}Whatever people say, I'm content.
+1492|If God does not exist, it is necessary to invent him. That's all there is to it.
+1493|Ahh, I want to meet Lady Fatimaria.{p}How can I get to Ryukyu?
+1494|Even if it was a lie, I wanted them to go on deceiving me...
+1495|Are you happy?{p}If you believe in Fatimaism, you will be happy.
+1496|What is happiness? I no longer have any idea.
+1497|Lady Fatimaria has a mysterious power and heals all suffering.
+1498|There's no such thing as utopia, is there?
+1499|Welcome... This is Nagasaki. Are you happy?{p}If you believe in Fatimaism, anyone can become happy...

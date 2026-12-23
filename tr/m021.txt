@@ -1,0 +1,209 @@
+6190|Vice-Chief McCartney: No,{w20} but...
+6191|Linda: I may slow them down, it's true, but I can at least show them the way.
+6192|Vice-Chief McCartney: But...{w20} Listen, Linda.
+6193|Linda: ...Father!{w30} Please don't let your personal feelings get in the way at a time like this!{p}...Now, please excuse us!
+6194|Linda: Sorry to keep you waiting.
+6195|{n01}: Father!?
+6196|Linda: It doesn't matter! Now, let's go!
+6197|For now, it's safe here. So, does it hurt anywhere?
+6198|Hooray for the treaty!{w30}
+6199|Hooray for the aliens!{w30}
+6200|Hooray for President Washington!{w30}
+6201|Hooray for Chief Lennon!{w30}
+6202|Hooray for Ambassador Michael!{w30}
+6203|Chief Lennon: Ahem. We will now open the special peace conference{p}to conclude a peace treaty between our new friends, the aliens, and mankind.
+6204|Chief Lennon: This is the goodwill ambassador of the alien army, Michael!
+6205|Chief Lennon: This is the President of the United States of America, M.K. Washington!
+6206|Chief Lennon: And the proceedings will be led by me, J. Lennon, Chief of NY Bless...{w40}
+6207|{n01}: {n19}, shall we go?
+6208|{n01}: I'm going!
+6209|{n01}: All right!!
+6210|{n01}: Mr. President! Please wait!{w40}
+6211|Chief Lennon: Who are you!? How rude!
+6212|{n01}: Chief Lennon! You mustn't believe the aliens!
+6213|Michael: ...Well, well, everyone.{p}I'm impressed you made it all the way to New York.
+6214|{n02}: ...Why are you doing this!?
+6215|Michael: Why? For peace. Isn't it obvious?
+6216|{n01}: Mr. President! Please reconsider!
+6217|President Washington: The treaty has just been signed...{p}This is the best way.
+6218|Chief Lennon: What are you doing!? Arrest these people!
+6219|{n02}: Chief Lennon, please, once more...{w40}
+6220|{n02}: Eek!
+6221|{n04}: {n02}!?
+6222|{n02}: ...{w20}This person isn't human!
+6223|Chief Lennon: What are you talking about? Now, arrest them!
+6224|{n04}: Pardon me!{w40}
+6225|President Washington: N-No, it can't be...!
+6226|Great Catastrophe: ...You've done something very annoying.
+6227|President Washington: Th-Then...{w30} where is...{w30} Chief Lennon!?
+6228|Great Catastrophe: ...{w20}In heaven.
+6229|Great Catastrophe: Don't be so shocked, Mr. President.{w20} The treaty has been signed.{p}{w20}Soon, our friends will come to this planet.
+6230|President Washington: N-No! I signed the treaty because I believed in Chief Lennon!
+6231|Great Catastrophe: How I've missed it... This home planet of ours...
+6232|Great Catastrophe: Let me tell you fools something.{p}We are not aliens.{p}We are the Native Earth.
+6233|{n02}: The Native Earth...?
+6234|Great Catastrophe: Long, long before you humans appeared, this planet was ours.{p}We're only asking you to give it back.
+6235|{n04}: Do not lie! Then why did you disappear from the Earth!?
+6236|Great Catastrophe: Our legend tells us this:{p}that we "incurred the wrath of God"...
+6237|{n02}: The wrath of God?
+6238|Great Catastrophe: What nonsense. We are God. And we shall become your God once more.
+6239|{n01}: ...Don't give me that!
+6240|Great Catastrophe: We are God. I'll show you that power!
+6241|{n02}: Wh... What is this!?
+6242|Michael: Great Catastrophe! This isn't what you promised!
+6243|Catastrophe: Heh heh heh.{p}Michael! Your methods are too soft! I should have done this from the start!{p}Now, give us back this planet we've missed so much!
+6244|Michael: Great Catastrophe! Please stop!
+6245|Great Catastrophe: Break!{w10} Break!{w10} Die!{p}And this planet will return to our hands!
+6246|Michael: Great Catastrophe! Stop this!
+6247|Great Catastrophe: What are you doing!? You fool!{p}So one born of a human is useless after all.{w30} Begone!
+6248|Michael: Gahh...{w40}
+6249|Great Catastrophe: ...You're next.
+6250|Great Catastrophe: ...It can't be... For humans to use such power... I'll remember this...
+6251|President Washington: I only...{w30} wanted to save everyone... Ohh... What have I done...?
+6252|President Washington: Welcome back, everyone. They've all gone out to rebuild New York.{p}We'll rebuild this town, I promise you!{p}...{w30}After that, I'll take responsibility{w30} and resign as President.{p}I'll do my best!
+6253|The doctor was arrested for being friends with Vice-Chief McCartney...{p}There's nothing here, but will you be staying?
+6254|Then will you write in your diary?
+6255|Do your best! Nurses are on your side!
+6256|The doctor was arrested for being friends with Vice-Chief McCar...{w60}{p}What!?{p}The doctor's safe?{p}I'm so glad. Thank you for telling me.{p}There's nothing here, but will you be staying?
+6257|I just knew you people would do it!
+6258|Ohh, you saved me.{p}So, does it hurt anywhere?
+6259|(You found Sam's diary! Will you read it?)
+6260|"Month ○, Day ×. Sunny. Today the captain got mad at me.{p}I may be a slowpoke and a turtle, but he didn't have to say it like that...{p}I was so upset I was crying up on the roof, and Tony, my pal from the Elite Guard, cheered me up.{p}Tony's a nice fella for a city boy.{p}Come to think of it, there was some funny writing on the roof floor.{p}...Was it a 3? Was it a 5? Anyway, I decided to make it my lucky number."
+6261|(You put it back...)
+6262|I'm looking into the ruins of the world on Professor Orangiset's orders.
+6263|The meteorites changed the shape of the land, so there are places you can't get to by land or by sea...
+6264|If the aliens are the Native Earth{w20}... in other words, the first people of the Earth, then where is their headquarters...?
+6265|Information keeps coming in from Blesses all over the world!
+6266|The Chief's been acting strange lately...
+6267|He used to be such a good man, who listened to what everyone had to say...
+6268|Ah, you people!
+6269|"Currently Out of Order"
+6270|"......"{p}(There's some kind of message on the screen... Will you read it?)
+6271|"Arrange the numbers from the (highest)."
+6272|"I hope it's curry and rice tonight."
+6273|"Points to Note at the Signing Ceremony"
+6274|"Plan for the Examination of the World's Women"
+6275|"This month's goal: Don't throw trash in the vase!"
+6276|(It reads "2"...)
+6277|Professor Orangiset: I'm looking into the ancient civilizations, but I don't know much yet.{p}But it seems the Nazca plains, the Ararat Temple and Easter Island haven't been investigated yet.{p}Be careful. Come back again.
+6278|Professor Orangiset: What? The eyes of a moai?{p}Hmmm... Come to think of it, I've heard that there's another island with moai besides Easter Island, but...
+6279|Professor Orangiset: What!? The continent of Lemuria!?{p}Hmmm... I can't believe it.{p}So the legend was true...{p}Lemuria is said to have been a continent in the sea between India and Australia.{p}Why not investigate that area?
+6280|Professor Orangiset: What!? So the continent of Lemuria was real!{p}I can't believe it. I simply can't believe it.{p}What? Noah's Crest...?{p}Oh, could that have something to do with the Ararat Temple, north of Kasbah Village?{p}I'll be waiting for your next report.{p}Be careful.
+6281|Professor Orangiset: Oh! Welcome back! What? The Stone of Truth of Ararat?{p}Hmmm... The Vice-Chief may know something.
+6282|Professor Orangiset: The Bermuda Sea is southeast of here, in the Atlantic Ocean.{p}{n19}, {n01}, {n02}, {n04}.{p}That's probably their last base.{p}I'm counting on you.
+6283|Professor Orangiset: {n19}, {n01}, {n02}, {n04}.{p}The continent of Mu is floating in the sky above the middle of the Pacific Ocean.{p}With your ancient ship, you should be able to charge in from the sky.{p}...Do your best!
+6284|Oh, come to think of it, there was a secret message from Professor Closet at Neo Kobe Bless in Japan.{p}It seems she's learned something important about Chakras.{p}Why not go and see her?{p}By air, you should be able to get back to Japan.
+6285|Chief McCartney: The ancient ruins scattered all over the world... I wonder what secrets sleep in them...{p}Good luck!
+6286|Chief McCartney: The continent of Lemuria...?{p}I don't know much about it, but the professor may know something...
+6287|Chief McCartney: To think the continent of Lemuria was the aliens' graveyard...{p}But where in the world did the aliens come from...?
+6288|Chief McCartney: The Stone of Truth...{w15} The Russian President must know something.
+6289|Chief McCartney: The aliens' headquarters... Where in the world is it...?
+6290|Chief McCartney: The continent of Atlantis...{w20} To think it really existed...{p}{n19}, everyone, I'm counting on you!
+6291|Chief McCartney: Oh! Everyone!{p}This is terrible...{p}To think the continent of Mu really existed...{p}We can't even get near it.{p}...I'm counting on you!!
+6293|Chief McCartney: Oh! It's you!
+6294|Chief McCartney: I'm glad you're back safely.{p}We heard that the mothership at Chichen Itza exploded, and we've been waiting for you to come back!
+6295|{n04}: We found it inside the mothership.{p}Advisor Taran of Amazon Bless said it may be the legendary "Levistone".
+6296|Professor Orangiset: The ancient ship... It's clear that it, too, was once a vehicle of the aliens... no, of the ancients.{p}They say the ancients could once travel freely around the world with their super-science.{p}The same kind of system must be built into the ancient ship!
+6297|Chief McCartney: The Levistone...{p}Can we really beat an enemy with such super-science...?{p}Ah, no, I'm sorry.{p}That's what we and all of you are working so hard for.
+6298|{n01}: Then please excuse us, Chief.
+6299|Chief McCartney: Mm. Do your best.{p}...Come to think of it, what happened to my daugh... no, to Miss Linda?
+6300|Chief McCartney: In such a dangerous place!?{p}No! Call her back right away...
+6301|{n01}: Chief!{p}Captain Linda can take care of herself now.
+6302|Chief McCartney: But...{w30} I see.{p}So she's all grown up now...{p}I must be getting old.
+6303|{n02}: She asked us to give you and the professor her best.
+6304|Chief McCartney: I see... Thank you.{p}I'm sorry for keeping you.{p}Do your best!
+6305|Chief McCartney: Oh, {n19}, everyone. Welcome back!
+6306|Chief McCartney: What!? The Stone of Truth, in the Ararat Temple!?
+6307|Chief McCartney: No, I've never heard of such a thing.{p}...{w30}Wait. I believe the ones who excavated the Ararat Temple were...{p}...{w30}the Russians!{p}I've heard that the Russian army excavated the Ararat Temple long ago!
+6308|{n01}: Russia!
+6309|Chief McCartney: The Russian President must know something.
+6310|Chief McCartney: Oh! {n19}! Welcome back!{p}We've been waiting for you.
+6311|Chief McCartney: ...What!? You struck the aliens' headquarters!?
+6312|Professor Orangiset: What!? To think their base was on the far side of the moon...{p}...{w30}Then does this mean we've won?{p}Is the alien threat gone?
+6313|{n04}: No...{p}That was indeed the aliens' headquarters, but it did not seem to work as a base.
+6314|{n01}: Somewhere else...{w20} We think their base is probably somewhere on Earth!
+6315|Chief McCartney: What!!?{w20} ...Where in the world...?
+6316|Chief! Professor!
+6317|Chief McCartney: What is it!?
+6318|We were investigating the Bermuda Sea on the Professor's orders when{p}a strange dome suddenly appeared and swallowed the survey team!
+6319|Professor Orangiset: What!? A strange dome!?
+6320|Chief McCartney: The Bermuda Sea...{p}Professor, could this be...!?
+6321|Professor Orangiset: There's no doubt about it...{p}It's rising again...
+6322|{n04}: It?
+6323|Professor Orangiset: Yes. They say a legendary continent sank in the Bermuda Sea.
+6324|Professor Orangiset: ...The name of that continent is...
+6325|{n01}: Atlantis!
+6326|Professor Orangiset: That's right.{p}The Bermuda Sea is southeast of here, in the Atlantic Ocean.{p}{n19}, {n01}, {n02}, {n04}.{p}That's probably their last base.{p}But as you just heard, we can't even get near it.{p}I'm counting on you.
+6327|{n19}! Everyone! ...Please do your best!
+6328|(There's a memo here... Will you read it?)
+6329|"To Chief Lennon: Please don't scribble all over the place.{p}It's hard work cleaning it off.{p}- The Cleaning Crew"
+6330|(Someone scribbled on the flag...){p}(It reads "4".)
+6331|(Someone scribbled on the flag...){p}"Made you look!"
+6332|(Someone scribbled on the flag...){p}"Thank you for your hard work. Please do your best."
+6333|What's going to happen now...?
+6334|So many of our friends died...
+6335|But... there's going to be peace, right? The Chief said so, didn't he?{p}He said this treaty is thanks to our hard work, too... Hm?
+6336|You're... those terrorists!
+6337|Everyone! Thank you for all your hard work! The UN Building is finally working as Bless headquarters again!
+6338|Oh yes, Chief McCartney is waiting for you in the Chief's office.{p}The Chief's office is up the stairs in the back, through the door on the left.
+6339|Please do your best, too, everyone!
+6340|It seems that former Chief Lennon was replaced by an alien several months ago.{p}How cruel...
+6341|Welcome! How about some of Bless's latest weapons?
+6342|Welcome! How about some of Bless's latest armor?
+6343|So now the aliens will come pouring in to live here...
+6344|Ah, you people!
+6345|Linda: {n01}!
+6346|{n01}: Linda...
+6347|Linda: ...{w5}Um...{w10} thank you.
+6348|{n01}: ...{w8}Thank me after we've beaten all the aliens.
+6349|Linda: Yes.{p}I rescued Vice-Chief McCartney and the others and took them to Harlem Bless.{p}Everyone's waiting for you, so please stop by later.{p}I'll go on ahead.
+6350|{n19}! Everyone!
+6351|It'll still take a lot of time before this building can work as Bless headquarters,
+6352|but we'll do our best to rebuild NY, too!{p}Beyond the door on your right is Professor Orangiset's laboratory.{p}The big door in the middle is the great hall.{p}Up the stairs on the left is the Chief's office.
+6353|(The door is shut tight.)
+6354|Linda: We can't get in from here! It's one more floor up!
+6355|{n19}! Everyone! Welcome back.{p}We'll carry on Chief Lennon's will and protect Bless.{p}Please go to the Chief's office on the 3rd floor. Everyone's waiting for you!
+6356|(It's locked... It doesn't look like it'll open from this side...)
+6357|Linda: It doesn't look like this will open...
+6358|Linda: Let's look for another entrance!
+6359|{n01}: It's no good. It doesn't look like it'll open...
+6360|{n01}: Let's look for another entrance!
+6361|(You can see a paper with a number on it... It reads "9".)
+6362|Thank you so much, everyone.{p}The UN Building is getting back on its feet, too.{p}The shops with the latest weapons and armor are open again, so please make use of them.{p}Huh!? The shops? They're on the right as you enter the UN Building.
+6363|Sam: Eeek! Intruders!
+6364|You people!
+6365|How did you get in here!?
+6366|Sam: Eeek! Save meee!
+6367|Linda: Here it is. Now, let's go!
+6368|{n02}: ...Wait! ...You're planning to die, aren't you...?
+6369|{n01}: ...What!?
+6370|Linda: ...That's not true. {n02}, please don't say strange things.
+6371|{n04}: {n02} has the power to read people's hearts...
+6372|{n01}: ...What do you mean, die!?
+6373|Linda: ...No matter how many times we tell him, Chief Lennon won't understand.{p}I'll die together with Michael, with this micro bomb.{p}Everyone, please help me!
+6374|{n01}: Don't be stupid!
+6375|Linda: ...No one becomes a terrorist because they like it.{p}...Don't worry, I'll succeed for sure.{p}I'll throw my arms around Michael, so please draw the Chief and the President away...
+6376|{n01}: Forgive me!
+6377|{n01}: I just put her to sleep for a while. Now, let's go!
+6378|Linda: ......
+6379|Linda: Thank you.
+6380|(There's an electronic lock built into the door...)
+6381|(It unlocked!)
+6382|Elite Guard: You people! What are you doing!?
+6383|{n19}! Everyone!{p}The Chief is waiting for you in here!
+6384|Sam: Hm? You need somethin'?{p}I'm busy, so come back later!
+6385|Sam: Oh! It's you folks! Y'all doin' okay?{p}I'm workin' hard, too, ya know!
+6386|Sam: Ah! You're them terrorists!{p}Huh? You ain't? But you picked on me!
+6387|Sam: Eeek! Save me! I didn't see nothin'! I don't know nothin'!{p}(Will you spare him?)
+6388|Ohh! I'm done for! My life ends here!{p}Farewell, life! Farewell, youth!{p}If I'd known, I would've settled down with Nancy and raised pigs in the country!{p}Have mercy! Save me!{p}(Will you spare him?)
+6389|Ohh! I'm so dang unlucky!{p}The signin' ceremony had to come when it was my turn on duty!{p}Is it because I'm 24, and it's my unlucky year?{p}Or is it because I skipped visitin' the family grave?{p}Ohh! Lord! Save me, your cute little lamb!{p}I won't pick my nose at Mass or scribble in the Bible no more!{p}I'll pray every day, good and proper, and make offerin's, too!{p}...But what does the Lord like to eat? I figure it ain't beef or pork, but maybe chicken...
+6390|Sam: Hey! Y'all workin' hard!?
+6391|Sam: Urk...
+6392|(There's something in his hand. Will you look at it?)
+6393|(He's holding a letter from Orangiset!){p}"{n19}, {n01}, {n02}, {n04}:{p}I write this praying that you will find this memo.{p}The code to enter the great hall is the year Columbus discovered America!{p}The future of America is in your hands. Do your best!/- Orangiset"
+6394|{n01}: Shut up!!! I said we'd spare you, didn't I!?
+6395|Sam: I-It's himmm!{p}The dark god of destruction!{p}The blond devil!{p}The one who makes cryin' kids shut up and run! It's {n01}!
+6396|{n01}: Huh?
+6397|Sam: A-And the queen of terror!{p}The express delivery from hell!{p}The one who takes cryin' kids out back for a whuppin'! It's {n02}!
+6398|Sam: Gwah! And this here's the ultimate fallen monk! Asia's rock-headed freak!{p}The one who chants cryin' kids to sleep by force! It's {n04}!
+6399|{n04}: Pardon?

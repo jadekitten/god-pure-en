@@ -1,0 +1,372 @@
+@ト゛ウク゛|Items
+@ソウヒ゛|Equip
+@オシエ|Skills
+コンフィク゛|Config
+コ゛ールト゛|Gold
+@ツカウ|Use
+@セイトン|Sort
+@タ゛イシ゛ナモノ|Key Items
+@ステル|Discard
+マニュアル|Manual
+オート|Auto
+@サイキョウ|Best
+@ハス゛ス|Remove
+@スヘ゛テハス゛ス|All Off
+@タメル|Charge
+コマント゛|Command
+@ツナク゛|Connect
+@ツナイテ゛イル@チャクラ|Connected Chakras
+@ツキ゛ノ@レヘ゛ル@マテ゛ アト|To next level
+ハ゛トルメッセーシ゛@ソクト゛|Battle Text
+カーソル@イチ.....|Cursor Memory
+サウント゛.......|Sound
+@SFX VOL....|SFX Volume
+@BGM VOL....|BGM Volume
+フレームタイフ゜....|Frame Type
+ウィント゛ウタイフ゜...|Window Type
+ウィント゛ウカラー...|Window Color
+@キオク|Memory
+@モト゛ス|Reset
+ステレオ|Stereo
+モノラル|Mono
+@カウカス゛|Buy how many
+@ステイタス|Status
+@セツメイ|Info
+@ネムリ|Sleep
+@コンラン|Confuse
+ミス|Miss
+ヒット|Hit
+セーフ゛|Save
+ロート゛|Load
+属性・・・・/身長・・・・/体重・・・・/EXP・・・/CS・・・・/G・・・・・/弱点・・・・/出現エリア・|Type/Height/Weight/EXP/CS/G/Weakness/Area
+遺伝子操作系|Genetic
+エイリアン系|Alien
+架空実体系|Imaginary
+ロボット系|Robot
+不特定|Varies
+水/氷|Water/Ice
+火/電気|Fire/Electric
+音楽|Music
+電気|Electric
+Dr.Zの作り出した遺伝/子改造モンスター。トラと/クマのかけ合わせで作られ/たモンスターで、ものすご/いパワーを持っている|A genetically altered/monster made by Dr. Z./A cross between a tiger/and a bear, it has/incredible power.
+基本的な使い方|Basic Use
+高度な使い方|Advanced Use
+はい/いいえ|Yes/No
+はい  いいえ|Yes   No
+はじめから/つづきから|New Game/Continue
+日記を書く/日記を読む/寝る|Write in diary/Read diary/Sleep
+/《{n12}を見つけた!》|/(Found {n12}!)
+{f2}/《{n12}を手にいれた!》|{f2}/(You got {n12}!)
+/《{n12}を{n0d}個見つけた!》|/(Found {n0d} of {n12}!)
+{f2}/《{n12}を{n0d}個/ 手にいれた!》|{f2}/(You got {n0d} of/ {n12}!)
+{f2}《しかし{n19}は/ {n12}をすでに99個もっている!》{f1}{f2}/《{n12}をあきらめた・・・》|{f2}(But {n19} already has 99/ of {n12}!){f1}{f2}/(You left {n12} behind...)
+/《お金を見つけた!》{f1}{f2}/《{n18}G手にいれた!》|/(Found some Gold!){f1}{f2}/(You got {n18}G!)
+/ 《コスモストーンを見つけた!》{f1}{f2}/ 《コスモストーンを{n0d}コ手にいれた!》|/(Found Cosmo Stones!){f1}{f2}/(You got {n0d} Cosmo Stones!)
+《{n12}をもどしますか?》/|(Put {n12} back?)/
+/《{n12}をもどした!》|/(You put {n12} back!)
+/《モンスターがあらわれた!》|/(Monsters appeared!)
+ちから|Strength
+まもり|Defense
+せいしん|Spirit
+すばやさ|Speed
+あい|Love
+経験値|EXP
+命中率|Accuracy
+回避率|Evasion
+攻撃力|Attack
+防御力|Defense
+精神攻撃力|Psycho Attack
+精神防御力|Psycho Defense
+誰にアイテムを|Use the item
+誰にサイコを|Use the Psycho
+使用しますか?|on whom?
+名前を入力して下さい|Please enter a name.
+どの日記に書きますか?|Write in which diary?
+どの日記を読みますか?|Read which diary?
+データがありません|No data
+メモリーカードが入っていません|No memory card inserted.
+メモリーカードの読み込みに失敗しました|Failed to read the memory card.
+セーブに失敗しました|Save failed.
+ロードに失敗しました|Load failed.
+フォーマットできませんでした|Format failed.
+空ブロックが足りません|Not enough free blocks.
+このメモリーカードは|This memory card
+フォーマットされていません|is not formatted.
+フォーマットしますか?|Format it?
+上書きしますか? はい いいえ|Overwrite?                  Yes      No
+メモリーカードチェック中|Checking memory card
+ただいまセーブ中|Saving
+セーブが終わりました|Save complete.
+ただいまロード中|Loading
+いまロード中|Loading
+ロード終わりました|Load complete.
+かみつき!|Bite!
+ドクばり!|Poison Needle!
+吸いつき!|Leech On!
+クリスタルボーイは泣いている!|Crystal Boy is crying!
+ふぶき!|Blizzard!
+ドアが開いた!|The door opened!
+とっしん!|Charge!
+ダイヤモンド!|Diamond!
+パトリオット!|Patriot!
+いかずち!|Lightning!
+レッドエイリアンがうつった!|A Red Alien appeared on screen!
+サーモンハンティング!|Salmon Hunting!
+サタンエイリアンがうつった!|A Satan Alien appeared on screen!
+春のマボロシを見せた!|It showed a vision of spring!
+春のマボロシをみせた!|It showed a vision of spring!
+ねっこ!|Roots!
+光合成!|Photosynthesis!
+ミハエルは立ちふさがっている!|Michael stands in the way!
+岩石落とし!|Boulder Drop!
+メテオストライク!|Meteor Strike!
+ブレインフォール!|Brain Fall!
+ウロコ!|Scales!
+ウェッブG!|Web G!
+超遺伝回帰!|Super Devolution!
+エイリアンがうつった!|An Alien appeared on screen!
+じっとようすをうかがっている|It's watching you closely.
+メガサンダー!|Mega-Thunder!
+ストリームフラッシュ!|Stream Flash!
+まどいのリンプン!|Bewildering Scales!
+怒りの炎!|Flames of Rage!
+天国へのトビラ!|Heaven's Door!
+ふてきにほほえんでいる・・・|It's grinning fearlessly...
+リンプン!|Scale Dust!
+サンドストーム!|Sandstorm!
+モンキーキック!|Monkey Kick!
+魅惑の霧!|Alluring Mist!
+ホルディア!|Hold-Ia!
+ブリドーラ!|Buri-Dora!
+にげだした!|It ran away!
+スサノオの怒り!|Wrath of Susanoo!
+未知の世界!|Unknown World!
+黄色いカフン!|Yellow Pollen!
+大火事!|Great Fire!
+不安の増幅!|Amplify Insecurity!
+クリスタルボーイは遊んでいる!|Crystal Boy is playing around!
+グランドスラッシャー!|Grand Slasher!
+とっこう!|Suicide Attack!
+グレアドーラ!|Glare-Dora!
+ドロドロの体液!|Slimy Fluids!
+コンフューズブレス!|Confusion Breath!
+サイファ!|Psi-Fa!
+いしつぶて!|Stone Throw!
+サンダー!|Thunder!
+シザーカッター!|Scissor Cutter!
+ファイヤーウィング!|Fire Wing!
+デビルシザース!|Devil Scissors!
+恐怖のさけび!|Scream of Terror!
+大予言!|Great Prophecy!
+花のめいきゅう!|Flower Labyrinth!
+流星落とし!|Meteor Drop!
+黄色の呪文!|Yellow Spell!
+アトミックレイ!|Atomic Ray!
+死のリンプン!|Scales of Death!
+惑星破壊砲!|Planet Cannon!
+王家の呪い!|Royal Curse!
+ブレインブレイク!|Brain Break!
+ツルのおんがえし!|The Crane's Return Favor!
+ほのおをはいた!|It breathed fire!
+いばらのムチ!|Thorn Whip!
+ツメこうげき!|Claw Attack!
+回帰の花!|Wilting Rose!
+はさみ!|Pincers!
+ドクのヤットコ!|Poison Pincers!
+ほうたい!|Bandages!
+眠りの世界!|World of Sleep!
+不思議な空間!|Strange Space!
+ファイアウォール!|Fire Wall!
+アイスボム!|Ice Bomb!
+マインドコントロール!|Mind Control!
+バイオガン!|Bio-Gun!
+ぬんちゃく!|Nunchaku!
+ちからをためている・・・|It's gathering power...
+旅にさそった!|It invited you on a trip!
+ランザクル!|Run-Zakuru!
+じわれ!|Fissure!
+リクアス!|Rikua-Su!
+リクア!|Rikua!
+フォール!|Fall!
+ひらひらひら!|Flutter, flutter!
+サイコをふうじられた!|Your Psycho was sealed!
+{n19}をうつし出した!|It reflected {n19}!
+大豪雨!|Torrential Rain!
+バリア!|Barrier!
+デュアルマシンガン!|Dual Machine Gun!
+ホワイトハリケーン!|White Hurricane!
+ヤリ!|Spear!
+大洪水!|Great Flood!
+大地震!|Great Earthquake!
+リクアル!|Rikua-Lu!
+デススプラッシュ!|Death Splash!
+黄金のふりこ!|Golden Pendulum!
+クリスタルボーイを産んだ!|It gave birth to a Crystal Boy!
+生か死か・・・|Life or death...
+スパイダー・スレッド!|Spider Thread!
+いのっている・・・|It's praying...
+メガファ!|Mega-Fa!
+天空の剣!|Heavenly Sword!
+ファイヤーブレス!|Fire Breath!
+伝説の剣!|Legendary Sword!
+パラライズジェル!|Paralysis Gel!
+大寒波!|Great Cold Wave!
+ギガサンダー!|Giga-Thunder!
+マリアのほほえみ!|Maria's Smile!
+ヒトミがあやしく光った!|Its eyes glowed eerily!
+キラーウィング!|Killer Wing!
+サイコキネシス!|Psychokinesis!
+大波がおそった!|A huge wave struck!
+ツノカブトがうつった!|A Horned Helmet appeared on screen!
+悲しみの雨!|Rain of Sadness!
+ラッキーパンチ!|Lucky Punch!
+ダブルシザー!|Double Scissors!
+おやつの時間!|Snack time!
+シャキシャキシャキン!!|Snip, snip, snip!!
+とっぷうがふいた!|A gale blew!
+プラナドーラ!|Purna-Dora!
+オーロラ!|Aurora!
+デビルクロウ!!|Devil Claw!!
+かいおんぱ!|Sonic Wave!
+トコヨの声がきこえる!|You hear the voice of the beyond!
+帯電!|Charge Up!
+放電!|Discharge!
+古代のほのお!|Ancient Flame!
+真・超怪音波!|True Super Sonic Wave!
+天のハゴロモ!|Celestial Robe!
+自爆!|Self-Destruct!
+おあそびの時間!|Play time!
+オデッセイゾーン!|Odyssey Zone!
+フーバ!|Fuba!
+イオンリング!|Ion Ring!
+たいあたりしてきた!|It rammed you!
+はばたきこうげき!|Wing Attack!
+ギガファ!|Giga-Fa!
+バットくんは震えている!|Batty is trembling!
+ゼフーバ!|Ze-Fuba!
+フジツボ!|Barnacles!
+アイスブレス!|Ice Breath!
+フライングアタック!|Flying Attack!
+ファラオの呪い!|Pharaoh's Curse!
+ファラオののろい|Pharaoh's Curse
+ケチャダンスをおどった!|It danced the Kecak!
+ぶきみな電波をはっしてきた!|It gave off eerie waves!
+吸いとる!!|Drain!!
+水あそび!|Water Play!
+砂をまいあげる!|It kicks up sand!
+ナイルのはんらん!|Flooding of the Nile!
+ラーのいちげき!|Strike of Ra!
+産卵!|Lay Eggs!
+念仏!|Chant!
+ブルーインパルス!|Blue Impulse!
+大しぜんをあやつった!|It controlled Mother Nature!
+エンマの水!|Enma's Water!
+青の呪文!|Blue Spell!
+レゴンのしらべをかなでた!|It played a Legong melody!
+ブレインカッター!|Brain Cutter!
+スパイダーニードル!|Spider Needle!
+クリューエルはバリアをはっている!|Crewel has put up a barrier!
+アナライズ!|Analyze!
+パッシブウェイブ!|Passive Wave!
+サイのこうげき!|A rhino attacks!
+ゾウのこうげき!|An elephant attacks!
+クジラのこうげき!|A whale attacks!
+ソリ!|Sleigh!
+ポイズンブレス!|Poison Breath!
+ウィングガード!|Wing Guard!
+防御力がアップした!|Defense went up!
+マグナドーラ!|Magna-Dora!
+ランサス!|Run-Sasu!
+レムリアフラッシュ!|Lemuria Flash!
+砂をふきだした!|It spewed sand!
+ぴょんぴょんぴょん!|Hop, hop, hop!
+よめいせんこく!|Death Sentence!
+とつげき!|Assault!
+レフーバ!|Re-Fuba!
+気合!|Fighting Spirit!
+攻撃力と防御力がアップした!|Attack and Defense went up!
+怪音波!|Sonic Wave!
+レバンタールがふきあれた!|The Levanter rages!
+ヒレ!|Fin!
+リクアドーラ!|Rikua-Dora!
+サンドブレス!|Sand Breath!
+首をたたきつけてきた!|It slammed its neck down!
+ツルの一声!|The Crane's Cry!
+エレキ!|Electricity!
+コスモパワー!|Cosmo Power!
+自分のサイコを自分でうける!|You take your own Psycho!
+ビッグバン!|Big Bang!
+リクアーザ!|Rikua-Aza!
+ブリザードテイル!|Blizzard Tail!
+超霊力光線!|Super Spirit Beam!
+ガーレム!|Ga-REM!
+ヘラクレスパンチ!|Hercules Punch!
+インディオの祈り!|Prayer of the Indios!
+バロンパワー!|Barong Power!
+ブラッディークロス!|Bloody Cross!
+アステカの矢!|Aztec Arrow!
+最後の晩餐!|The Last Supper!
+宇宙の記憶!|Memory of the Universe!
+ドクにおかされた!|You were poisoned!
+HPを吸いとられた!|Your HP was drained!
+トウショウにかかってしまった!|You got frostbite!
+ゆうわくされてしまった!|You were seduced!
+レッドエイリアンのこうげき!|Red Alien attacks!
+サタンエイリアンのこうげき!|Satan Alien attacks!
+ねてしまった!|Fell asleep!
+果汁100%!|100% Juice!
+目がまわってしまった!|Everything's spinning!
+目がマワッてしまった!|Everything's spinning!
+{n04}を映し出した!|It reflected {n04}!
+{n02}を映し出した!|It reflected {n02}!
+{n01}を映し出した!|It reflected {n01}!
+{n19}を映し出した!|It reflected {n19}!
+サイコをはんしゃする!|Reflects Psycho!
+戦闘不能!|KO!
+ブレス隊員のこうげき!|Bless trooper attacks!
+投げKISS!|It blew a kiss!
+ふきとばされてしまった!|Got blown away!
+ねむらされてしまった!|Was put to sleep!
+こんらんした!|Confused!
+こんらんしてしまった!|Got confused!
+ミイラになった!|Turned into a mummy!
+さるになってしまった!|Turned into a monkey!
+体がマヒしてうごかない!|Paralyzed and can't move!
+からだがマヒしてうごけない!|Paralyzed and can't move!
+恐怖のあまり、からだがマヒした!|Paralyzed with fear!
+攻撃力がさがった!|Attack went down!
+マヒになった!|Paralyzed!
+マヒしてしまった!|Got paralyzed!
+こうかを消しさった!|The effects were erased!
+のみこまれてしまった!|Got swallowed!
+そのままどこかにとんでいった!|It flew off somewhere!
+そのままどこかへいってしまった!|It went off somewhere!
+うめられてしまった!|Got buried!
+サイコがつかえない!|Can't use Psycho!
+HPMPにダメージ!|Damage to HP and MP!
+ツノカブトのこうげき!|Horned Helmet attacks!
+クェ~~~~~~~~ッ!|Squaaaaaawk!
+一瞬気をうしなってしまった!|Blacked out for a moment!
+はずかしくてうごけない!!|Too embarrassed to move!!
+みみがジンジンする!|Your ears are ringing!
+サイコの力をはんしゃする!|Reflects Psycho power!
+死への階段をのぼりはじめた!|You began climbing the stairs to death!
+死をやくそくされた!|You were promised death!
+HPを回復した!|HP was restored!
+HPを回復!|HP restored!
+MPにダメージ!|Damage to MP!
+MP操作!|MP Control!
+MPをこうかんされた!|Your MP was swapped!
+大地がゆれた!|The ground shook!
+ぬけがらにされてしまった!|You were spaced out!
+10tプレス!|10-Ton Press!
+100tプレス!|100-Ton Press!
+HPをきゅうしゅうされた!|Your HP was absorbed!
+ゲン|Gen
+ヒース|Heath
+ミナ|Mina
+アイ|Ai
+バジル|Basil
+レム|Lemur
+ダン・キチ|Dan
+ママ|Mama
