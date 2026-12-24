@@ -184,13 +184,21 @@ again:
   for(b=(u32*)zone[5];b!=end;b=(u32*)b[4]) if(!b[1]&&(int)b[0]>=(int)need) break;
   if(b!=end){ u32*d=b+6; if(d!=src){ int n=(size+3)>>2; u32*q=d; u32*s=src; while(n-->0)*q++=*s++; } }
   mapptr=zalloc(size,1,0); }
-/* debug room: hold L1+R1 and press Select while walking; the same again in the room goes back. Called where the field checks its buttons, so only when the player is free to act. */
-extern u16 curmap; extern void request(void*,int); extern u32 pad_held32;
-static u16 back[5];
+/* debug codes: hold L1+R1 and press Select (debug room, map 0x53) or Start (the developers' start menu, event 3 of map 1, which nothing opens any more).
+   The same buttons again there go back. mapno is the real map; curmap is only the last warp, which loading a save does not update. Called where the field checks its buttons, so only when the player is free to act. */
+extern u16 curmap,mapno; extern void request(void*,int); extern u32 pad_held32;
+static u16 back[4]; static u8 dstate,dwait;   /* 0 none, 1 in the debug room, 2 in the town for the menu, 3/4 on the way to 1/2 */
+static void goreq(int x,int y,int t,int m){ u16 r[6]; r[0]=x; r[1]=y; r[2]=r[3]=0; r[4]=t; r[5]=m; request(r,0); }
 u32 dbgkey(u8*o){
-  u32 n=pad_held32; u16 r[6]; u16*p=(u16*)o;
-  if((n&0x100)&&(pad_new&0xc)==0xc){
-    if(curmap>>8==0x53){ if(!back[4]) return 0; r[0]=back[0]; r[1]=back[1]; r[4]=back[2]; r[5]=back[3]; back[4]=0; }
-    else { back[0]=(p[2]-64)>>7; back[1]=(p[3]-64)>>7; back[2]=3|o[13]<<8; back[3]=curmap; back[4]=1; r[0]=7; r[1]=7; r[4]=0x403; r[5]=0x5300; }
-    r[2]=r[3]=0; request(r,0); return 0; }
-  return n; }
+  u32 n=pad_held32; u16*p=(u16*)o; int m=mapno,here=m==0x53?1:m==1?2:0,want;
+  if(dstate>2){ if(here!=dstate-2) dwait=0; else if(++dwait>=40){ dstate=here; if(here==2){ goreq(0,0,4,3); return 0; } } }
+  else if(dstate!=here) dstate=0;
+  if((pad_new&0xc)!=0xc) return n;
+  if(n&0x100) want=1; else if(n&0x800) want=2; else return n;
+  if(dstate==want){ dstate=0; goreq(back[0],back[1],back[2],back[3]); return 0; }
+  if(want==1&&here==1) return 0;
+  if(want==2&&here==2&&!dstate){ goreq(0,0,4,3); return 0; }
+  if(!dstate||dstate>2){ back[0]=(p[2]-64)>>7; back[1]=(p[3]-64)>>7; back[2]=3|o[13]<<8; back[3]=curmap>>8==m?curmap:m<<8; }
+  dstate=want+2; dwait=0;
+  if(want==1) goreq(7,7,0x403,0x5300); else goreq(5,5,0x403,0x100);
+  return 0; }
