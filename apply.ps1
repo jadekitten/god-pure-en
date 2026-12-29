@@ -1,5 +1,5 @@
 # Usage: .\apply.ps1 "G.O.D pure (Japan).chd"   (or the Japanese .bin)
-# Needs chdman and xdelta3 in this folder or on the PATH, and GOD_pure_EN_v1.2.xdelta in this folder.
+# Needs chdman and xdelta3 in this folder or on the PATH, and GOD_pure_EN_v1.3.xdelta in this folder.
 param([Parameter(Mandatory)][string]$Source, [string]$Output = "GOD pure (English).chd")
 $ErrorActionPreference = 'Stop'
 function Find-Tool($name) {
@@ -13,8 +13,8 @@ function Test-Sha1($path, $want, $what) {
     if ((Get-FileHash -LiteralPath $path -Algorithm SHA1).Hash -ne $want) { throw "$what does not have the expected checksum." }
 }
 $chdman = Find-Tool 'chdman'; $xdelta = Find-Tool 'xdelta3'
-$patch = Join-Path $PSScriptRoot 'GOD_pure_EN_v1.2.xdelta'
-if (-not (Test-Path -LiteralPath $patch)) { throw "GOD_pure_EN_v1.2.xdelta is missing. Download it from the Releases page." }
+$patch = Join-Path $PSScriptRoot 'GOD_pure_EN_v1.3.xdelta'
+if (-not (Test-Path -LiteralPath $patch)) { throw "GOD_pure_EN_v1.3.xdelta is missing. Download it from the Releases page." }
 $Source = (Resolve-Path -LiteralPath $Source).Path
 $Output = $ExecutionContext.SessionState.Path.GetUnresolvedProviderPathFromPSPath($Output)
 if (Test-Path -LiteralPath $Output) { throw "$Output already exists; nothing was changed." }
@@ -30,7 +30,7 @@ try {
     $en = Join-Path $tmp 'en.bin'
     & $xdelta -d -s $jp $patch $en
     if ($LASTEXITCODE) { throw "xdelta3 failed." }
-    Test-Sha1 $en 'a90ee6511af34b3176109fdc67e016269c57bc7d' 'The patched disc image'
+    Test-Sha1 $en '6c3e61f186351feeb1dada618667794d01e0b1ee' 'The patched disc image'
     $cue = Join-Path $tmp 'en.cue'
     Set-Content -LiteralPath $cue -Encoding ascii -Value 'FILE "en.bin" BINARY', '  TRACK 01 MODE2/2352', '    INDEX 01 00:00:00'
     & $chdman createcd -i $cue -o $Output | Out-Null

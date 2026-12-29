@@ -58,7 +58,7 @@
 4957|"Report on the Lemurs"{p}"The special abilities held by only a very few of the lemurs are extremely similar in nature to Chakras and Psycho.{p}There is no sign that they have touched a God Stone. It is probably due to atavism."
 4961|{n04}: What in the world is this...?
 4962|{n01}: ...This is... the ancient ship...?
-4963|{n00}!
+4963|-
 4965|{n01}: What's this!?
 4966|{n04}: ...It seems to be what powers something. It is just like... a heart...
 4967|{n01}: But why is it in a place like this...?

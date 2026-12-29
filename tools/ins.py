@@ -6,9 +6,12 @@ def rebuild(i,new,src=None):
     d=load(i) if src is None else src; p=ps(i,d); s=p['s']; T=p['T']
     blob=b''; offs=[]; seen={}; m=len(p['msgs']); 
     for k,(b,pad) in enumerate(p['msgs']):
-        b=new.get(k,b)
+        # untranslated entries are copied whole: many are not text but walking routes (u16 lists full of zero bytes, used by ops 149/150)
+        assert k not in new or k==m-1 or len(pad)<=2 or not pad.strip(b'\0'),('data entry, not text',i,k)
+        b=new[k]+b'\0' if k in new else b+pad
+        b+=bytes(len(b)&1)
         if b in seen: offs.append(seen[b]); continue
-        o=m*4+len(blob); seen[b]=o; offs.append(o); blob+=b+b'\0'; blob+=bytes(len(blob)&1)
+        o=m*4+len(blob); seen[b]=o; offs.append(o); blob+=b
     blob+=bytes(-len(blob)%4); size=m*4+len(blob)
     ns=s[:p['t']]+struct.pack('<I',size)+struct.pack('<%dI'%m,*offs)+blob
     tail=s[T+p['size']:]
